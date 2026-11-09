@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.blender-cache/
+outputs/
+*.blend1
+*.blend2
+.venv/
