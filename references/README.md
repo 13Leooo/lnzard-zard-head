@@ -1,6 +1,10 @@
 # 原本登録手順
 
-現在は全資料未登録。別デザインや生成画像で補完しない。
+3点を登録済み。別デザインや生成画像で補完しない。
+
+既存原本は references/ 直下の `zard-front-red.jpg`、`zard-side-silver.jpg`、`zard-reference-motion.mp4`。
+アップロード済みの場所とバイト列を保持するため移動・再保存しない。検査は各資料IDに対応するこの3ファイル名も許可する。
+以下は今後の追加・差し替え時の手順。
 
 1. 元ファイルを無加工で `references/originals/` に追加する。
    推奨名は `red-front.<元の拡張子>`、`silver-side.<元の拡張子>`、`structure-video.<元の拡張子>`。

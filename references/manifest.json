@@ -1,3 +1,19 @@
 {
-  "references": []
+  "references": [
+    {
+      "id": "red-front",
+      "path": "zard-front-red.jpg",
+      "sha256": "12e80648c8d10c64a4f81a4bcd8b336e9af27584db4d8eb576a543ecfd3a076b"
+    },
+    {
+      "id": "silver-side",
+      "path": "zard-side-silver.jpg",
+      "sha256": "f623ecc8ca32917ff6b4291ece4a9dc6ea80e94a528cb60f8cfbad6408df95e9"
+    },
+    {
+      "id": "structure-video",
+      "path": "zard-reference-motion.mp4",
+      "sha256": "cad5aae14a5fdccb637f64e2b0b712a64ae0d523cba6812c1415ede9a2f028bd"
+    }
+  ]
 }

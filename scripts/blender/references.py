@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 IDS = {'red-front', 'silver-side', 'structure-video'}
+ROOT_ORIGINALS = {'red-front': 'zard-front-red.jpg', 'silver-side': 'zard-side-silver.jpg', 'structure-video': 'zard-reference-motion.mp4'}
 DEFAULT = Path(__file__).resolve().parents[2] / 'references/manifest.json'
 
 
@@ -17,8 +18,13 @@ def validate(manifest=DEFAULT, require_all=False):
         seen.add(identity)
         relative = Path(entry['path'])
         target = (manifest.parent / relative).resolve()
-        if relative.is_absolute() or not target.is_relative_to((manifest.parent / 'originals').resolve()):
-            raise ValueError('Path outside originals')
+        legacy_original = (relative.parts[0:1] == ('originals',)
+                           and target.is_relative_to((manifest.parent / 'originals').resolve()))
+        registered_root = (entry['path'] == ROOT_ORIGINALS[identity]
+                           and target.parent == manifest.parent.resolve()
+                           and not (manifest.parent / relative).is_symlink())
+        if relative.is_absolute() or not (legacy_original or registered_root):
+            raise ValueError('Path outside permitted originals')
         with target.open('rb') as stream:
             digest = hashlib.file_digest(stream, 'sha256').hexdigest()
         if digest != entry['sha256']:

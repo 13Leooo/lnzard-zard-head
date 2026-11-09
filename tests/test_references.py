@@ -49,3 +49,19 @@ class ReferencesTest(unittest.TestCase):
     def test_all(self):
         self.write([dict(self.entry, id=i) for i in refs.IDS])
         self.assertEqual(refs.validate(self.manifest, True), [])
+
+    def test_registered_root_original(self):
+        name = refs.ROOT_ORIGINALS['red-front']
+        (self.root / name).write_bytes(b'original')
+        self.write([dict(self.entry, path=name)])
+        self.assertNotIn('red-front', refs.validate(self.manifest))
+        self.write([dict(self.entry, id='silver-side', path=name)])
+        with self.assertRaisesRegex(ValueError, 'outside'):
+            refs.validate(self.manifest)
+
+    def test_root_symlink_rejected(self):
+        name = refs.ROOT_ORIGINALS['red-front']
+        (self.root / name).symlink_to(self.root / 'originals/a')
+        self.write([dict(self.entry, path=name)])
+        with self.assertRaisesRegex(ValueError, 'outside'):
+            refs.validate(self.manifest)
