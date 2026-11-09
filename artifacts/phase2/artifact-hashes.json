@@ -1,0 +1,11 @@
+{
+  "source_sha256": "12e80648c8d10c64a4f81a4bcd8b336e9af27584db4d8eb576a543ecfd3a076b",
+  "files": {
+    "zard-front-initial.blend": "a883a12c36ae92850b8a52fc2572c5d35c2f015b8af297c8fcaf3b7564e5a5e2",
+    "front-render.png": "a634ca1fbd9d75bed6d776804b249b06345d14226fc645b9f8b44a0747c778d9",
+    "projection-check.json": "ab40edb2dc93d3254e237b1909681c31597a09f7933b6e58bba8438c222ef836",
+    "comparison.png": "51d48da29972327d3032f0c78b49d65bcee2a420b2344841d957b218ae158f65",
+    "overlay.png": "66d1bdcc624ed1d18823939fb234029574308ea1d4941a428670735b24832bc9",
+    "source-annotations.png": "63f58406b2ecb6ed618f7d418000c2a0c6e1380f0ec3793578024bcd9747032d"
+  }
+}
