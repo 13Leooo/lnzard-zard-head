@@ -1,0 +1,51 @@
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+import tempfile
+import unittest
+spec = importlib.util.spec_from_file_location('refs', Path(__file__).resolve().parents[1] / 'scripts/blender/references.py')
+refs = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(refs)
+
+
+class ReferencesTest(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        (self.root / 'originals').mkdir()
+        self.manifest = self.root / 'manifest.json'
+        (self.root / 'originals/a').write_bytes(b'original')
+        self.entry = dict(id='red-front', path='originals/a', sha256=hashlib.sha256(b'original').hexdigest())
+
+    def write(self, entries):
+        self.manifest.write_text(json.dumps({'references': entries}))
+
+    def test_missing(self):
+        self.write([])
+        self.assertEqual(len(refs.validate(self.manifest)), 3)
+        with self.assertRaisesRegex(ValueError, 'Missing'):
+            refs.validate(self.manifest, True)
+
+    def test_integrity(self):
+        self.write([self.entry])
+        self.assertNotIn('red-front', refs.validate(self.manifest))
+        (self.root / 'originals/a').write_bytes(b'changed')
+        with self.assertRaisesRegex(ValueError, 'Hash mismatch'):
+            refs.validate(self.manifest)
+
+    def test_duplicates(self):
+        self.write([self.entry, self.entry])
+        with self.assertRaisesRegex(ValueError, 'duplicate'):
+            refs.validate(self.manifest)
+
+    def test_escape(self):
+        for name in ['../a', '/tmp/a']:
+            self.write([dict(self.entry, path=name)])
+            with self.assertRaisesRegex(ValueError, 'outside'):
+                refs.validate(self.manifest)
+
+    def test_all(self):
+        self.write([dict(self.entry, id=i) for i in refs.IDS])
+        self.assertEqual(refs.validate(self.manifest, True), [])
