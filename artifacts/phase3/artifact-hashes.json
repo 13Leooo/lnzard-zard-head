@@ -1,0 +1,35 @@
+{
+  "phase2_commit": "49d630560eec6c207d09756369bcb34731d1a68a",
+  "phase2_blend_sha256": "1c2f73179cecf41df10879821fdd0ab14791b6509aeb4a7864aa706051b32d70",
+  "files": {
+    "zard-full-head-initial.blend": "df505976405a2e387ccbf6ba8f04b77512c586d80454cca4d283f1092e40ae84",
+    "front.png": "c9d0d58ffec58e4be83225ff87b3ce91a7e5ca217e2f45547e7f16b065df0cc3",
+    "side.png": "f6edb94a3cecbc05897dfd2394b5e10e4a6209457a24b307396826be81b6b89c",
+    "oblique.png": "8fe886e65372bc83b7e791cbcbb26814aad740aabe088e11d953e67225c0a112",
+    "rear.png": "5c010c9cdbd912131867c7f1549bc945dd2fdf5c78e4e42893aa2e25ebbc9edc",
+    "parameters.json": "849865a5fbe9b61bcd22e97756097a10280bae07adf1152bb277fbff02a73825",
+    "validation.json": "44f7f001a81963344a86733a2c23f5d2655eeaed5ea6ebce184a06ece5bf7823",
+    "space-study.png": "4a19ab2ae96bc4190b6ae9a9dca6f67de856ca3fa21777fc1465c940e344771f",
+    "views.png": "4e84ab792b09c43a72662530c5119e0fe4605fca176581a5b97680f83aff38d7",
+    "source-video-contact.png": "7fc475e85401c7cf25ccbe6c64aa34b02c45980911484a2b164b54257aa36e0b"
+  },
+  "source_references": {
+    "references": [
+      {
+        "id": "red-front",
+        "path": "zard-front-red.jpg",
+        "sha256": "12e80648c8d10c64a4f81a4bcd8b336e9af27584db4d8eb576a543ecfd3a076b"
+      },
+      {
+        "id": "silver-side",
+        "path": "zard-side-silver.jpg",
+        "sha256": "f623ecc8ca32917ff6b4291ece4a9dc6ea80e94a528cb60f8cfbad6408df95e9"
+      },
+      {
+        "id": "structure-video",
+        "path": "zard-reference-motion.mp4",
+        "sha256": "cad5aae14a5fdccb637f64e2b0b712a64ae0d523cba6812c1415ede9a2f028bd"
+      }
+    ]
+  }
+}

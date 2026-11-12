@@ -1,0 +1,66 @@
+{
+  "phase2_commit": "49d630560eec6c207d09756369bcb34731d1a68a",
+  "source_blend": "artifacts/phase2/zard-front-initial.blend",
+  "status": "Initial unapproved exterior envelope; zero thickness; not manufacturing CAD",
+  "provisional_head_circumference_mm": 600,
+  "provisional_face_width_mm": 260,
+  "front_face_width_units": 0.614,
+  "section_center_z": 0.05,
+  "sections": [
+    {
+      "y": 0.0,
+      "width_scale": 1.0,
+      "height_scale": 1.0
+    },
+    {
+      "y": 0.12,
+      "width_scale": 0.99,
+      "height_scale": 1.0
+    },
+    {
+      "y": 0.34,
+      "width_scale": 0.94,
+      "height_scale": 0.98
+    },
+    {
+      "y": 0.52,
+      "width_scale": 0.75,
+      "height_scale": 0.92
+    },
+    {
+      "y": 0.62,
+      "width_scale": 0.35,
+      "height_scale": 0.75
+    }
+  ],
+  "arch": [
+    "lower_left",
+    "jaw_left",
+    "mouth_left",
+    "temple_left",
+    "top_left",
+    "top_center",
+    "top_right",
+    "temple_right",
+    "mouth_right",
+    "jaw_right",
+    "lower_right"
+  ],
+  "head_study": {
+    "note": "Independent hypothetical ellipsoid, not inferred anatomy or a fit claim; hidden from exterior renders",
+    "width_mm": 180,
+    "length_mm": 200,
+    "height_mm": 220,
+    "center_units": [
+      0.0,
+      0.27,
+      0.065
+    ]
+  },
+  "evidence": {
+    "silver-side": "Oblique photo shows planar forehead-to-temple transition; not a calibrated side view",
+    "structure-video": "0-7.5s at 2 fps inspected; 2.5-3.0s shows oblique side transition; moving mouth mechanism excluded",
+    "rear_and_crown": "Unobserved geometry is an explicit provisional design hypothesis, not recovered source geometry"
+  },
+  "phase2_blend_sha256": "1c2f73179cecf41df10879821fdd0ab14791b6509aeb4a7864aa706051b32d70"
+}
