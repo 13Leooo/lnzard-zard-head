@@ -14,6 +14,30 @@
       "id": "structure-video",
       "path": "zard-reference-motion.mp4",
       "sha256": "cad5aae14a5fdccb637f64e2b0b712a64ae0d523cba6812c1415ede9a2f028bd"
+    },
+    {
+      "id": "ai-red-7030",
+      "path": "originals/7030.jpg",
+      "sha256": "f4f28664d741414283cad052d7ad57e145e8fb861817cc4c6f93ce81526998b3",
+      "view": "oblique-front",
+      "provenance": "User-provided screenshot of L-Nzard TikTok post; depicted mask is AI-generated; not calibrated geometry or a physical prototype",
+      "priority": "Supplementary only; red-front remains authoritative; no CAD changes authorized"
+    },
+    {
+      "id": "ai-red-7032",
+      "path": "originals/7032.jpg",
+      "sha256": "8910e2dbfa74c737fd915344d27a69641b645bd5116d41b17fa8d32eaae6268e",
+      "view": "near-side-oblique",
+      "provenance": "User-provided screenshot of L-Nzard TikTok post; depicted mask is AI-generated; not calibrated geometry or a physical prototype",
+      "priority": "Supplementary only; red-front remains authoritative; no CAD changes authorized"
+    },
+    {
+      "id": "ai-red-7034",
+      "path": "originals/7034.jpg",
+      "sha256": "73425f5baddbf449b7a99ad0cec6b10fee2da685f44121162fcc840ad13e7352",
+      "view": "worn-side",
+      "provenance": "User-provided screenshot of L-Nzard TikTok post; depicted mask is AI-generated; not calibrated geometry or a physical prototype",
+      "priority": "Supplementary only; red-front remains authoritative; no CAD changes authorized"
     }
   ]
 }

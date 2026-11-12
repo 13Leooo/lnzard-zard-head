@@ -65,3 +65,21 @@ class ReferencesTest(unittest.TestCase):
         self.write([dict(self.entry, path=name)])
         with self.assertRaisesRegex(ValueError, 'outside'):
             refs.validate(self.manifest)
+
+    def test_optional_ai_references_do_not_become_required(self):
+        self.write([dict(self.entry,id=i) for i in refs.REQUIRED_IDS])
+        self.assertEqual(refs.validate(self.manifest,True),[])
+        self.write([dict(self.entry,id='ai-red-7030')])
+        self.assertEqual(set(refs.validate(self.manifest)),refs.REQUIRED_IDS)
+
+    def test_optional_registered_hash_is_checked(self):
+        self.write([dict(self.entry,id='ai-red-7034')])
+        refs.validate(self.manifest)
+        (self.root/'originals/a').write_bytes(b'changed screenshot')
+        with self.assertRaisesRegex(ValueError,'Hash mismatch'):
+            refs.validate(self.manifest)
+
+    def test_optional_cannot_use_root_original_alias(self):
+        self.write([dict(self.entry,id='ai-red-7032',path='zard-front-red.jpg')])
+        with self.assertRaisesRegex(ValueError,'outside'):
+            refs.validate(self.manifest)
