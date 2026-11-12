@@ -43,3 +43,46 @@ class FrontGeometryTests(unittest.TestCase):
                 self.assertAlmostEqual(x*1000+600,pixel[0])
                 self.assertAlmostEqual(850-z*1000,pixel[1])
                 self.assertEqual(y,-depth)
+
+class SymmetryTests(unittest.TestCase):
+    def test_landmarks_and_center_axis(self):
+        data = front.load()
+        for name, point in data['coordinates'].items():
+            if name.endswith('_left'):
+                other = data['coordinates'][name.replace('_left', '_right')]
+                self.assertEqual(other, [1200-point[0], point[1]])
+                x,y,z = front.xyz(point,.025)
+                self.assertEqual(front.xyz(other,.025), (-x,y,z))
+            elif not name.endswith('_right'):
+                self.assertEqual(front.xyz(point)[0], 0)
+
+    def test_eyes_and_three_spike_pairs(self):
+        data = front.load()
+        left,right = data['eyes']
+        self.assertEqual(right['rotation_degrees'], -left['rotation_degrees'])
+        self.assertEqual(right['radii'],left['radii'])
+        for a,b in zip(front.eye_points(left),front.eye_points(right)):
+            self.assertEqual(b,[1200-a[0],a[1]])
+        spikes = {s['id']:s['polygon'] for s in data['spikes']}
+        self.assertEqual(len(spikes),6)
+        for level in ('upper','middle','lower'):
+            a,b = spikes['image-left-'+level],spikes['image-right-'+level]
+            self.assertEqual(b,[[1200-x,y] for x,y in a])
+            # Reflection preserves every edge length and reverses horizontal direction.
+            for i in range(3):
+                self.assertAlmostEqual(math.dist(a[i],a[(i+1)%3]), math.dist(b[i],b[(i+1)%3]))
+
+    def test_right_annotations_cannot_drive_geometry(self):
+        import json
+        raw = json.loads((ROOT/'design/front-landmarks.json').read_text())
+        expected = front.symmetric(raw)
+        raw['coordinates']['chin_right'] = [1000,1200]
+        raw['eyes'][1]['center'] = [1000,1000]
+        raw['spikes'][-1]['polygon'][0] = [1100,1000]
+        actual = front.symmetric(raw)
+        for field in ('coordinates','eyes','spikes'):
+            self.assertEqual(actual[field],expected[field])
+        raw['coordinates']['chin_left'][0] += 3
+        actual = front.symmetric(raw)
+        self.assertEqual(actual['coordinates']['chin_right'][0],
+                         expected['coordinates']['chin_right'][0]-3)

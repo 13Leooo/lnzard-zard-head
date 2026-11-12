@@ -23,6 +23,8 @@ scene = bpy.context.scene
 scene['phase'] = 'Phase 2: front relief, not a wearable or manufacturing model'
 scene['depth_status'] = data['depth_hypotheses']['note']
 scene['source_sha256'] = data['sha256']
+scene['symmetry_axis_world_x'] = 0.0
+scene['symmetry_source_side'] = 'image-left'
 scene.unit_settings.system = 'NONE'
 
 
@@ -93,24 +95,25 @@ def vertex(name, offset=0):
 
 panels = [
     ('ForeheadLeftUpper', ['top_left','top_center','brow_center','brow_left'], red),
-    ('ForeheadRightUpper', ['top_center','top_right','brow_right','brow_center'], red_dark),
     ('ForeheadLeftLower', ['brow_left','brow_center','cheek_center','cheek_left'], red_light),
-    ('ForeheadRightLower', ['brow_center','brow_right','cheek_right','cheek_center'], red),
     ('NoseLeft', ['cheek_left','cheek_center','nose'], red_light),
-    ('NoseRight', ['cheek_center','cheek_right','nose'], red_dark),
     ('CheekLeft', ['top_left','brow_left','cheek_left','nose','mouth_center','mouth_left','temple_left'], red_dark),
-    ('CheekRight', ['top_right','temple_right','mouth_right','mouth_center','nose','cheek_right','brow_right'], red),
     ('MouthLeftPlaceholder', ['jaw_left','mouth_center','v_tip'], black),
-    ('MouthRightPlaceholder', ['mouth_center','jaw_right','v_tip'], black),
     ('MouthLeftSeam', ['mouth_left','mouth_center','jaw_left'], red_dark),
-    ('MouthRightSeam', ['mouth_center','mouth_right','jaw_right'], red_dark),
     ('JawLeft', ['jaw_left','v_tip','chin_left','lower_left'], red_dark),
-    ('JawRight', ['v_tip','jaw_right','lower_right','chin_right'], red_dark),
 ]
+# Build only the left panels, then reflect vertices and reverse winding.
 for name, names, mat in panels:
-    obj = mesh(name, [vertex(n) for n in names], [list(range(len(names)))], mat)
-    obj['status'] = 'Projected front surface; depth hypothetical; no thickness'
-    obj['landmark_ids'] = ','.join(names)
+    points = [vertex(n) for n in names]
+    for mirrored in (False, True):
+        target = name.replace('Left', 'Right') if mirrored else name
+        ids = [n.replace('_left','_right') for n in names] if mirrored else names
+        vertices = [(-x,y,z) for x,y,z in points] if mirrored else points
+        face = list(reversed(range(len(names)))) if mirrored else list(range(len(names)))
+        obj = mesh(target, vertices, [face], mat)
+        obj['status'] = 'Mirrored front surface; depth hypothetical; no thickness'
+        obj['landmark_ids'] = ','.join(ids)
+        obj['symmetry_source'] = name
 for i, names in enumerate(data['ridges']):
     stroke('Ridge_%02d' % i, [vertex(n, .002) for n in names], line)
 stroke('OuterContour', [vertex(n, .002) for n in data['outline']], line, True)

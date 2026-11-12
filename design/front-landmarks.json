@@ -41,5 +41,10 @@
     {"id": "image-right-upper", "polygon": [[905, 485], [846, 531], [876, 588]]},
     {"id": "image-right-middle", "polygon": [[938, 551], [882, 597], [910, 656]]},
     {"id": "image-right-lower", "polygon": [[966, 650], [920, 674], [936, 714]]}
-  ]
+  ],
+  "symmetry": {
+    "axis_image_x": 600,
+    "source_side": "image-left",
+    "policy": "Keep original annotations as evidence; derive all right geometry from image-left, pin unpaired center landmarks to axis."
+  }
 }

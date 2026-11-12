@@ -29,7 +29,7 @@ def review(folder):
     comparison.paste(rendered, (w,48))
     draw = ImageDraw.Draw(comparison)
     draw.text((10,12), 'RED REFERENCE - original pixels', fill='black')
-    draw.text((w+10,12), 'INITIAL FRONT RELIEF - depth hypothetical; guides only', fill='black')
+    draw.text((w+10,12), 'SYMMETRIC FRONT RELIEF - depth hypothetical; guides only', fill='black')
     comparison.save(folder / 'comparison.png')
     overlay = render.copy()
     overlay.putalpha(render.getchannel('A').point(lambda value: round(value*.35)))
@@ -50,7 +50,7 @@ def review(folder):
         draw.line(points+[points[0]],fill='orange',width=2)
     annotations.save(folder/'source-annotations.png')
     hashes = {}
-    for name in ['zard-front-initial.blend', 'front-render.png', 'projection-check.json'] + names[:-1]:
+    for name in ['zard-front-initial.blend', 'front-render.png', 'projection-check.json', 'symmetry-check.json'] + names[:-1]:
         with (folder/name).open('rb') as stream:
             hashes[name] = hashlib.file_digest(stream, 'sha256').hexdigest()
     (folder/'artifact-hashes.json').write_text(json.dumps({'source_sha256':data['sha256'],'files':hashes},indent=2)+'\n')
