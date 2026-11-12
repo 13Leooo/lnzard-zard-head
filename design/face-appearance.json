@@ -1,0 +1,39 @@
+{
+  "baseline_commit": "3fdf37480ac564e665b752f1e82f1f8bdbb9c1f0",
+  "source_blend": "artifacts/phase3/zard-full-head-initial.blend",
+  "source_sha256": "df505976405a2e387ccbf6ba8f04b77512c586d80454cca4d283f1092e40ae84",
+  "status": "Appearance prototype only; all depths and thicknesses below are unapproved Blender-unit hypotheses; no LEDs, wiring or manufacturing claim.",
+  "eye": {
+    "outer_front_depth": 0.055,
+    "outer_back_depth": 0.04,
+    "outer_inner_ratio": 0.9,
+    "dish_depth": 0.042,
+    "inner_ring_depth": 0.052,
+    "inner_ring_back_depth": 0.043,
+    "inner_ring_outer_ratio": 0.6,
+    "inner_ring_inner_ratio": 0.46,
+    "segments": 12,
+    "segment_fill": 0.72,
+    "mount_embed": 0.002
+  },
+  "mouth": {
+    "frame_inset_ratio": 0.94,
+    "frame_front_offset": 0.014,
+    "frame_back_offset": 0.004,
+    "mesh_inset_ratio": 0.91,
+    "backing_offset": 0.005,
+    "wire_offset": 0.009,
+    "wire_radius": 0.00055,
+    "grid_steps": 30
+  },
+  "panels": {
+    "front_offset": 0.004,
+    "rear_offset": 0.025
+  },
+  "spikes": {
+    "front_base_depth": 0.035,
+    "tip_depth": 0.055,
+    "rear_base_depth": -0.002,
+    "section_note": "Triangular projected outline retained; tetrahedral wedge trial, not a recovered cone cross-section"
+  }
+}
