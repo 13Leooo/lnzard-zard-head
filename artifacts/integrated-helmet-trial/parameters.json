@@ -1,0 +1,70 @@
+{
+  "baseline_commit": "1c40d2024f74caa0bc10b3985ff15c6da52835e1",
+  "source_blend": "artifacts/phase3-face-appearance/zard-face-appearance.blend",
+  "source_sha256": "768ce61eeb0f08f039c58cfe82507884510e7752f963cfee7cd0adb5d1e0d721",
+  "status": "Exploratory continuous helmet envelope, not approved final geometry or manufacturing structure",
+  "front_arch": [
+    "chin_left",
+    "lower_left",
+    "jaw_left",
+    "mouth_left",
+    "temple_left",
+    "top_left",
+    "top_center",
+    "top_right",
+    "temple_right",
+    "mouth_right",
+    "jaw_right",
+    "lower_right",
+    "chin_right"
+  ],
+  "left_arch_angles_radians": [
+    -1.1,
+    -0.75,
+    -0.58,
+    -0.48,
+    0.28,
+    1.0,
+    1.5707963267948966
+  ],
+  "edge_subdivisions": 4,
+  "face_skin_offset": 0.004,
+  "section_y": [
+    0,
+    0.015,
+    0.04,
+    0.075,
+    0.12,
+    0.18,
+    0.24,
+    0.3,
+    0.35,
+    0.39,
+    0.425,
+    0.45,
+    0.466,
+    0.475,
+    0.4795
+  ],
+  "blend_end_y": 0.12,
+  "dome_center_y": 0.17,
+  "dome_radius_y": 0.31,
+  "dome_center_z": 0.075,
+  "dome_radius_x": 0.32,
+  "dome_top_radius_z": 0.325,
+  "dome_bottom_radius_z": 0.31,
+  "note": "Front anchors match protected face. Front angular arch eases into rounded side/crown/back sections. Open underside; join, thickness, fit and neck opening not finalized.",
+  "display_material": {
+    "base_color": [
+      0.18,
+      0.012,
+      0.02
+    ],
+    "roughness": 0.7,
+    "metallic": 0.05,
+    "specular_ior_level": 0.15,
+    "note": "Matte red review material suppresses clipped crown highlights; not a final material or finish selection"
+  },
+  "rear_underside_start_y": 0.3,
+  "rear_underside_arc_steps": 8
+}

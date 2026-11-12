@@ -1,0 +1,65 @@
+{
+  "source_sha256": "768ce61eeb0f08f039c58cfe82507884510e7752f963cfee7cd0adb5d1e0d721",
+  "protected_previous_scenes": [
+    "Before_Phase3",
+    "After_Face3D"
+  ],
+  "protected_after_objects": 96,
+  "matched_camera_pairs": 7,
+  "helmet_vertices": 800,
+  "helmet_faces": 792,
+  "front_anchors": 13,
+  "max_face_anchor_distance_units": 0.0,
+  "max_helmet_mirror_distance_units": 0.0,
+  "visible_geometry_points": 4121,
+  "max_visible_mirror_distance_units": 0.0,
+  "tolerance_units": 1e-07,
+  "mirror_negative_control": "detected",
+  "connected_helmet_surface": true,
+  "open_boundary_edges": 72,
+  "helmet_bounds_provisional_mm": {
+    "x": [
+      -134.8862301390703,
+      134.8862301390703
+    ],
+    "y": [
+      -27.52442869912919,
+      203.25732253661766
+    ],
+    "z": [
+      -90.19543868973123,
+      169.30947800868256
+    ]
+  },
+  "rear_max_y_vertex_count": 1,
+  "helmet_to_face_surface_contact_candidates": [
+    {
+      "part": "FacetedCheek_L",
+      "candidate_triangle_pairs": 15
+    },
+    {
+      "part": "FacetedCheek_R",
+      "candidate_triangle_pairs": 22
+    },
+    {
+      "part": "FacetedJaw_L",
+      "candidate_triangle_pairs": 16
+    },
+    {
+      "part": "FacetedJaw_R",
+      "candidate_triangle_pairs": 16
+    },
+    {
+      "part": "Spike_upper_L",
+      "candidate_triangle_pairs": 3
+    },
+    {
+      "part": "Spike_upper_R",
+      "candidate_triangle_pairs": 3
+    }
+  ],
+  "old_unmeasured_head_guide_rear_excess_mm": 11.074912754613031,
+  "head_guide_warning": "Original unmeasured guide is preserved, not resized to fit. Extent test only, not continuous collision or anatomical fitting.",
+  "limitations": "Coincident front boundary and appearance return faces only; source parts unmodified. Open underside, zero thickness, unjoined meshes. BVH surface candidates are not signed collision or manufacturing analysis.",
+  "manufacturing_ready": false
+}
