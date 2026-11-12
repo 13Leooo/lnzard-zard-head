@@ -1,0 +1,50 @@
+{
+  "source": "references/zard-front-red.jpg",
+  "sha256": "12e80648c8d10c64a4f81a4bcd8b336e9af27584db4d8eb576a543ecfd3a076b",
+  "image_size": [1195, 1536],
+  "method": "Manual image-space trace; origin top-left; x right; y down. Not a calibrated measurement.",
+  "uncertainty_px": 8,
+  "coordinates": {
+    "top_left": [370, 500], "top_center": [600, 481], "top_right": [830, 502],
+    "brow_left": [422, 580], "brow_center": [600, 551], "brow_right": [779, 582],
+    "cheek_left": [498, 693], "cheek_center": [600, 721], "cheek_right": [698, 692],
+    "nose": [600, 844],
+    "temple_left": [293, 654], "temple_right": [914, 653],
+    "mouth_left": [294, 857], "mouth_center": [600, 851], "mouth_right": [914, 858],
+    "jaw_left": [294, 877], "jaw_right": [913, 879],
+    "v_tip": [601, 1037], "chin_left": [481, 1063], "chin_right": [788, 1067],
+    "lower_left": [302, 916], "lower_right": [897, 920]
+  },
+  "depth_hypotheses": {
+    "note": "Uncalibrated bas-relief only. Blender units arbitrary; 1000 image px per unit. No physical scale or rear shell.",
+    "outer": 0.0, "brow": 0.025, "center": 0.065, "nose": 0.115,
+    "jaw": 0.02, "v_tip": 0.09, "guides": 0.13
+  },
+  "outline": ["top_left", "top_center", "top_right", "temple_right", "mouth_right", "jaw_right", "lower_right", "chin_right", "v_tip", "chin_left", "lower_left", "jaw_left", "mouth_left", "temple_left"],
+  "ridges": [
+    ["top_center", "brow_center", "cheek_center", "nose"],
+    ["top_left", "brow_left", "cheek_left", "nose"],
+    ["top_right", "brow_right", "cheek_right", "nose"],
+    ["cheek_left", "cheek_center", "cheek_right"],
+    ["mouth_left", "mouth_center", "mouth_right"],
+    ["jaw_left", "v_tip", "jaw_right"],
+    ["mouth_center", "v_tip"]
+  ],
+  "eyes": [
+    {"id": "image-left", "center": [380, 697], "radii": [84, 96], "rotation_degrees": -10},
+    {"id": "image-right", "center": [822, 697], "radii": [84, 96], "rotation_degrees": -10}
+  ],
+  "spikes": [
+    {"id": "image-left-upper", "polygon": [[299, 490], [356, 532], [325, 588]]},
+    {"id": "image-left-middle", "polygon": [[267, 555], [320, 598], [291, 655]]},
+    {"id": "image-left-lower", "polygon": [[240, 655], [288, 675], [271, 714]]},
+    {"id": "image-right-upper", "polygon": [[905, 485], [846, 531], [876, 588]]},
+    {"id": "image-right-middle", "polygon": [[938, 551], [882, 597], [910, 656]]},
+    {"id": "image-right-lower", "polygon": [[966, 650], [920, 674], [936, 714]]}
+  ],
+  "symmetry": {
+    "axis_image_x": 600,
+    "source_side": "image-left",
+    "policy": "Keep original annotations as evidence; derive all right geometry from image-left, pin unpaired center landmarks to axis."
+  }
+}

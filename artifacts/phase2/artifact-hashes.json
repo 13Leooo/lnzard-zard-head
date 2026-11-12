@@ -1,0 +1,12 @@
+{
+  "source_sha256": "12e80648c8d10c64a4f81a4bcd8b336e9af27584db4d8eb576a543ecfd3a076b",
+  "files": {
+    "zard-front-initial.blend": "1c2f73179cecf41df10879821fdd0ab14791b6509aeb4a7864aa706051b32d70",
+    "front-render.png": "3bb6ca14b76d29cf96501adf93a3da415dde50e54f10310fb65ea18c9701883d",
+    "projection-check.json": "e633ce3fd466ef5fc1a913efca079392075b7c26fe591305e80a7f5d94dfb6c8",
+    "symmetry-check.json": "95c6cbb30ce8b853f27e6ec149b89f10f65cc12b74b63860b3de8f733b1da1eb",
+    "comparison.png": "e17dfdeae958272573412ee66fde7764399818207398688d5711460d35455dc7",
+    "overlay.png": "08f59e658ca5bc9ef15314fe702e81693275acf4ba0c9b6b9833501dbc0c8018",
+    "source-annotations.png": "b87c84d23587487732566ab34ece649a396300ed7546dd5b37d0375044809b3f"
+  }
+}

@@ -12,3 +12,12 @@ Phase 1 は仕様、原本管理、3D復元・比較の基盤構築です。完�
 - [Blender実行手順](scripts/blender/README.md)
 
 基本テスト: `python3 -m unittest discover -s tests -v`
+
+## Phase 2 — 正面形状の初期復元
+
+[復元方法・不一致・再生成手順](docs/phase2-front-review.md)。
+[Blenderソース](artifacts/phase2/zard-front-initial.blend) / [正面レンダリング](artifacts/phase2/front-render.png) /
+[元画像との比較](artifacts/phase2/comparison.png) / [重ね合わせ](artifacts/phase2/overlay.png)。
+
+正面を追った浅い立体で、奥行き・実寸は未確定。目とトゲはガイド、口は仮面です。
+Phase 2の画像を含む検査には `scripts/blender/requirements.txt` のPillowが必要です。

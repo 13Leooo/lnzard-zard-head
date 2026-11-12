@@ -1,0 +1,13 @@
+{
+  "axis_world_x": 0,
+  "tolerance_world_units": 1e-07,
+  "max_reflection_error_world_units": 0.0,
+  "points_checked": 503,
+  "mesh_faces": 16,
+  "curve_segments": 244,
+  "eyes": 2,
+  "spikes_left": 3,
+  "spikes_right": 3,
+  "scope": "Stored world-space mesh vertices/faces and curve control points/segments; not image similarity or manufacturing validation",
+  "asymmetric_edit_negative_control": "detected"
+}
