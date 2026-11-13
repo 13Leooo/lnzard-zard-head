@@ -1,0 +1,32 @@
+part,feature_id,description,red-front,silver-side,7030,7032,7034
+forehead,F01,前面中央の額上端,"[600, 481] / medium","[575, 462] / medium","[247, 580] / medium","[237, 582] / medium",unobserved
+forehead,F02L,額上端・正面左,"[370, 500] / medium",unobserved,unobserved,unobserved,unobserved
+forehead,F02R,額上端・正面右／近側候補,"[830, 502] / medium","[894, 472] / tentative","[384, 585] / tentative","[341, 585] / tentative","[271, 468] / tentative"
+central_armor,F03L,鼻上部の左稜線折点,"[498, 693] / medium","[333, 748] / tentative",unobserved,unobserved,unobserved
+central_armor,F03C,鼻上部の中央稜線折点,"[600, 721] / medium","[397, 792] / tentative","[170, 714] / tentative",unobserved,unobserved
+central_armor,F03R,鼻上部の右稜線折点,"[698, 692] / medium","[548, 750] / tentative","[236, 696] / tentative",unobserved,unobserved
+central_armor,F04,鼻先の下端,"[600, 844] / medium","[300, 960] / medium","[130, 786] / medium","[102, 769] / medium","[107, 696] / medium"
+cheek_L,S01L,眼外側装甲の上側接続点,"[293, 654] / medium",unobserved,unobserved,unobserved,unobserved
+cheek_R,S01R,眼外側装甲の上側接続点,"[914, 653] / medium","[984, 750] / tentative","[420, 704] / tentative","[362, 694] / tentative",unobserved
+cheek_L,S02L,後方楔の尖端,unobserved,unobserved,unobserved,unobserved,unobserved
+cheek_R,S02R,後方楔の尖端,unobserved,"[1275, 870] / tentative","[543, 752] / tentative","[507, 741] / tentative","[475, 570] / tentative"
+cheek_L,S03L,後方楔の下側折点,unobserved,unobserved,unobserved,unobserved,unobserved
+cheek_R,S03R,後方楔の下側折点,unobserved,"[1128, 997] / tentative","[480, 808] / tentative","[431, 792] / tentative","[402, 641] / tentative"
+cheek_L,S04L,眼周囲装甲の下側接続点,unobserved,unobserved,unobserved,unobserved,unobserved
+cheek_R,S04R,眼周囲装甲の下側接続点,unobserved,"[928, 976] / tentative","[399, 801] / tentative","[330, 785] / tentative","[291, 658] / tentative"
+mouth_jaw,M01L,V口の上縁外端・左,"[299, 856] / medium","[245, 958] / tentative","[107, 788] / tentative",unobserved,unobserved
+mouth_jaw,M01R,V口の上縁外端・右,"[907, 858] / medium","[915, 986] / tentative","[394, 802] / tentative","[326, 784] / tentative","[289, 657] / tentative"
+mouth_jaw,M02L,V口の下斜線外端・左,"[297, 877] / medium","[292, 983] / tentative","[126, 801] / tentative",unobserved,unobserved
+mouth_jaw,M02R,V口の下斜線外端・右,"[903, 880] / medium","[970, 1007] / tentative","[416, 813] / tentative","[358, 793] / tentative","[324, 659] / tentative"
+mouth_jaw,M03L,V下端の左側線端,"[582, 1031] / medium","[378, 1207] / tentative","[162, 892] / tentative",unobserved,unobserved
+mouth_jaw,M03R,V下端の右側線端,"[616, 1032] / medium","[410, 1207] / tentative","[179, 891] / tentative","[146, 863] / tentative","[191, 765] / tentative"
+mouth_jaw,J01L,顎外形の下側折点・左,unobserved,unobserved,unobserved,unobserved,unobserved
+mouth_jaw,J01R,顎外形の下側折点・右,unobserved,unobserved,unobserved,unobserved,"[312, 759] / tentative"
+mouth_jaw,J02,顎下外形の中央最下点,unobserved,unobserved,unobserved,unobserved,unobserved
+rear_shell,B01,後頭部外装の境界点・未観測,unobserved,unobserved,unobserved,unobserved,unobserved
+spike_L1,TL1,L側第1トゲ先端（側面では前→後の候補）,"[299, 490] / medium",unobserved,unobserved,unobserved,unobserved
+spike_L2,TL2,L側第2トゲ先端（側面では前→後の候補）,"[267, 555] / medium",unobserved,unobserved,unobserved,unobserved
+spike_L3,TL3,L側第3トゲ先端（側面では前→後の候補）,"[240, 655] / medium",unobserved,unobserved,unobserved,unobserved
+spike_R1,TR1,R側第1トゲ先端（側面では前→後の候補）,"[905, 485] / medium","[1117, 436] / tentative","[475, 568] / tentative","[444, 569] / tentative","[374, 416] / tentative"
+spike_R2,TR2,R側第2トゲ先端（側面では前→後の候補）,"[938, 551] / medium","[1210, 547] / tentative","[515, 611] / tentative","[489, 612] / tentative","[432, 447] / tentative"
+spike_R3,TR3,R側第3トゲ先端（側面では前→後の候補）,"[966, 650] / medium","[1302, 697] / tentative","[558, 679] / tentative","[527, 676] / tentative","[491, 496] / tentative"

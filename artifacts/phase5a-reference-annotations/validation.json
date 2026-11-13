@@ -1,0 +1,55 @@
+{
+  "observed_manual_points": 194,
+  "unobserved_records": 72,
+  "polylines": 68,
+  "protected_files_unchanged": 52,
+  "annotation_accuracy": "NOT established by these checks; visual review required",
+  "models_opened_or_changed": false,
+  "annotation_data_sha256": "3bc23a213b8fbca66ee2563cbf6776ac9104f03088b012bece31a2996c532eef",
+  "protected_inputs_sha256": "d6f61785a626a8ab1e90f1523a18832d1a62d8bb4069d69defc76fb3ff299c49",
+  "overlay_sizes": {
+    "red-front": [
+      1195,
+      1536
+    ],
+    "silver-side": [
+      1528,
+      1536
+    ],
+    "7030": [
+      658,
+      1536
+    ],
+    "7032": [
+      658,
+      1536
+    ],
+    "7034": [
+      658,
+      1536
+    ]
+  },
+  "generated_files_sha256": {
+    "7030-detail.png": "7c74181625f85e61db3b387354cd8676f82a1178a87360b851897e7dd03d487c",
+    "7030-evidence.png": "ff5b38368e7bb5bb483c0be453caf42cdcb7197a557210044b75eeaa84d625f8",
+    "7030-overlay.png": "4f979078e53d66d2c74abec53c49340193d7d5870229fcb04ac217c99760e2cd",
+    "7032-detail.png": "411aa9063650d585bebd2fce960019eccd0c6927b8013f11f440a7fe1fc4c40e",
+    "7032-evidence.png": "ab562ea8ae1ce8f0aca6d58d864d07fb72b5f1f82ce44053d355d0f7d443377e",
+    "7032-overlay.png": "dff302d80e65c7e21f4a39e302871ccbbb9a0788c2c28ea35bda11da44e748d5",
+    "7034-detail.png": "a48a3432f99c6f44fc17803c2a748a920b910635e68c1b5cdf4277c6d77105d5",
+    "7034-evidence.png": "3d07932d68931d06dbd2fc16be90eec720c995da6f1e66fb6458ff97f9da52e0",
+    "7034-overlay.png": "e3eb6573acd0e4a67f34a42cd39d04291d85e9d3ad78d98ac138758167e2d201",
+    "correspondence.csv": "05b6752d8ae3a03307ac82f212274aed7b31267be6d7594363e28d3b67cb8332",
+    "correspondence.md": "ed0a73365450c7d1e7853491e7513debbaee8743392c2989421db88a9a88d089",
+    "observations.csv": "a958e61299fd560e2d48477e2281e1e37faaa6c87d475b17f42cd7325bc12f57",
+    "overview.png": "59c9b565b7b6ffe562a03f2a94f87b64f3af45b6e5ad6766fc06506ff9a87677",
+    "part-correspondence.csv": "b94c5dd16ac183db9311ca64913f9b288367f8936d2a94949754b06c716b0567",
+    "red-front-7034-part-map.png": "11a3d4d094499854f812850ddc2def5c797bdf1bd6841395459ed232a9a9b5c7",
+    "red-front-detail.png": "3dc5102f8a09dbd4ae8f9ca9d853bea86a0d8022d0f9eaa30f7b5e3362ae2f03",
+    "red-front-evidence.png": "155b26a224624c54bc0d73a9237bf3d8b88813c75f98d7344ae3ee49816594e0",
+    "red-front-overlay.png": "bf0aad539e9eb010eb34770dd562e05c8d911bd73c5b0d7588093067007ec40c",
+    "silver-side-detail.png": "f405a955a3f0032fe1e1923b96a2b93d715d7e54031d9bcb76ece4c61312c5a0",
+    "silver-side-evidence.png": "2bfe45d9103a3e3e903eab76c6905a36d2943d334c8838e080fa734bdc634535",
+    "silver-side-overlay.png": "fb7e380030998b67b492cc7e367bccfc2f598bc1adc56913b21ec9270787a072"
+  }
+}
