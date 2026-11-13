@@ -1,0 +1,77 @@
+{
+  "protected_baseline_files_unchanged": 323,
+  "cross_part_max_XZ_triangle_overlap_area": 0,
+  "intersection_interpretation": "Disjoint projected interiors imply no cross-part interior intersection for these patches; shared boundary is intentional. Open surfaces have no wall/clearance validation.",
+  "shared_seam_max_gap": 0.0,
+  "native_vs_analytic_projection_max_px": 0.0002048471792318756,
+  "reprojection": {
+    "red-front": {
+      "observations": 7,
+      "mean_px": 0.7454689060911118,
+      "max_px": 1.4889776380629944,
+      "warning": "training-set soft reprojection residual; not independent geometry validation"
+    },
+    "silver-side": {
+      "observations": 9,
+      "mean_px": 2.4283293281415865,
+      "max_px": 4.782629384682344,
+      "warning": "training-set soft reprojection residual; not independent geometry validation"
+    },
+    "7030": {
+      "observations": 8,
+      "mean_px": 1.682570226433139,
+      "max_px": 4.302428380166912,
+      "warning": "training-set soft reprojection residual; not independent geometry validation"
+    },
+    "7032": {
+      "observations": 6,
+      "mean_px": 1.895102487408958,
+      "max_px": 3.5221831001440576,
+      "warning": "training-set soft reprojection residual; not independent geometry validation"
+    },
+    "7034": {
+      "observations": 5,
+      "mean_px": 0.6832271941840604,
+      "max_px": 1.1711169757924542,
+      "warning": "training-set soft reprojection residual; not independent geometry validation"
+    }
+  },
+  "reconstruction_sha256": "bff61bfb4ccd86750bf7a50dc142f5fd7e5d27a7a9ffdfb8c9e423b982ff8146",
+  "blender_sha256": "d4e2d288aa1b87e140c35ff0a0cfab0f2afa86c8b7d7ad17e030f2537ed3e0df",
+  "stop": "No Phase5B-2 without review.",
+  "files_sha256": {
+    "7034-render.png": "056be73eed7885609dda84ec6b0f1661ac3e847397f6b6b658666317ad4a1147",
+    "silver-side-camera-sensitivity.png": "6c6448346e19da4d413ee5d5122caf823686c5b6ba88228f136f9a5f31e3dcaa",
+    "7034-projection-overlay.png": "d6a4ee92ea6616fa24f7445db51292268e0e7c1a8c2e79f888787ed9f225ca6a",
+    "7030-camera-sensitivity.png": "c45d5ade4e20ee019bd0de52760717508e79a729dcc3bcdd21ee45bb5e327014",
+    "7034-comparison.png": "d1004d05872be97ecde329a0f2f23ebad2ec6c814252c68ccbb98a2be86f43e7",
+    "silver-side-comparison.png": "309be9b43687ddee6240d9b8126f9e635ea6a9be72cf6a0dbfb3806e22c651ed",
+    "red-front-projection-overlay.png": "7de3860d36ecbba74a2ec4b82525e0e82b41ff1d41f4b4b0bc5b8fdcc8d13c20",
+    "silver-side-reference-points.png": "fc8100b4c98bb59977d4cd79fc160ff7cd1ea244c6976ac7b3d8f1590205f1da",
+    "build-proof.json": "fff9e2837a1f0a4705450b401e47b3a8b4a64b3dcdb039176b4cceaff5aac512",
+    "silver-side-projection-overlay.png": "626d6a7728d75d97e03af6f7763f6b1adaefb4f9a3f99fe6beb614c8ae223989",
+    "7034-reference-points.png": "f9b15e4187b370dad8e4b3cd5d0f91f71c681772abeae1137453baf0d807bdec",
+    "red-front-render.png": "1a4cee4c5c8281ad1a86017f18ab68a70758eaf8217e840733c98308fdf43d8e",
+    "7032-reference-points.png": "f2d0519e5c202db3fe5faf75ad086afac11c31150b93bd877617153f04c8db29",
+    "zard-phase5b1-two-armor-trial.blend": "d4e2d288aa1b87e140c35ff0a0cfab0f2afa86c8b7d7ad17e030f2537ed3e0df",
+    "7034-camera-sensitivity.png": "2a14b76431ab02c61f24b570e81eb666c0428227aba8a4454b53d817d1d403d8",
+    "control-point-correspondence.csv": "110d991d41eb26d2adc1b8be8f3eea3deed2bba0e8f88f2f37e1bba4872e36f8",
+    "7032-camera-sensitivity.png": "eb7fb870e286a00f7b6042dba48347dd74f7127b48b7f23f9ee59dc4240c4fcc",
+    "7030-projection-overlay.png": "5fc37ac021a1b33504c33f0c2f6d4dbdd931e54c58b8c25ce926dc4ae096e2fd",
+    "7030-render.png": "5f3094dd4be92d87764655f732ed2efc2e9725b3c7dfae4b772d0ec35d479d09",
+    "red-front-camera-sensitivity.png": "ffae8b15442a8ea475f058f353e8ac4eb81dc86ff2316c4bf8ed5dd8c8893508",
+    "silver-side-render.png": "551b96cf2611122eaf34fea2a2a85949e7796daee7d25c07979d860f27ed8cdf",
+    "red-front-reference-points.png": "5292c8a99f15dc5a94222944d07f7bc6490109388091bf47197a905269a4acbe",
+    "7032-comparison.png": "636cb2043a49a3cc9d27c96ba3bb9e18d445710d906d6ca09000d2792fcb616d",
+    "7032-render.png": "87a44cf2b415c1c8d247bca9b424c837e38daaaf58576144647a55c04615c4b1",
+    "reprojection-residuals.csv": "f3a2f85dbb7f1a5706e282cb7d37f0727aeffdb2c4015adef50db1034908f5e3",
+    "control-point-correspondence.md": "ae7bddaa0cabf7405c27992c1beb98ec7e902cb3756189249ef82736aeae77aa",
+    "red-front-comparison.png": "336e3742767074946c445462237edfd94c9df45fc4b01188992a994d60968518",
+    "7032-projection-overlay.png": "4e3b66bcc21a08c3b6701ea0605473a0686fd5a10be3fc7f97af0ee5d216abb6",
+    "render-proof.json": "6d494d72dc690f30cb67ee65e36b7e78afc9b91339cfcb18703e768c8dc82310",
+    "comparison-overview.png": "467e1a2e2b198530e13cab26ab3b3ac37fedce2d83924f4dd6d9c55828dc1192",
+    "7030-reference-points.png": "bfc2c429c029a40b6e9c56ca0d9e70a4fe5afbd71f2fc2368380ee48eed40803",
+    "mesh-vertex-map.json": "c94cac5cc3fdb07233fef7e0d76a51648944412dc41f9c562e1ef1daef3b06b2",
+    "7030-comparison.png": "7f21ad3ca43b34dd25f07daf4cdc6c7a26d13df60fa5eabcd3b67c4396346061"
+  }
+}
