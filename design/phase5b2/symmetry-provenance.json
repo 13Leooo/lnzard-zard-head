@@ -1,0 +1,763 @@
+{
+  "phase": "5B-2",
+  "baseline": "5769edc89ae237a2cd9cd5e36f137b06043d385e",
+  "mirror_plane": "X=0",
+  "transform": "x_left=-x_right; y_left=y_right; z_left=z_right",
+  "face_rule": "mirror positions and reverse vertex order; no normal flip modifier",
+  "central_changes": [
+    {
+      "id": "F02L",
+      "before": [
+        -1.1107795238494873,
+        -0.0019402368925511837,
+        0.9040020108222961
+      ],
+      "after": [
+        -1.1139739751815796,
+        0.553989589214325,
+        1.0329195261001587
+      ],
+      "source": "mirror of F02R",
+      "status": "mirror_estimate_replaces_asymmetric_estimate"
+    },
+    {
+      "id": "F03L",
+      "before": [
+        -0.49233102798461914,
+        -0.5409924387931824,
+        -0.15161386132240295
+      ],
+      "after": [
+        -0.4747048616409302,
+        -0.3680405914783478,
+        -0.11500503867864609
+      ],
+      "source": "mirror of F03R",
+      "status": "mirror_estimate_replaces_asymmetric_estimate"
+    }
+  ],
+  "controls": {
+    "F01": {
+      "xyz": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "status": "unchanged_5B1_3D_estimate_from_2D_constraints",
+      "source_control": "F01",
+      "source_phase5b1_observations": [
+        {
+          "observation_id": "red-front:F01",
+          "xy": [
+            600,
+            481
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "silver-side:F01",
+          "xy": [
+            575,
+            462
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1.3
+        },
+        {
+          "observation_id": "7030:F01",
+          "xy": [
+            247,
+            580
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "7032:F01",
+          "xy": [
+            237,
+            582
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        }
+      ],
+      "object_vertices": [
+        {
+          "object": "CentralArmor",
+          "index": 0
+        }
+      ]
+    },
+    "F02L": {
+      "xyz": [
+        -1.1139739751815796,
+        0.553989589214325,
+        1.0329195261001587
+      ],
+      "status": "mirror_estimate_not_left_observation",
+      "source_control": "F02R",
+      "source_phase5b1_observations": [
+        {
+          "observation_id": "red-front:F02R",
+          "xy": [
+            830,
+            502
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "silver-side:F02R",
+          "xy": [
+            894,
+            472
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:F02R",
+          "xy": [
+            384,
+            585
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7032:F02R",
+          "xy": [
+            341,
+            585
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7034:F02R",
+          "xy": [
+            271,
+            468
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.54
+        }
+      ],
+      "object_vertices": [
+        {
+          "object": "CentralArmor",
+          "index": 1
+        },
+        {
+          "object": "LeftWedgeArmor",
+          "index": 2
+        }
+      ]
+    },
+    "F03L": {
+      "xyz": [
+        -0.4747048616409302,
+        -0.3680405914783478,
+        -0.11500503867864609
+      ],
+      "status": "mirror_estimate_not_left_observation",
+      "source_control": "F03R",
+      "source_phase5b1_observations": [
+        {
+          "observation_id": "red-front:F03R",
+          "xy": [
+            698,
+            692
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "silver-side:F03R",
+          "xy": [
+            548,
+            750
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:F03R",
+          "xy": [
+            236,
+            696
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        }
+      ],
+      "object_vertices": [
+        {
+          "object": "CentralArmor",
+          "index": 2
+        },
+        {
+          "object": "LeftWedgeArmor",
+          "index": 4
+        }
+      ]
+    },
+    "F03C": {
+      "xyz": [
+        0.0,
+        -0.645770788192749,
+        -0.31727612018585205
+      ],
+      "status": "unchanged_5B1_3D_estimate_from_2D_constraints",
+      "source_control": "F03C",
+      "source_phase5b1_observations": [
+        {
+          "observation_id": "red-front:F03C",
+          "xy": [
+            600,
+            721
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "silver-side:F03C",
+          "xy": [
+            397,
+            792
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:F03C",
+          "xy": [
+            170,
+            714
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        }
+      ],
+      "object_vertices": [
+        {
+          "object": "CentralArmor",
+          "index": 3
+        }
+      ]
+    },
+    "F03R": {
+      "xyz": [
+        0.4747048616409302,
+        -0.3680405914783478,
+        -0.11500503867864609
+      ],
+      "status": "unchanged_5B1_3D_estimate_from_2D_constraints",
+      "source_control": "F03R",
+      "source_phase5b1_observations": [
+        {
+          "observation_id": "red-front:F03R",
+          "xy": [
+            698,
+            692
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "silver-side:F03R",
+          "xy": [
+            548,
+            750
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:F03R",
+          "xy": [
+            236,
+            696
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        }
+      ],
+      "object_vertices": [
+        {
+          "object": "CentralArmor",
+          "index": 4
+        },
+        {
+          "object": "RightWedgeArmor",
+          "index": 4
+        }
+      ]
+    },
+    "F02R": {
+      "xyz": [
+        1.1139739751815796,
+        0.553989589214325,
+        1.0329195261001587
+      ],
+      "status": "unchanged_5B1_3D_estimate_from_2D_constraints",
+      "source_control": "F02R",
+      "source_phase5b1_observations": [
+        {
+          "observation_id": "red-front:F02R",
+          "xy": [
+            830,
+            502
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "silver-side:F02R",
+          "xy": [
+            894,
+            472
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:F02R",
+          "xy": [
+            384,
+            585
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7032:F02R",
+          "xy": [
+            341,
+            585
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7034:F02R",
+          "xy": [
+            271,
+            468
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.54
+        }
+      ],
+      "object_vertices": [
+        {
+          "object": "CentralArmor",
+          "index": 5
+        },
+        {
+          "object": "RightWedgeArmor",
+          "index": 2
+        }
+      ]
+    },
+    "F04": {
+      "xyz": [
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "status": "unchanged_5B1_3D_estimate_from_2D_constraints",
+      "source_control": "F04",
+      "source_phase5b1_observations": [
+        {
+          "observation_id": "red-front:F04",
+          "xy": [
+            600,
+            844
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "silver-side:F04",
+          "xy": [
+            300,
+            960
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1.3
+        },
+        {
+          "observation_id": "7030:F04",
+          "xy": [
+            130,
+            786
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "7032:F04",
+          "xy": [
+            102,
+            769
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "7034:F04",
+          "xy": [
+            107,
+            696
+          ],
+          "identity_status": "medium",
+          "soft_weight": 3
+        }
+      ],
+      "object_vertices": [
+        {
+          "object": "CentralArmor",
+          "index": 6
+        },
+        {
+          "object": "RightWedgeArmor",
+          "index": 5
+        },
+        {
+          "object": "LeftWedgeArmor",
+          "index": 5
+        }
+      ]
+    },
+    "S03R": {
+      "xyz": [
+        1.446486473083496,
+        1.6735491752624512,
+        -0.6789385080337524
+      ],
+      "status": "unchanged_5B1_3D_estimate_from_2D_constraints",
+      "source_control": "S03R",
+      "source_phase5b1_observations": [
+        {
+          "observation_id": "silver-side:S03R",
+          "xy": [
+            1128,
+            997
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:S03R",
+          "xy": [
+            480,
+            808
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7032:S03R",
+          "xy": [
+            431,
+            792
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7034:S03R",
+          "xy": [
+            402,
+            641
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.54
+        }
+      ],
+      "object_vertices": [
+        {
+          "object": "RightWedgeArmor",
+          "index": 0
+        }
+      ]
+    },
+    "S02R": {
+      "xyz": [
+        1.286684274673462,
+        2.426931142807007,
+        -0.05593928322196007
+      ],
+      "status": "unchanged_5B1_3D_estimate_from_2D_constraints",
+      "source_control": "S02R",
+      "source_phase5b1_observations": [
+        {
+          "observation_id": "silver-side:S02R",
+          "xy": [
+            1275,
+            870
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:S02R",
+          "xy": [
+            543,
+            752
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7032:S02R",
+          "xy": [
+            507,
+            741
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7034:S02R",
+          "xy": [
+            475,
+            570
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.54
+        }
+      ],
+      "object_vertices": [
+        {
+          "object": "RightWedgeArmor",
+          "index": 1
+        }
+      ]
+    },
+    "S04R": {
+      "xyz": [
+        1.600000023841858,
+        0.5907668471336365,
+        -0.808577835559845
+      ],
+      "status": "unchanged_5B1_3D_estimate_from_2D_constraints",
+      "source_control": "S04R",
+      "source_phase5b1_observations": [
+        {
+          "observation_id": "silver-side:S04R",
+          "xy": [
+            928,
+            976
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:S04R",
+          "xy": [
+            399,
+            801
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7032:S04R",
+          "xy": [
+            330,
+            785
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7034:S04R",
+          "xy": [
+            291,
+            658
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.54
+        }
+      ],
+      "object_vertices": [
+        {
+          "object": "RightWedgeArmor",
+          "index": 3
+        }
+      ]
+    },
+    "S03L": {
+      "xyz": [
+        -1.446486473083496,
+        1.6735491752624512,
+        -0.6789385080337524
+      ],
+      "status": "mirror_estimate_not_left_observation",
+      "source_control": "S03R",
+      "source_phase5b1_observations": [
+        {
+          "observation_id": "silver-side:S03R",
+          "xy": [
+            1128,
+            997
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:S03R",
+          "xy": [
+            480,
+            808
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7032:S03R",
+          "xy": [
+            431,
+            792
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7034:S03R",
+          "xy": [
+            402,
+            641
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.54
+        }
+      ],
+      "object_vertices": [
+        {
+          "object": "LeftWedgeArmor",
+          "index": 0
+        }
+      ]
+    },
+    "S02L": {
+      "xyz": [
+        -1.286684274673462,
+        2.426931142807007,
+        -0.05593928322196007
+      ],
+      "status": "mirror_estimate_not_left_observation",
+      "source_control": "S02R",
+      "source_phase5b1_observations": [
+        {
+          "observation_id": "silver-side:S02R",
+          "xy": [
+            1275,
+            870
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:S02R",
+          "xy": [
+            543,
+            752
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7032:S02R",
+          "xy": [
+            507,
+            741
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7034:S02R",
+          "xy": [
+            475,
+            570
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.54
+        }
+      ],
+      "object_vertices": [
+        {
+          "object": "LeftWedgeArmor",
+          "index": 1
+        }
+      ]
+    },
+    "S04L": {
+      "xyz": [
+        -1.600000023841858,
+        0.5907668471336365,
+        -0.808577835559845
+      ],
+      "status": "mirror_estimate_not_left_observation",
+      "source_control": "S04R",
+      "source_phase5b1_observations": [
+        {
+          "observation_id": "silver-side:S04R",
+          "xy": [
+            928,
+            976
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:S04R",
+          "xy": [
+            399,
+            801
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7032:S04R",
+          "xy": [
+            330,
+            785
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7034:S04R",
+          "xy": [
+            291,
+            658
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.54
+        }
+      ],
+      "object_vertices": [
+        {
+          "object": "LeftWedgeArmor",
+          "index": 3
+        }
+      ]
+    }
+  },
+  "no_refit": true,
+  "left_observations_used": false,
+  "right_evidence": "2D manually observed anchors from5A; all3D depths remain5B1 estimates",
+  "scope": "3 open armor surfaces only; no eyes/mouth/chin/spikes/rear/manufacturing",
+  "source_blend_sha256": "d4e2d288aa1b87e140c35ff0a0cfab0f2afa86c8b7d7ad17e030f2537ed3e0df",
+  "new_blend_sha256": "22ca6509c1725ab548c6e30a23eab02c4850161e17e49fea08d6a83dc3a63d03",
+  "7034_camera": "copied unchanged from5B1 Ref_7034; same native658x1536; same5B1 lights; samples16 vs12",
+  "regular_views": "front0/0; oblique +/-45/8; sides +/-90/0; target(0,.7,0), orthographic4.6,960x960; symmetric lighting",
+  "caution": "Left points reference mirrored R source controls; existing5A L observations are preserved but not fitted."
+}
