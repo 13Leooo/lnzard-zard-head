@@ -1,0 +1,121 @@
+{
+  "armor_exactly_unchanged": true,
+  "armor_mirror_error": 0.0,
+  "central_mirror_error": 0.0,
+  "armor_shared_seam_gap": 0.0,
+  "source_camera_armor_projection_change_px": {
+    "red-front": 0,
+    "silver-side": 0,
+    "7030": 0,
+    "7032": 0,
+    "7034": 0
+  },
+  "reload_unchanged": true,
+  "only_right_eye_added": true,
+  "mounting_samples": {
+    "EyeR_OuterRing": {
+      "samples": 24192,
+      "missing_armor_rays": 0,
+      "min_signed_gap_along_support_normal": 0.014023900032043457,
+      "max_signed_gap_along_support_normal": 0.045000433921813965,
+      "min_normal_component_gap": 0.009104677459133015,
+      "max_normal_component_gap": 0.045000190976987486,
+      "sampling": "saved mesh evaluated triangles: vertices/edge midpoints/centroids; not an exhaustive volume or fastener validation"
+    },
+    "EyeR_AnnularSupport": {
+      "samples": 24192,
+      "missing_armor_rays": 0,
+      "min_signed_gap_along_support_normal": -0.009597063064575195,
+      "max_signed_gap_along_support_normal": 0.022000432014465332,
+      "min_normal_component_gap": -0.009597062099275355,
+      "max_normal_component_gap": 0.02200019138304432,
+      "sampling": "saved mesh evaluated triangles: vertices/edge midpoints/centroids; not an exhaustive volume or fastener validation"
+    }
+  },
+  "ring_support_contact": {
+    "blend_sha256": "e5ab0cea4fe1db837d01269a06bbb0652e5eb9369d2b0443898cba1f058bc5cc",
+    "sample_count": 2400,
+    "missing_support_hits": 0,
+    "ring_base_to_support_top_signed_gap_min": -0.0033949613571166992,
+    "ring_base_to_support_top_signed_gap_max": 6.23464584350586e-05,
+    "method": "all ring base vertices + bottom triangle centroids, ray along supporting-facet normal; negative = shallow ring/support overlap; not manufacturing joint validation"
+  },
+  "outline_native_vs_fit_max_px": 0.000204242510972195,
+  "source_contour_residuals": {
+    "red-front": {
+      "samples": 8,
+      "mean_px": 13.890429228371751,
+      "max_px": 25.228072465349143,
+      "interpretation": "fitted point-to-projected-curve discrepancy; not physical shape error or independent validation"
+    },
+    "silver-side": {
+      "samples": 9,
+      "mean_px": 11.03396653978682,
+      "max_px": 17.582645182239563,
+      "interpretation": "fitted point-to-projected-curve discrepancy; not physical shape error or independent validation"
+    },
+    "7030": {
+      "samples": 9,
+      "mean_px": 6.460176362212696,
+      "max_px": 14.150155071839881,
+      "interpretation": "fitted point-to-projected-curve discrepancy; not physical shape error or independent validation"
+    },
+    "7032": {
+      "samples": 9,
+      "mean_px": 5.021320922535554,
+      "max_px": 11.687633277527924,
+      "interpretation": "fitted point-to-projected-curve discrepancy; not physical shape error or independent validation"
+    },
+    "7034": {
+      "samples": 10,
+      "mean_px": 6.399197631969367,
+      "max_px": 14.379004704147322,
+      "interpretation": "fitted point-to-projected-curve discrepancy; not physical shape error or independent validation"
+    }
+  },
+  "protected_baseline_files": 385,
+  "eye_data_sha256": "4816a0fff3a6c14a01e5d6117b102c9956e6fb26e2886f0e891d094d84c88b53",
+  "new_blend_sha256": "e5ab0cea4fe1db837d01269a06bbb0652e5eb9369d2b0443898cba1f058bc5cc",
+  "stop": "Review by L-Nzard and ChatGPT required; no5B4",
+  "files_sha256": {
+    "right-render.png": "253899263d136ecacb96e95c65a50c3d819ad142aea47f2984c469b1c13a7332",
+    "zard-phase5b3-right-eye-trial.blend": "e5ab0cea4fe1db837d01269a06bbb0652e5eb9369d2b0443898cba1f058bc5cc",
+    "7034-render.png": "08d47b31b6940cf488e20249b211d94e689dec03bbac4e8fc368ea29ada45025",
+    "rim-correspondence.md": "e977cac44dfbb5d392a644f71f9b8accf35b133381ae336232a5643c2909cfaa",
+    "7034-contour-overlay.png": "6881ae9044727816f59afaf0a82104b877a4cc302ffe710a2d4644fd8f1c2f6e",
+    "red-front-reference-rim.png": "238f40aaa7d4de3087849c4854b00a9f2785891a9ead18262c4dbee917d65b7a",
+    "7034-comparison.png": "d28d41de4fc24a512379e6063d472ee5b7c76a5515382fc3cf7e10363ad9ad81",
+    "7030-reference-rim.png": "82e07f6888bc884aa85bfe6b71ddcafe872ca835739d5a593e67397d6dd10db4",
+    "silver-side-comparison.png": "6cdae4ba0336df0239f1b8dd173c236fc82e76c66bbfac4f21471fb8588a7348",
+    "build-proof.json": "faabc7429d4ae4e6c9baed6273189496939190b9886b2b2627915cc5bf780478",
+    "7030-contour-overlay.png": "c6b4e767898bd28e337fdeff233070fa83f446c8ebcacff5ebaf8e574791477b",
+    "7030-eye-detail.png": "6754f5f191133651526f776ffeb7edd676ed4d2310faa4136b46d2bdf211f56c",
+    "outer-rim-controls.csv": "ec4d186477f24c391a8844ab151c388bf9f4afc704c4a3a74f2da485e10220f9",
+    "red-front-render.png": "097479014015581a317fed7d99de12484a71456aacc29a8ceb1e5fccb6a53d5c",
+    "silver-side-eye-detail.png": "9e93eaa21268859ad98cea312a6985fcfc04112694268219e377a5fc4013b29c",
+    "front-render.png": "ae47c27d4e4f42d0d600e91575dbb7eb9cffef97b94b99711d4f5295470d6df7",
+    "protected-baseline.json": "fcb8ddd5fdcb93c5ba59c99f5c3ae661f8a57e44a3901575cef89315dcd04948",
+    "red-front-contour-overlay.png": "369da9f73b64af5c5f9c7c51db871a9803a560c92fc9d092ac29327d90a0e82c",
+    "support-contact.json": "b16449fbd5c48a399f976b598adc14403cf8a46cfa9312c296e28d23116611ac",
+    "7034-eye-detail.png": "6e882c01c00304cf39b8111f304347aedf0bb0821eb06365e5fb4617461476e1",
+    "7032-reference-rim.png": "d5f3a91126a6522ddb649aa6b55249d2b60b4471767c4c7c064b36e77c6cf1ed",
+    "7032-contour-overlay.png": "73a8d5d2f35542687ffe4c48b13fdeb2c2075e9a57853a0fa98c008ef8bd680a",
+    "three-view-overview.png": "a03391baa3e7ecd8a17eef6ec8f94f9c7fbbecf70724e01cd8ea3b0c34d7a3c0",
+    "silver-side-contour-overlay.png": "2dd45bf308c026708cbe88b25296ea2b3f3e55f1ea0a12a52117194063d84690",
+    "7034-reference-rim.png": "17886ee18c2504dae562dc5477e68e352e5e1ab3721f464bd66d8308a96cba16",
+    "red-front-eye-detail.png": "a7b18ead7c51368fd818b15241d5106315482f473610c52a3e0f83b837bf6712",
+    "comparison-layout.json": "4cf5f0c5d0d242b50f793bc328e946867ba128734d3df9551c922ca6e1c0fa42",
+    "7030-render.png": "1921652560b70f3df98584df22254de025c91a690672b846a587e3e676c1a900",
+    "7032-eye-detail.png": "a469fcb9042e4510f191c87cfb58d92a96bed83410a21358d366b5a1f479d9b5",
+    "silver-side-render.png": "42d729daa445e44d2a9f1d5ff08108316ffdaf7c50b9c00bfb39ee6b10359d5f",
+    "7032-comparison.png": "16bd459c14fbc7ff729e2b17066fe95aafa4b9241b35314f257bb9b6a5179de2",
+    "7032-render.png": "3a091c0ec38580ce67e3790ba2a012bc6ccecfe6be6213c9600ec98a658f565a",
+    "reference-comparisons.png": "7b1f7bbf2159b6f28c6898eb4453fb98d74d799c0c73b84e4d4672d6841eddcc",
+    "red-front-comparison.png": "710b2b084300f41ca7b5fbf60c43f90275d1e0f3b8a28cdd82d8f318bf923af8",
+    "silver-side-reference-rim.png": "7584a55908743dd77705ba65593681ff44179299c5544692871f0be1fb14ca7d",
+    "render-proof.json": "77218b1a5a0ebb87e097fa4e415cb08339a39fcc8f97f8aede2ed2e3fe35e762",
+    "oblique-right-render.png": "570a35050e24d034a71f6e3ed2ee1bcb5b4c4547f99c6263c32ba3897720994d",
+    "rim-observation-correspondence.csv": "e0df5dcbfe44cb55ba650b7d6fe1d0636b67cf1bf3501801dbd2d99a80b4fd48",
+    "7030-comparison.png": "5542e14a67f2b3cd2839b0bb3bfb24e3e9cef79e3fcab91cb6d7b0b585005a7c"
+  }
+}
