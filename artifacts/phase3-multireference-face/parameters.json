@@ -1,0 +1,72 @@
+{
+  "baseline_commit": "3dd6ab22df09b6799f57ebece65bd29ee47f5a7b",
+  "source_blend": "artifacts/phase3-surface-refinement/zard-surface-refined.blend",
+  "source_sha256": "4d79801abfab8b9ce4734a147ce70f08e25cb82bd4f030feea1ee2784f4fcfd8",
+  "status": "Unapproved depth reconstruction hypothesis from uncalibrated references; not manufacturing CAD or fixed physical dimensions",
+  "depths": {
+    "top_left": 0.07,
+    "top_center": 0.125,
+    "brow_left": 0.16070931677018632,
+    "brow_center": 0.19,
+    "cheek_left": 0.17690315772620724,
+    "cheek_center": 0.195,
+    "nose": 0.245,
+    "temple_left": 0.11,
+    "mouth_left": 0.09,
+    "mouth_center": 0.175,
+    "jaw_left": 0.085,
+    "v_tip": 0.205,
+    "chin_left": 0.1,
+    "lower_left": 0.06
+  },
+  "eye": {
+    "opening_depth": 0.155,
+    "outer_front_depth": 0.137,
+    "outer_back_depth": 0.122,
+    "dish_depth": 0.12,
+    "inner_segment_front_depth": 0.134,
+    "well_back_depth": 0.11,
+    "ring_samples": 96,
+    "note": "Preserve projected eye outline/center. Cut real cheek apertures; place blue rim behind armor lip and connect aperture to a recessed well. Values are appearance hypotheses, not wall thickness."
+  },
+  "temple_return_steps": 4,
+  "evidence": {
+    "forehead": [
+      "red-front",
+      "silver-side",
+      "ai-red-7030",
+      "ai-red-7032"
+    ],
+    "eye": [
+      "red-front",
+      "silver-side",
+      "ai-red-7030"
+    ],
+    "nose": [
+      "red-front",
+      "silver-side",
+      "ai-red-7032"
+    ],
+    "cheek": [
+      "silver-side",
+      "ai-red-7030",
+      "ai-red-7032",
+      "ai-red-7034"
+    ],
+    "jaw": [
+      "red-front",
+      "silver-side",
+      "ai-red-7030",
+      "ai-red-7032"
+    ],
+    "spikes_preserved": [
+      "red-front",
+      "silver-side",
+      "ai-red-7030",
+      "ai-red-7032",
+      "ai-red-7034"
+    ]
+  },
+  "confidence": "Qualitative feature support only; numeric depths remain low-confidence design hypotheses. AI 703x images are supplementary, not calibrated orthographic views.",
+  "depth_note": "Side brow and inner cheek depths satisfy planar forehead panels; numbers are derived design hypotheses, not measured dimensions."
+}

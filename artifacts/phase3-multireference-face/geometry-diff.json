@@ -1,0 +1,527 @@
+{
+  "landmark_vertex_changes": [
+    {
+      "region": "ForeheadUpper",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 0,
+      "old_xyz": [
+        -0.23000000417232513,
+        -0.0,
+        0.3499999940395355
+      ],
+      "new_xyz": [
+        -0.23000000417232513,
+        -0.07000000029802322,
+        0.3499999940395355
+      ],
+      "depth_delta_units": 0.07000000029802322
+    },
+    {
+      "region": "ForeheadUpper",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 1,
+      "old_xyz": [
+        0.0,
+        -0.06499999761581421,
+        0.36899998784065247
+      ],
+      "new_xyz": [
+        0.0,
+        -0.125,
+        0.36899998784065247
+      ],
+      "depth_delta_units": 0.06000000238418579
+    },
+    {
+      "region": "ForeheadUpper",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 2,
+      "old_xyz": [
+        0.0,
+        -0.06499999761581421,
+        0.29899999499320984
+      ],
+      "new_xyz": [
+        0.0,
+        -0.1899999976158142,
+        0.29899999499320984
+      ],
+      "depth_delta_units": 0.125
+    },
+    {
+      "region": "ForeheadUpper",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 3,
+      "old_xyz": [
+        -0.17800000309944153,
+        -0.02500000037252903,
+        0.27000001072883606
+      ],
+      "new_xyz": [
+        -0.17800000309944153,
+        -0.16070932149887085,
+        0.27000001072883606
+      ],
+      "depth_delta_units": 0.13570932112634182
+    },
+    {
+      "region": "ForeheadLower",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 0,
+      "old_xyz": [
+        -0.17800000309944153,
+        -0.02500000037252903,
+        0.27000001072883606
+      ],
+      "new_xyz": [
+        -0.17800000309944153,
+        -0.16070932149887085,
+        0.27000001072883606
+      ],
+      "depth_delta_units": 0.13570932112634182
+    },
+    {
+      "region": "ForeheadLower",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 1,
+      "old_xyz": [
+        0.0,
+        -0.06499999761581421,
+        0.29899999499320984
+      ],
+      "new_xyz": [
+        0.0,
+        -0.1899999976158142,
+        0.29899999499320984
+      ],
+      "depth_delta_units": 0.125
+    },
+    {
+      "region": "ForeheadLower",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 2,
+      "old_xyz": [
+        0.0,
+        -0.06499999761581421,
+        0.1289999932050705
+      ],
+      "new_xyz": [
+        0.0,
+        -0.19499999284744263,
+        0.1289999932050705
+      ],
+      "depth_delta_units": 0.12999999523162842
+    },
+    {
+      "region": "ForeheadLower",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 3,
+      "old_xyz": [
+        -0.10199999809265137,
+        -0.02500000037252903,
+        0.15700000524520874
+      ],
+      "new_xyz": [
+        -0.10199999809265137,
+        -0.1769031584262848,
+        0.15700000524520874
+      ],
+      "depth_delta_units": 0.15190315805375576
+    },
+    {
+      "region": "Nose",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 0,
+      "old_xyz": [
+        -0.10199999809265137,
+        -0.02500000037252903,
+        0.15700000524520874
+      ],
+      "new_xyz": [
+        -0.10199999809265137,
+        -0.1769031584262848,
+        0.15700000524520874
+      ],
+      "depth_delta_units": 0.15190315805375576
+    },
+    {
+      "region": "Nose",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 1,
+      "old_xyz": [
+        0.0,
+        -0.06499999761581421,
+        0.1289999932050705
+      ],
+      "new_xyz": [
+        0.0,
+        -0.19499999284744263,
+        0.1289999932050705
+      ],
+      "depth_delta_units": 0.12999999523162842
+    },
+    {
+      "region": "Nose",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 2,
+      "old_xyz": [
+        0.0,
+        -0.11500000208616257,
+        0.006000000052154064
+      ],
+      "new_xyz": [
+        0.0,
+        -0.24500000476837158,
+        0.006000000052154064
+      ],
+      "depth_delta_units": 0.13000000268220901
+    },
+    {
+      "region": "MouthSeam",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 0,
+      "old_xyz": [
+        -0.3059999942779541,
+        -0.0,
+        -0.007000000216066837
+      ],
+      "new_xyz": [
+        -0.3059999942779541,
+        -0.09000000357627869,
+        -0.007000000216066837
+      ],
+      "depth_delta_units": 0.09000000357627869
+    },
+    {
+      "region": "MouthSeam",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 1,
+      "old_xyz": [
+        0.0,
+        -0.06499999761581421,
+        -0.0010000000474974513
+      ],
+      "new_xyz": [
+        0.0,
+        -0.17499999701976776,
+        -0.0010000000474974513
+      ],
+      "depth_delta_units": 0.10999999940395355
+    },
+    {
+      "region": "MouthSeam",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 2,
+      "old_xyz": [
+        -0.3059999942779541,
+        -0.019999999552965164,
+        -0.027000000700354576
+      ],
+      "new_xyz": [
+        -0.3059999942779541,
+        -0.08500000089406967,
+        -0.027000000700354576
+      ],
+      "depth_delta_units": 0.06500000134110451
+    },
+    {
+      "region": "Jaw",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 0,
+      "old_xyz": [
+        -0.3059999942779541,
+        -0.024000000208616257,
+        -0.027000000700354576
+      ],
+      "new_xyz": [
+        -0.3059999942779541,
+        -0.08500000089406967,
+        -0.027000000700354576
+      ],
+      "depth_delta_units": 0.061000000685453415
+    },
+    {
+      "region": "Jaw",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 1,
+      "old_xyz": [
+        0.0,
+        -0.09400000423192978,
+        -0.18700000643730164
+      ],
+      "new_xyz": [
+        0.0,
+        -0.20499999821186066,
+        -0.18700000643730164
+      ],
+      "depth_delta_units": 0.11099999397993088
+    },
+    {
+      "region": "Jaw",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 2,
+      "old_xyz": [
+        -0.11900000274181366,
+        -0.004000000189989805,
+        -0.21299999952316284
+      ],
+      "new_xyz": [
+        -0.11900000274181366,
+        -0.10000000149011612,
+        -0.21299999952316284
+      ],
+      "depth_delta_units": 0.09600000130012631
+    },
+    {
+      "region": "Jaw",
+      "side": "L (R is exact reflection)",
+      "vertex_index": 3,
+      "old_xyz": [
+        -0.2980000078678131,
+        -0.004000000189989805,
+        -0.06599999964237213
+      ],
+      "new_xyz": [
+        -0.2980000078678131,
+        -0.05999999865889549,
+        -0.06599999964237213
+      ],
+      "depth_delta_units": 0.05599999846890569
+    },
+    {
+      "region": "CheekSocket",
+      "side": "L (R is exact reflection)",
+      "source_vertex_index": 0,
+      "new_vertex_index": 0,
+      "old_xyz": [
+        -0.23000000417232513,
+        -0.004000000189989805,
+        0.3499999940395355
+      ],
+      "new_xyz": [
+        -0.23000000417232513,
+        -0.07000000029802322,
+        0.3499999940395355
+      ],
+      "depth_delta_units": 0.06600000010803342
+    },
+    {
+      "region": "CheekSocket",
+      "side": "L (R is exact reflection)",
+      "source_vertex_index": 1,
+      "new_vertex_index": 1,
+      "old_xyz": [
+        -0.17800000309944153,
+        -0.029000001028180122,
+        0.27000001072883606
+      ],
+      "new_xyz": [
+        -0.17800000309944153,
+        -0.16070932149887085,
+        0.27000001072883606
+      ],
+      "depth_delta_units": 0.13170932047069073
+    },
+    {
+      "region": "CheekSocket",
+      "side": "L (R is exact reflection)",
+      "source_vertex_index": 2,
+      "new_vertex_index": 2,
+      "old_xyz": [
+        -0.10199999809265137,
+        -0.029000001028180122,
+        0.15700000524520874
+      ],
+      "new_xyz": [
+        -0.10199999809265137,
+        -0.1769031584262848,
+        0.15700000524520874
+      ],
+      "depth_delta_units": 0.14790315739810467
+    },
+    {
+      "region": "CheekSocket",
+      "side": "L (R is exact reflection)",
+      "source_vertex_index": 3,
+      "new_vertex_index": 3,
+      "old_xyz": [
+        0.0,
+        -0.11900000274181366,
+        0.006000000052154064
+      ],
+      "new_xyz": [
+        0.0,
+        -0.24500000476837158,
+        0.006000000052154064
+      ],
+      "depth_delta_units": 0.12600000202655792
+    },
+    {
+      "region": "CheekSocket",
+      "side": "L (R is exact reflection)",
+      "source_vertex_index": 4,
+      "new_vertex_index": 4,
+      "old_xyz": [
+        0.0,
+        -0.0689999982714653,
+        -0.0010000000474974513
+      ],
+      "new_xyz": [
+        0.0,
+        -0.17499999701976776,
+        -0.0010000000474974513
+      ],
+      "depth_delta_units": 0.10599999874830246
+    },
+    {
+      "region": "CheekSocket",
+      "side": "L (R is exact reflection)",
+      "source_vertex_index": 5,
+      "new_vertex_index": 5,
+      "old_xyz": [
+        -0.3059999942779541,
+        -0.004000000189989805,
+        -0.007000000216066837
+      ],
+      "new_xyz": [
+        -0.3059999942779541,
+        -0.09000000357627869,
+        -0.007000000216066837
+      ],
+      "depth_delta_units": 0.08600000338628888
+    },
+    {
+      "region": "CheekSocket",
+      "side": "L (R is exact reflection)",
+      "source_vertex_index": 6,
+      "new_vertex_index": 6,
+      "old_xyz": [
+        -0.3070000112056732,
+        -0.004000000189989805,
+        0.19599999487400055
+      ],
+      "new_xyz": [
+        -0.3070000112056732,
+        -0.10999999940395355,
+        0.19599999487400055
+      ],
+      "depth_delta_units": 0.10599999921396375
+    }
+  ],
+  "eye_and_mouth_xz_preserved": true,
+  "eye_and_mouth_per_object_depth_changes": [
+    {
+      "source": "SurfaceAfter_Trial_EyeOuterRing_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeOuterRing_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeDarkDish_L",
+      "depth_shift": 0.07799999999999999
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeDarkDish_R",
+      "depth_shift": 0.07799999999999999
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_00_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_00_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_01_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_01_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_02_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_02_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_03_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_03_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_04_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_04_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_05_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_05_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_06_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_06_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_07_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_07_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_08_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_08_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_09_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_09_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_10_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_10_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_11_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_11_R",
+      "depth_shift": 0.08200000000000002
+    }
+  ],
+  "note": "New socket ring vertices, cavity walls and temple return have no old one-to-one mesh counterpart; see build-report landmark indices and parameters."
+}

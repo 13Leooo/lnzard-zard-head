@@ -1,0 +1,939 @@
+{
+  "baseline_commit": "3dd6ab22df09b6799f57ebece65bd29ee47f5a7b",
+  "source_sha256": "4d79801abfab8b9ce4734a147ce70f08e25cb82bd4f030feea1ee2784f4fcfd8",
+  "references": [
+    {
+      "id": "red-front",
+      "path": "zard-front-red.jpg",
+      "sha256": "12e80648c8d10c64a4f81a4bcd8b336e9af27584db4d8eb576a543ecfd3a076b"
+    },
+    {
+      "id": "silver-side",
+      "path": "zard-side-silver.jpg",
+      "sha256": "f623ecc8ca32917ff6b4291ece4a9dc6ea80e94a528cb60f8cfbad6408df95e9"
+    },
+    {
+      "id": "structure-video",
+      "path": "zard-reference-motion.mp4",
+      "sha256": "cad5aae14a5fdccb637f64e2b0b712a64ae0d523cba6812c1415ede9a2f028bd"
+    },
+    {
+      "id": "ai-red-7030",
+      "path": "originals/7030.jpg",
+      "sha256": "f4f28664d741414283cad052d7ad57e145e8fb861817cc4c6f93ce81526998b3",
+      "view": "oblique-front",
+      "provenance": "User-provided screenshot of L-Nzard TikTok post; depicted mask is AI-generated; not calibrated geometry or a physical prototype",
+      "priority": "Supplementary only; red-front remains authoritative; no CAD changes authorized"
+    },
+    {
+      "id": "ai-red-7032",
+      "path": "originals/7032.jpg",
+      "sha256": "8910e2dbfa74c737fd915344d27a69641b645bd5116d41b17fa8d32eaae6268e",
+      "view": "near-side-oblique",
+      "provenance": "User-provided screenshot of L-Nzard TikTok post; depicted mask is AI-generated; not calibrated geometry or a physical prototype",
+      "priority": "Supplementary only; red-front remains authoritative; no CAD changes authorized"
+    },
+    {
+      "id": "ai-red-7034",
+      "path": "originals/7034.jpg",
+      "sha256": "73425f5baddbf449b7a99ad0cec6b10fee2da685f44121162fcc840ad13e7352",
+      "view": "worn-side",
+      "provenance": "User-provided screenshot of L-Nzard TikTok post; depicted mask is AI-generated; not calibrated geometry or a physical prototype",
+      "priority": "Supplementary only; red-front remains authoritative; no CAD changes authorized"
+    }
+  ],
+  "hidden_source_copies": [
+    "SurfaceAfter_Trial_Preserved_ForeheadLeftUpper",
+    "SurfaceAfter_Trial_Preserved_ForeheadRightUpper",
+    "SurfaceAfter_Trial_Preserved_ForeheadLeftLower",
+    "SurfaceAfter_Trial_Preserved_ForeheadRightLower",
+    "SurfaceAfter_Trial_Preserved_NoseLeft",
+    "SurfaceAfter_Trial_Preserved_NoseRight",
+    "SurfaceAfter_Trial_Preserved_MouthLeftSeam",
+    "SurfaceAfter_Trial_Preserved_MouthRightSeam",
+    "SurfaceAfter_Trial_Preserved_Ridge_00",
+    "SurfaceAfter_Trial_Preserved_Ridge_01",
+    "SurfaceAfter_Trial_Preserved_Ridge_02",
+    "SurfaceAfter_Trial_Preserved_Ridge_03",
+    "SurfaceAfter_Trial_Preserved_OuterContour",
+    "SurfaceAfter_Trial_EyeHousing_L",
+    "SurfaceAfter_Trial_EyeHousing_R",
+    "SurfaceAfter_Trial_FacetedCheek_L",
+    "SurfaceAfter_Trial_FacetedCheek_R",
+    "SurfaceAfter_Trial_FacetedJaw_L",
+    "SurfaceAfter_Trial_FacetedJaw_R"
+  ],
+  "new_landmark_geometry": {
+    "ForeheadUpper": {
+      "landmarks": [
+        "top_left",
+        "top_center",
+        "brow_center",
+        "brow_left"
+      ],
+      "coordinates_left": [
+        [
+          -0.23,
+          -0.07,
+          0.35
+        ],
+        [
+          0.0,
+          -0.125,
+          0.369
+        ],
+        [
+          0.0,
+          -0.19,
+          0.299
+        ],
+        [
+          -0.178,
+          -0.16070931677018632,
+          0.27
+        ]
+      ]
+    },
+    "ForeheadLower": {
+      "landmarks": [
+        "brow_left",
+        "brow_center",
+        "cheek_center",
+        "cheek_left"
+      ],
+      "coordinates_left": [
+        [
+          -0.178,
+          -0.16070931677018632,
+          0.27
+        ],
+        [
+          0.0,
+          -0.19,
+          0.299
+        ],
+        [
+          0.0,
+          -0.195,
+          0.129
+        ],
+        [
+          -0.102,
+          -0.17690315772620724,
+          0.157
+        ]
+      ]
+    },
+    "Nose": {
+      "landmarks": [
+        "cheek_left",
+        "cheek_center",
+        "nose"
+      ],
+      "coordinates_left": [
+        [
+          -0.102,
+          -0.17690315772620724,
+          0.157
+        ],
+        [
+          0.0,
+          -0.195,
+          0.129
+        ],
+        [
+          0.0,
+          -0.245,
+          0.006
+        ]
+      ]
+    },
+    "MouthSeam": {
+      "landmarks": [
+        "mouth_left",
+        "mouth_center",
+        "jaw_left"
+      ],
+      "coordinates_left": [
+        [
+          -0.306,
+          -0.09,
+          -0.007
+        ],
+        [
+          0.0,
+          -0.175,
+          -0.001
+        ],
+        [
+          -0.306,
+          -0.085,
+          -0.027
+        ]
+      ]
+    },
+    "Jaw": {
+      "landmarks": [
+        "jaw_left",
+        "v_tip",
+        "chin_left",
+        "lower_left"
+      ],
+      "coordinates_left": [
+        [
+          -0.306,
+          -0.085,
+          -0.027
+        ],
+        [
+          0.0,
+          -0.205,
+          -0.187
+        ],
+        [
+          -0.119,
+          -0.1,
+          -0.213
+        ],
+        [
+          -0.298,
+          -0.06,
+          -0.066
+        ]
+      ]
+    },
+    "CheekSocket": {
+      "landmarks": [
+        "top_left",
+        "brow_left",
+        "cheek_left",
+        "nose",
+        "mouth_center",
+        "mouth_left",
+        "temple_left"
+      ],
+      "landmark_vertex_indices": {
+        "top_left": 0,
+        "brow_left": 1,
+        "cheek_left": 2,
+        "nose": 3,
+        "mouth_center": 4,
+        "mouth_left": 5,
+        "temple_left": 6
+      },
+      "aperture_vertex_indices": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102
+      ]
+    }
+  },
+  "eye_depth_changes": [
+    {
+      "source": "SurfaceAfter_Trial_EyeOuterRing_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeOuterRing_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeDarkDish_L",
+      "depth_shift": 0.07799999999999999
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeDarkDish_R",
+      "depth_shift": 0.07799999999999999
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_00_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_00_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_01_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_01_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_02_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_02_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_03_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_03_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_04_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_04_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_05_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_05_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_06_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_06_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_07_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_07_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_08_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_08_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_09_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_09_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_10_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_10_R",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_11_L",
+      "depth_shift": 0.08200000000000002
+    },
+    {
+      "source": "SurfaceAfter_Trial_EyeInnerSegment_11_R",
+      "depth_shift": 0.08200000000000002
+    }
+  ],
+  "mouth_depth_changes": [
+    "SurfaceAfter_Trial_MouthFrame_L",
+    "SurfaceAfter_Trial_MouthFrame_R",
+    "SurfaceAfter_Trial_MouthDarkBacking_L",
+    "SurfaceAfter_Trial_MouthDarkBacking_R",
+    "SurfaceAfter_Trial_MouthLattice_L",
+    "SurfaceAfter_Trial_MouthLattice_R"
+  ],
+  "cheek_aperture": {
+    "samples": 96,
+    "mesh_vertices": 103,
+    "triangles": 103,
+    "opening_depth": 0.155
+  },
+  "before_render_reuse": {
+    "front": {
+      "source": "artifacts/phase3-surface-refinement/after-front.png",
+      "sha256": "d7c588f7acce197758ccc389699a0e07de41b64c7ad588ce067297e6486afd35"
+    },
+    "left": {
+      "source": "artifacts/phase3-surface-refinement/after-left.png",
+      "sha256": "d1742046ec6e834f8adb43727efb76e437486d1e40da8afa158c6c7ebc0064f7"
+    },
+    "right": {
+      "source": "artifacts/phase3-surface-refinement/after-right.png",
+      "sha256": "a99ea3d81114c0086b7bd1f8438695b865c132062a87019bd7f5b234e74b65c4"
+    },
+    "oblique": {
+      "source": "artifacts/phase3-surface-refinement/after-oblique.png",
+      "sha256": "cefcd3ac2e27d88a5cba4986dacf51a01acf1b6457a787612006d4341b68e034"
+    },
+    "oblique-left": {
+      "source": "artifacts/phase3-surface-refinement/after-oblique-left.png",
+      "sha256": "10ff42766006f74851a93da0fb4dfb080d273f381d44b8988001d49953fa9ed7"
+    },
+    "rear": {
+      "source": "artifacts/phase3-surface-refinement/after-rear.png",
+      "sha256": "b120b516a9bc3504cb24e54e800230beccd7dd843d196f735e2d0a4d47cc758f"
+    },
+    "top": {
+      "source": "artifacts/phase3-surface-refinement/after-top.png",
+      "sha256": "1dd554534bdf3899f6a2f8db0b4783bb70be545de7d7ba7f98ef69c14ebae4a0"
+    }
+  },
+  "views": {
+    "front": {
+      "resolution": [
+        1195,
+        1536
+      ],
+      "camera_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0024999999441206455
+        ],
+        [
+          0.0,
+          -1.6292068494294654e-07,
+          -1.0,
+          -5.0
+        ],
+        [
+          0.0,
+          1.0,
+          -1.6292068494294654e-07,
+          0.0820000022649765
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ortho_scale": 1.5360000133514404,
+      "detail_boxes": {
+        "eye": [
+          271,
+          577,
+          489,
+          817
+        ],
+        "nose": [
+          473,
+          669,
+          625,
+          869
+        ],
+        "cheek": [
+          268,
+          476,
+          625,
+          882
+        ],
+        "jaw": [
+          270,
+          853,
+          625,
+          1088
+        ],
+        "spike": [
+          216,
+          466,
+          381,
+          739
+        ]
+      }
+    },
+    "left": {
+      "resolution": [
+        960,
+        960
+      ],
+      "camera_matrix": [
+        [
+          -4.371138828673793e-08,
+          0.00999942235648632,
+          -0.9999499917030334,
+          -2.0
+        ],
+        [
+          -1.0,
+          -3.038654483589198e-08,
+          4.340971315741626e-08,
+          0.25
+        ],
+        [
+          -2.995095371716161e-08,
+          0.9999499917030334,
+          0.00999942235648632,
+          0.10000000149011612
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ortho_scale": 1.0499999523162842,
+      "detail_boxes": {
+        "eye": [
+          788,
+          303,
+          858,
+          527
+        ],
+        "nose": [
+          846,
+          386,
+          957,
+          572
+        ],
+        "cheek": [
+          748,
+          211,
+          957,
+          587
+        ],
+        "jaw": [
+          739,
+          556,
+          920,
+          773
+        ],
+        "spike": [
+          674,
+          202,
+          783,
+          456
+        ]
+      }
+    },
+    "right": {
+      "resolution": [
+        960,
+        960
+      ],
+      "camera_matrix": [
+        [
+          -4.371138828673793e-08,
+          -0.00999942235648632,
+          0.9999499917030334,
+          2.0
+        ],
+        [
+          1.0,
+          -3.038654483589198e-08,
+          4.340971315741626e-08,
+          0.25
+        ],
+        [
+          2.995095371716161e-08,
+          0.9999499917030334,
+          0.00999942235648632,
+          0.10000000149011612
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ortho_scale": 1.0499999523162842,
+      "detail_boxes": {
+        "eye": [
+          102,
+          299,
+          172,
+          523
+        ],
+        "nose": [
+          3,
+          384,
+          114,
+          572
+        ],
+        "cheek": [
+          3,
+          207,
+          212,
+          581
+        ],
+        "jaw": [
+          40,
+          551,
+          221,
+          771
+        ],
+        "spike": [
+          177,
+          197,
+          286,
+          450
+        ]
+      }
+    },
+    "oblique": {
+      "resolution": [
+        960,
+        960
+      ],
+      "camera_matrix": [
+        [
+          0.7974063754081726,
+          -0.1900830864906311,
+          0.572722852230072,
+          1.399999976158142
+        ],
+        [
+          0.6034426689147949,
+          0.25118109583854675,
+          -0.7568123936653137,
+          -1.600000023841858
+        ],
+        [
+          8.217929092779741e-08,
+          0.949092447757721,
+          0.31499767303466797,
+          0.8500000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ortho_scale": 1.0499999523162842,
+      "detail_boxes": {
+        "eye": [
+          20,
+          353,
+          205,
+          577
+        ],
+        "nose": [
+          146,
+          469,
+          259,
+          682
+        ],
+        "cheek": [
+          10,
+          255,
+          270,
+          682
+        ],
+        "jaw": [
+          48,
+          572,
+          253,
+          841
+        ],
+        "spike": [
+          25,
+          230,
+          194,
+          464
+        ]
+      }
+    },
+    "oblique-left": {
+      "resolution": [
+        960,
+        960
+      ],
+      "camera_matrix": [
+        [
+          0.7974063754081726,
+          0.1900830864906311,
+          -0.572722852230072,
+          -1.399999976158142
+        ],
+        [
+          -0.6034426689147949,
+          0.25118109583854675,
+          -0.7568123936653137,
+          -1.600000023841858
+        ],
+        [
+          -8.217929092779741e-08,
+          0.949092447757721,
+          0.31499767303466797,
+          0.8500000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ortho_scale": 1.0499999523162842,
+      "detail_boxes": {
+        "eye": [
+          434,
+          430,
+          619,
+          652
+        ],
+        "nose": [
+          617,
+          504,
+          778,
+          682
+        ],
+        "cheek": [
+          420,
+          335,
+          778,
+          711
+        ],
+        "jaw": [
+          409,
+          678,
+          756,
+          860
+        ],
+        "spike": [
+          361,
+          335,
+          484,
+          579
+        ]
+      }
+    },
+    "rear": {
+      "resolution": [
+        960,
+        960
+      ],
+      "camera_matrix": [
+        [
+          -1.0,
+          -8.378901839023456e-08,
+          -9.084423879812675e-08,
+          0.0
+        ],
+        [
+          -8.742277657347586e-08,
+          -0.03996793180704117,
+          0.9992009401321411,
+          2.0
+        ],
+        [
+          -8.735292311712328e-08,
+          0.9992009401321411,
+          0.03996793180704117,
+          0.15000000596046448
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ortho_scale": 1.0499999523162842,
+      "detail_boxes": {
+        "eye": [
+          579,
+          287,
+          783,
+          512
+        ],
+        "nose": [
+          456,
+          370,
+          598,
+          554
+        ],
+        "cheek": [
+          456,
+          197,
+          785,
+          572
+        ],
+        "jaw": [
+          456,
+          541,
+          784,
+          759
+        ],
+        "spike": [
+          678,
+          189,
+          834,
+          444
+        ]
+      }
+    },
+    "top": {
+      "resolution": [
+        960,
+        960
+      ],
+      "camera_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.18000000715255737
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          2.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ortho_scale": 1.0499999523162842,
+      "detail_boxes": {
+        "eye": [
+          177,
+          724,
+          381,
+          794
+        ],
+        "nose": [
+          362,
+          782,
+          505,
+          893
+        ],
+        "cheek": [
+          175,
+          684,
+          505,
+          893
+        ],
+        "jaw": [
+          176,
+          675,
+          505,
+          857
+        ],
+        "spike": [
+          126,
+          610,
+          282,
+          719
+        ]
+      }
+    }
+  }
+}

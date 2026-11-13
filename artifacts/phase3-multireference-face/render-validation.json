@@ -1,0 +1,48 @@
+{
+  "views": {
+    "front": {
+      "silhouette_changed_pixels": 665,
+      "silhouette_changed_fraction_of_union": 0.0019928497151573453,
+      "pixels_with_luminance_difference_above_1": 200841,
+      "same_camera_light_scale": true
+    },
+    "left": {
+      "silhouette_changed_pixels": 57023,
+      "silhouette_changed_fraction_of_union": 0.1876979085061981,
+      "pixels_with_luminance_difference_above_1": 87186,
+      "same_camera_light_scale": true
+    },
+    "right": {
+      "silhouette_changed_pixels": 57036,
+      "silhouette_changed_fraction_of_union": 0.18773452003212512,
+      "pixels_with_luminance_difference_above_1": 87821,
+      "same_camera_light_scale": true
+    },
+    "oblique": {
+      "silhouette_changed_pixels": 29185,
+      "silhouette_changed_fraction_of_union": 0.08905033319501061,
+      "pixels_with_luminance_difference_above_1": 200796,
+      "same_camera_light_scale": true
+    },
+    "oblique-left": {
+      "silhouette_changed_pixels": 29182,
+      "silhouette_changed_fraction_of_union": 0.08904009275645329,
+      "pixels_with_luminance_difference_above_1": 199599,
+      "same_camera_light_scale": true
+    },
+    "rear": {
+      "silhouette_changed_pixels": 715,
+      "silhouette_changed_fraction_of_union": 0.0025491195733166007,
+      "pixels_with_luminance_difference_above_1": 2479,
+      "same_camera_light_scale": true
+    },
+    "top": {
+      "silhouette_changed_pixels": 55372,
+      "silhouette_changed_fraction_of_union": 0.17752499911833824,
+      "pixels_with_luminance_difference_above_1": 79862,
+      "same_camera_light_scale": true
+    }
+  },
+  "alpha_threshold": 128,
+  "note": "Silhouette difference is compared to old model, not reference accuracy. Depth changes should affect oblique/side imagery; posterior shell remains exact."
+}
