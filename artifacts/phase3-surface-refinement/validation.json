@@ -1,0 +1,230 @@
+{
+  "baseline_commit": "bd19b645fb9959b121ba08970685f2b592988df6",
+  "source_sha256": "130a4fba22f42f462e7b98621c8ababbab726d7b39aedf23df33aa47867fa167",
+  "protected_previous_scenes": [
+    "Before_Phase3",
+    "After_Face3D",
+    "Integrated_Helmet_Trial"
+  ],
+  "preserved_after_objects": 93,
+  "modified_objects": [
+    "Continuous_Helmet_Envelope",
+    "Trial_FacetedCheek_L",
+    "Trial_FacetedCheek_R",
+    "Trial_FacetedJaw_L",
+    "Trial_FacetedJaw_R",
+    "Trial_Spike_lower_L",
+    "Trial_Spike_lower_R",
+    "Trial_Spike_middle_L",
+    "Trial_Spike_middle_R",
+    "Trial_Spike_upper_L",
+    "Trial_Spike_upper_R"
+  ],
+  "front_panel_vertices_exact": true,
+  "front_panels_left_tessellation_retained_right_reflected": true,
+  "spike_front_triangles_exact": true,
+  "unchanged_front_rim_vertices": 49,
+  "max_shell_displacement_units": 0.0010000105537942697,
+  "fixed_crown_rear_outside_front_band": true,
+  "visible_world_points": 4111,
+  "max_world_mirror_distance_units": 0.0,
+  "mirror_face_connectivity": true,
+  "symmetry_tolerance_units": 1e-07,
+  "negative_control": "detected",
+  "matched_camera_pairs": 7,
+  "max_spike_root_surface_distance_units": 2.9802322387695312e-08,
+  "contacts_before": [
+    {
+      "part": "Trial_FacetedCheek_L",
+      "category": "cheek",
+      "candidate_triangle_pairs": 15,
+      "triangle_surface_samples": 1038,
+      "max_sampled_frontal_depth_overlap_units": 0.029000068083405495
+    },
+    {
+      "part": "Trial_FacetedCheek_R",
+      "category": "cheek",
+      "candidate_triangle_pairs": 22,
+      "triangle_surface_samples": 1038,
+      "max_sampled_frontal_depth_overlap_units": 0.029000068083405495
+    },
+    {
+      "part": "Trial_FacetedJaw_L",
+      "category": "jaw",
+      "candidate_triangle_pairs": 16,
+      "triangle_surface_samples": 463,
+      "max_sampled_frontal_depth_overlap_units": 0.02900005877017975
+    },
+    {
+      "part": "Trial_FacetedJaw_R",
+      "category": "jaw",
+      "candidate_triangle_pairs": 16,
+      "triangle_surface_samples": 463,
+      "max_sampled_frontal_depth_overlap_units": 0.029000068083405495
+    },
+    {
+      "part": "Trial_Spike_upper_L",
+      "category": "spike",
+      "candidate_triangle_pairs": 3,
+      "triangle_surface_samples": 51,
+      "max_sampled_frontal_depth_overlap_units": 0.0031140109058469534,
+      "root_vertex_surface_distances_units": [
+        0.0004768756916746497
+      ]
+    },
+    {
+      "part": "Trial_Spike_upper_R",
+      "category": "spike",
+      "candidate_triangle_pairs": 3,
+      "triangle_surface_samples": 51,
+      "max_sampled_frontal_depth_overlap_units": 0.003662969684228301,
+      "root_vertex_surface_distances_units": [
+        0.0006884656031616032
+      ]
+    },
+    {
+      "part": "Trial_Spike_middle_L",
+      "category": "spike",
+      "candidate_triangle_pairs": 0,
+      "triangle_surface_samples": 0,
+      "max_sampled_frontal_depth_overlap_units": 0,
+      "root_vertex_surface_distances_units": [
+        0.002021500375121832
+      ]
+    },
+    {
+      "part": "Trial_Spike_middle_R",
+      "category": "spike",
+      "candidate_triangle_pairs": 0,
+      "triangle_surface_samples": 0,
+      "max_sampled_frontal_depth_overlap_units": 0,
+      "root_vertex_surface_distances_units": [
+        0.001959698973223567
+      ]
+    },
+    {
+      "part": "Trial_Spike_lower_L",
+      "category": "spike",
+      "candidate_triangle_pairs": 0,
+      "triangle_surface_samples": 0,
+      "max_sampled_frontal_depth_overlap_units": 0,
+      "root_vertex_surface_distances_units": [
+        0.014165152795612812
+      ]
+    },
+    {
+      "part": "Trial_Spike_lower_R",
+      "category": "spike",
+      "candidate_triangle_pairs": 0,
+      "triangle_surface_samples": 0,
+      "max_sampled_frontal_depth_overlap_units": 0,
+      "root_vertex_surface_distances_units": [
+        0.014256032183766365
+      ]
+    }
+  ],
+  "contacts_after": [
+    {
+      "part": "Trial_FacetedCheek_L",
+      "category": "cheek",
+      "candidate_triangle_pairs": 1,
+      "triangle_surface_samples": 219,
+      "max_sampled_frontal_depth_overlap_units": 6.752088665962219e-08
+    },
+    {
+      "part": "Trial_FacetedCheek_R",
+      "category": "cheek",
+      "candidate_triangle_pairs": 1,
+      "triangle_surface_samples": 219,
+      "max_sampled_frontal_depth_overlap_units": 6.752088665962219e-08
+    },
+    {
+      "part": "Trial_FacetedJaw_L",
+      "category": "jaw",
+      "candidate_triangle_pairs": 1,
+      "triangle_surface_samples": 84,
+      "max_sampled_frontal_depth_overlap_units": 6.752088665962219e-08
+    },
+    {
+      "part": "Trial_FacetedJaw_R",
+      "category": "jaw",
+      "candidate_triangle_pairs": 1,
+      "triangle_surface_samples": 84,
+      "max_sampled_frontal_depth_overlap_units": 6.752088665962219e-08
+    },
+    {
+      "part": "Trial_Spike_upper_L",
+      "category": "spike",
+      "candidate_triangle_pairs": 9,
+      "triangle_surface_samples": 123,
+      "max_sampled_frontal_depth_overlap_units": 7.256679236888885e-05,
+      "root_vertex_surface_distances_units": [
+        9.313225746154785e-10,
+        4.656612873077393e-10,
+        0.0
+      ]
+    },
+    {
+      "part": "Trial_Spike_upper_R",
+      "category": "spike",
+      "candidate_triangle_pairs": 9,
+      "triangle_surface_samples": 123,
+      "max_sampled_frontal_depth_overlap_units": 7.256679236888885e-05,
+      "root_vertex_surface_distances_units": [
+        0.0,
+        4.656612873077393e-10,
+        2.9802322387695312e-08
+      ]
+    },
+    {
+      "part": "Trial_Spike_middle_L",
+      "category": "spike",
+      "candidate_triangle_pairs": 11,
+      "triangle_surface_samples": 86,
+      "max_sampled_frontal_depth_overlap_units": 9.313225746154785e-08,
+      "root_vertex_surface_distances_units": [
+        0.0,
+        1.493023660259496e-08,
+        1.5017125321037383e-08
+      ]
+    },
+    {
+      "part": "Trial_Spike_middle_R",
+      "category": "spike",
+      "candidate_triangle_pairs": 11,
+      "triangle_surface_samples": 86,
+      "max_sampled_frontal_depth_overlap_units": 9.313225746154785e-08,
+      "root_vertex_surface_distances_units": [
+        0.0,
+        1.493023660259496e-08,
+        1.5017125321037383e-08
+      ]
+    },
+    {
+      "part": "Trial_Spike_lower_L",
+      "category": "spike",
+      "candidate_triangle_pairs": 8,
+      "triangle_surface_samples": 58,
+      "max_sampled_frontal_depth_overlap_units": 0.003079123329371214,
+      "root_vertex_surface_distances_units": [
+        0.0,
+        2.3283064365386963e-09,
+        9.313225746154785e-10
+      ]
+    },
+    {
+      "part": "Trial_Spike_lower_R",
+      "category": "spike",
+      "candidate_triangle_pairs": 8,
+      "triangle_surface_samples": 58,
+      "max_sampled_frontal_depth_overlap_units": 0.0030791829340159893,
+      "root_vertex_surface_distances_units": [
+        1.862645149230957e-09,
+        4.656612873077393e-10,
+        0.0
+      ]
+    }
+  ],
+  "limitations": "Concealed rear spike apex replaced with an open shell-seated root. BVH pairs include intended contact. Frontal ray samples measure depth behind the first shell hit, excluding grazing normals; not continuous or solid collision proof. Straight seam edges can cut across the curved shell locally. Open zero-thickness appearance surfaces; no manufacturing joints or fit approval.",
+  "manufacturing_ready": false
+}

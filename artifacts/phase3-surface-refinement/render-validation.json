@@ -1,0 +1,55 @@
+{
+  "views": {
+    "front": {
+      "before_foreground_pixels": 332657,
+      "after_foreground_pixels": 333693,
+      "changed_pixels": 1036,
+      "changed_fraction_of_union": 0.003104650082560917,
+      "intersection_over_union": 0.9968953499174391
+    },
+    "left": {
+      "before_foreground_pixels": 246867,
+      "after_foreground_pixels": 246785,
+      "changed_pixels": 82,
+      "changed_fraction_of_union": 0.000332162662486278,
+      "intersection_over_union": 0.9996678373375137
+    },
+    "right": {
+      "before_foreground_pixels": 246862,
+      "after_foreground_pixels": 246782,
+      "changed_pixels": 80,
+      "changed_fraction_of_union": 0.0003240676977420583,
+      "intersection_over_union": 0.9996759323022579
+    },
+    "oblique": {
+      "before_foreground_pixels": 297584,
+      "after_foreground_pixels": 299196,
+      "changed_pixels": 2410,
+      "changed_fraction_of_union": 0.008044192993875064,
+      "intersection_over_union": 0.991955807006125
+    },
+    "oblique-left": {
+      "before_foreground_pixels": 297491,
+      "after_foreground_pixels": 299197,
+      "changed_pixels": 2438,
+      "changed_fraction_of_union": 0.00813852178005962,
+      "intersection_over_union": 0.9918614782199404
+    },
+    "rear": {
+      "before_foreground_pixels": 279437,
+      "after_foreground_pixels": 280231,
+      "changed_pixels": 794,
+      "changed_fraction_of_union": 0.002833376749895622,
+      "intersection_over_union": 0.9971666232501044
+    },
+    "top": {
+      "before_foreground_pixels": 256507,
+      "after_foreground_pixels": 256539,
+      "changed_pixels": 860,
+      "changed_fraction_of_union": 0.003346915583783805,
+      "intersection_over_union": 0.9966530844162163
+    }
+  },
+  "alpha_threshold": 128,
+  "note": "Silhouette masks from matched orthographic renders. Changes include removal of old prism sidewalls; not a photographic agreement or dimensional metric."
+}
