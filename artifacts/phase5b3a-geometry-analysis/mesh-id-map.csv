@@ -1,0 +1,60 @@
+object,element,id,blender_index,semantic_features,vertex_indices,xyz_or_normal
+CentralArmor,vertex,C:V00,0,F01,0,"[0.0, 0.0, 1.0]"
+CentralArmor,vertex,C:V01,1,F02L,1,"[-1.1139739751815796, 0.553989589214325, 1.0329195261001587]"
+CentralArmor,vertex,C:V02,2,F03L,2,"[-0.4747048616409302, -0.3680405914783478, -0.11500503867864609]"
+CentralArmor,vertex,C:V03,3,F03C,3,"[0.0, -0.645770788192749, -0.31727612018585205]"
+CentralArmor,vertex,C:V04,4,F03R,4,"[0.4747048616409302, -0.3680405914783478, -0.11500503867864609]"
+CentralArmor,vertex,C:V05,5,F02R,5,"[1.1139739751815796, 0.553989589214325, 1.0329195261001587]"
+CentralArmor,vertex,C:V06,6,F04,6,"[0.0, -1.0, -1.0]"
+CentralArmor,edge,C:E00,0,F01 / F03C,"[0, 3]",
+CentralArmor,edge,C:E01,1,F01 / F02L,"[0, 1]",
+CentralArmor,edge,C:E02,2,F02L / F03L,"[1, 2]",
+CentralArmor,edge,C:E03,3,F03L / F03C,"[2, 3]",
+CentralArmor,edge,C:E04,4,F01 / F02R,"[0, 5]",
+CentralArmor,edge,C:E05,5,F03C / F03R,"[3, 4]",
+CentralArmor,edge,C:E06,6,F03R / F02R,"[4, 5]",
+CentralArmor,edge,C:E07,7,F03L / F04,"[2, 6]",
+CentralArmor,edge,C:E08,8,F03C / F04,"[3, 6]",
+CentralArmor,edge,C:E09,9,F03R / F04,"[4, 6]",
+CentralArmor,polygon,C:P00,0,F01 / F02L / F03L / F03C,"[0, 1, 2, 3]","[-0.3682876527309418, -0.824794352054596, 0.42904359102249146]"
+CentralArmor,polygon,C:P01,1,F01 / F03C / F03R / F02R,"[0, 3, 4, 5]","[0.3682876527309418, -0.824794352054596, 0.42904359102249146]"
+CentralArmor,polygon,C:P02,2,F03L / F04 / F03C,"[2, 6, 3]","[-0.30743345618247986, -0.8446468114852905, 0.43824243545532227]"
+CentralArmor,polygon,C:P03,3,F03C / F04 / F03R,"[3, 6, 4]","[0.30743345618247986, -0.8446468114852905, 0.43824243545532227]"
+RightWedgeArmor,vertex,R:V00,0,S03R,0,"[1.446486473083496, 1.6735491752624512, -0.6789385080337524]"
+RightWedgeArmor,vertex,R:V01,1,S02R,1,"[1.286684274673462, 2.426931142807007, -0.05593928322196007]"
+RightWedgeArmor,vertex,R:V02,2,F02R,2,"[1.1139739751815796, 0.553989589214325, 1.0329195261001587]"
+RightWedgeArmor,vertex,R:V03,3,S04R,3,"[1.600000023841858, 0.5907668471336365, -0.808577835559845]"
+RightWedgeArmor,vertex,R:V04,4,F03R,4,"[0.4747048616409302, -0.3680405914783478, -0.11500503867864609]"
+RightWedgeArmor,vertex,R:V05,5,F04,5,"[0.0, -1.0, -1.0]"
+RightWedgeArmor,edge,R:E00,0,S03R / F02R,"[0, 2]",
+RightWedgeArmor,edge,R:E01,1,S03R / S02R,"[0, 1]",
+RightWedgeArmor,edge,R:E02,2,S02R / F02R,"[1, 2]",
+RightWedgeArmor,edge,R:E03,3,F02R / S04R,"[2, 3]",
+RightWedgeArmor,edge,R:E04,4,S03R / S04R,"[0, 3]",
+RightWedgeArmor,edge,R:E05,5,F02R / F03R,"[2, 4]",
+RightWedgeArmor,edge,R:E06,6,S04R / F03R,"[3, 4]",
+RightWedgeArmor,edge,R:E07,7,F03R / F04,"[4, 5]",
+RightWedgeArmor,edge,R:E08,8,S04R / F04,"[3, 5]",
+RightWedgeArmor,polygon,R:P00,0,S03R / S02R / F02R,"[0, 1, 2]","[0.9769176840782166, 0.03264490142464638, 0.21110700070858002]"
+RightWedgeArmor,polygon,R:P01,1,S04R / S03R / F02R,"[3, 0, 2]","[0.9609595537185669, 0.10562321543693542, 0.2557353079319]"
+RightWedgeArmor,polygon,R:P02,2,F03R / S04R / F02R,"[4, 3, 2]","[0.6977829337120056, -0.6957780122756958, 0.17027007043361664]"
+RightWedgeArmor,polygon,R:P03,3,F04 / S04R / F03R,"[5, 3, 4]","[0.6900753974914551, -0.710599422454834, 0.13727527856826782]"
+LeftWedgeArmor,vertex,L:V00,0,S03L,0,"[-1.446486473083496, 1.6735491752624512, -0.6789385080337524]"
+LeftWedgeArmor,vertex,L:V01,1,S02L,1,"[-1.286684274673462, 2.426931142807007, -0.05593928322196007]"
+LeftWedgeArmor,vertex,L:V02,2,F02L,2,"[-1.1139739751815796, 0.553989589214325, 1.0329195261001587]"
+LeftWedgeArmor,vertex,L:V03,3,S04L,3,"[-1.600000023841858, 0.5907668471336365, -0.808577835559845]"
+LeftWedgeArmor,vertex,L:V04,4,F03L,4,"[-0.4747048616409302, -0.3680405914783478, -0.11500503867864609]"
+LeftWedgeArmor,vertex,L:V05,5,F04,5,"[0.0, -1.0, -1.0]"
+LeftWedgeArmor,edge,L:E00,0,S03L / F02L,"[0, 2]",
+LeftWedgeArmor,edge,L:E01,1,S02L / F02L,"[1, 2]",
+LeftWedgeArmor,edge,L:E02,2,S03L / S02L,"[0, 1]",
+LeftWedgeArmor,edge,L:E03,3,F02L / S04L,"[2, 3]",
+LeftWedgeArmor,edge,L:E04,4,S03L / S04L,"[0, 3]",
+LeftWedgeArmor,edge,L:E05,5,F02L / F03L,"[2, 4]",
+LeftWedgeArmor,edge,L:E06,6,S04L / F03L,"[3, 4]",
+LeftWedgeArmor,edge,L:E07,7,F03L / F04,"[4, 5]",
+LeftWedgeArmor,edge,L:E08,8,S04L / F04,"[3, 5]",
+LeftWedgeArmor,polygon,L:P00,0,F02L / S02L / S03L,"[2, 1, 0]","[-0.9769176840782166, 0.03264490142464638, 0.21110700070858002]"
+LeftWedgeArmor,polygon,L:P01,1,F02L / S03L / S04L,"[2, 0, 3]","[-0.9609595537185669, 0.10562321543693542, 0.2557353079319]"
+LeftWedgeArmor,polygon,L:P02,2,F02L / S04L / F03L,"[2, 3, 4]","[-0.6977829337120056, -0.6957780122756958, 0.17027007043361664]"
+LeftWedgeArmor,polygon,L:P03,3,F03L / S04L / F04,"[4, 3, 5]","[-0.6900753974914551, -0.710599422454834, 0.13727527856826782]"

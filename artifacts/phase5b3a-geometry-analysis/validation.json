@@ -1,0 +1,36 @@
+{
+  "baseline": "2f6926dccd45006c597169eb6023d559d0266ec3",
+  "protected_baseline_files_unchanged": 430,
+  "approved_blend_unchanged": true,
+  "no_new_blend_or_mesh": true,
+  "white_line_direct_comparison": false,
+  "required_deliverables_present": true,
+  "reference_and_model_figures": "existing originals/renders + actual mesh projections; all proposal lines inferred annotations",
+  "candidate_B_naive_design_rejected_for_fixed_ring_penetration": true,
+  "candidate_B_point7034_change_px": 1.704516692907154e-07,
+  "review_document_sha256": "fc9693d75bcb077f9bc0ab397ef097146d236a017729ffacdaac03e6ec6f09c3",
+  "scripts_sha256": {
+    "scripts/blender/analyze_phase5b3a_readonly.py": "eb18ced7d9fe8650db0abbada9471c1ed5f268212c89db94ed631ba0d6841b91",
+    "scripts/references/analyze_phase5b3a.py": "89345a2a4f382c3c4d10c3331e60c3ea3818ea90cac0d96a09617a9d006f7eda"
+  },
+  "files_sha256": {
+    "analysis-validation.json": "ea8b697f1a1b9b05344bc380c136a08c5acf308b6dcb4347dd07df50fb32d87a",
+    "change-protection-map.png": "50cfab2c85487b77a79428f2a36ed19de9c2319acdb982e5a0edd1ba731fdbdd",
+    "current-front.png": "ae47c27d4e4f42d0d600e91575dbb7eb9cffef97b94b99711d4f5295470d6df7",
+    "current-oblique-right.png": "570a35050e24d034a71f6e3ed2ee1bcb5b4c4547f99c6263c32ba3897720994d",
+    "current-right.png": "253899263d136ecacb96e95c65a50c3d819ad142aea47f2984c469b1c13a7332",
+    "current-three-view.png": "a03391baa3e7ecd8a17eef6ec8f94f9c7fbbecf70724e01cd8ea3b0c34d7a3c0",
+    "design-proposals.json": "fcd2491af28b930e8b17964e786422276cf7185a291b26dd9940cda4d6a5403b",
+    "front-boundary-proposals.png": "731399f055f06097f595caa6270b8b968d1ed16a69f2f861ba5d7bb267eee547",
+    "geometry-analysis.md": "1d141bc0d8cd4a67022ad3c0e4f8d434127cd7cd841af559b54d68c588b43ed5",
+    "impact-assessment.md": "92b43ebf3a5ecd63b638bd2eea05f320c8b9094ff3b30f4ec8cd3f5119b94447",
+    "mesh-audit.json": "d9510772990adff01a5188b132718e93c23c80357480fdd348f6eef7f201ab2e",
+    "mesh-id-map.csv": "c84be7a9b8d619f2f2ff1dbc6433f9db70113ae5a4c1b4b1f7660408d9ae51f9",
+    "option-a-b-comparison.png": "7eb422e42dad289c88d7656f7a70412f112842c5d9eb46ef4fde25ac13b5a8ef",
+    "protected-baseline.json": "acfee4be8d83ffe0c9507ec66c8643a99818f602b6cb0955dce3516f72594cac",
+    "reference-evidence.png": "a7f67c39580dcf81d7438ef45460d2ac2d7ece0dd73a4dcc342450621685b634",
+    "right-side-proposal-annotation.png": "b8b3090a5fb875ec631819ac8cf95f7842af9364a8f35d8c46b23d9a4759456e",
+    "vertex-edge-face-map.png": "0431628bfa06a5add0d6ec1119413f3380d15037e5888928b1a7ab2bceccd0cc"
+  },
+  "STOP": "STEP1. No armor/ring edit or STEP2 until L-Nzard and ChatGPT review."
+}

@@ -1,0 +1,16 @@
+{
+  "baseline": "2f6926dccd45006c597169eb6023d559d0266ec3",
+  "protected_files_unchanged": 430,
+  "approved_blend_sha256": "e5ab0cea4fe1db837d01269a06bbb0652e5eb9369d2b0443898cba1f058bc5cc",
+  "mesh_edits": false,
+  "blend_saves": false,
+  "candidate_meshes_created": false,
+  "white_line_direct_comparison": false,
+  "current_raster_copies_match": {
+    "front": true,
+    "oblique-right": true,
+    "right": true
+  },
+  "numeric_proposal_only": true,
+  "STOP": "STEP1 only; no STEP2 without review"
+}

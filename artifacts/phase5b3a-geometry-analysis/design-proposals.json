@@ -1,0 +1,445 @@
+{
+  "scope": "STEP1 numeric design sketches only, no geometry generated or mesh edited",
+  "white_line_image": {
+    "found": false,
+    "direct_comparison": false,
+    "search": "registered references/manifest; repository names and docs; available library/shared upload dirs; no user white-line instruction input identified",
+    "do_not_confuse": "prior residual/camera diagnostic white lines are not user correction image"
+  },
+  "boundary_interpretation": {
+    "V": "central V/nose anchor F04, not mouth/chin V",
+    "I": "new inner upper junction; design hypothesis on existing central surface",
+    "U": "new upper outer corner on/near frontal silhouette ridge",
+    "B": "S04R retained bottom outer anchor; source red mouth corner is not forced to same point",
+    "reference_red_template_I_xy": [
+      705,
+      610
+    ],
+    "reference_red_template_U_xy": [
+      890,
+      565
+    ],
+    "template_status": "inferred schematic from textual four boundaries and eye placement, NOT traced user white line; no manufacturing dimensions; corners require review"
+  },
+  "anchor_coordinates": {
+    "F01": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "F02R": [
+      1.1139739751815796,
+      0.553989589214325,
+      1.0329195261001587
+    ],
+    "F03R": [
+      0.4747048616409302,
+      -0.3680405914783478,
+      -0.11500503867864609
+    ],
+    "F03C": [
+      0.0,
+      -0.645770788192749,
+      -0.31727612018585205
+    ],
+    "F04": [
+      0.0,
+      -1.0,
+      -1.0
+    ],
+    "S02R": [
+      1.286684274673462,
+      2.426931142807007,
+      -0.05593928322196007
+    ],
+    "S03R": [
+      1.446486473083496,
+      1.6735491752624512,
+      -0.6789385080337524
+    ],
+    "S04R": [
+      1.600000023841858,
+      0.5907668471336365,
+      -0.808577835559845
+    ]
+  },
+  "I_design_point": {
+    "xyz": [
+      0.5085118459328178,
+      -0.10257688299921774,
+      0.3506987653398719
+    ],
+    "surface_object": "CentralArmor",
+    "triangle_index": 3,
+    "construction": "ray from red-front template pixel intersects current surface; not a new measurement"
+  },
+  "A": {
+    "upper_outer_xyz": [
+      1.1969945214375934,
+      0.560271697036891,
+      0.7183641286776573
+    ],
+    "front_polygon": [
+      [
+        599.9503383948377,
+        844.309789677313
+      ],
+      [
+        705.0000007260721,
+        609.9999758615513
+      ],
+      [
+        846.7528883805471,
+        565.0
+      ],
+      [
+        928.6082389156429,
+        876.2248932033184
+      ]
+    ],
+    "construction": "add I and U_A on current surface/ridge; repartition existing C/R surface regions, keep all surface folds/positions; old F03R can remain internal",
+    "effect": "four-sided surface REGION possible; visual outer contour, ridge and ring kink unchanged; not necessarily full eye containment"
+  },
+  "B": {
+    "original_edge_point_xyz": [
+      1.1954613184138851,
+      0.5601556806151353,
+      0.7241732603709702
+    ],
+    "proposed_upper_outer_xyz": [
+      1.4056025884012537,
+      0.535901120905218,
+      0.7146059878126276
+    ],
+    "design_displacement_xyz": [
+      0.2101412699873686,
+      -0.0242545597099173,
+      -0.009567272558342554
+    ],
+    "displacement_magnitude": 0.2117526112624673,
+    "edge_fraction": 0.16766044424352122,
+    "camera7034_outward_ray": [
+      0.9923904538154602,
+      -0.11454196274280548,
+      -0.04518136754631996
+    ],
+    "front_polygon": [
+      [
+        599.9503383948377,
+        844.309789677313
+      ],
+      [
+        705.0000007260721,
+        609.9999758615513
+      ],
+      [
+        890.0,
+        564.9999999999999
+      ],
+      [
+        928.6082389156429,
+        876.2248932033184
+      ]
+    ],
+    "construction": "split R:E03, move NEW split vertex along fixed7034 orthographic viewing ray; preserve original anchor coordinates; repartition incident existing faces, not overlay a plate",
+    "7034_candidate_point_projection_change_px": 1.704516692907154e-07,
+    "caution": "sketch not implementation; full shape/occlusion and fixed ring support compatibility not verified",
+    "fixed_ring_risk_numeric_only": {
+      "ring_outer_top": {
+        "current_min": 0.04499973561133208,
+        "candidate_B_min": -0.15484282647053738,
+        "candidate_B_missing_count": 0,
+        "current_missing_count": 0,
+        "candidate_B_negative_count": 37,
+        "sample_count": 96,
+        "meaning": "numeric split-point displacement sketch; signed distance along support normal; not an implemented or rendered mesh"
+      },
+      "ring_outer_base": {
+        "current_min": 0.01999979063175461,
+        "candidate_B_min": -0.17984268750986354,
+        "candidate_B_missing_count": 0,
+        "current_missing_count": 0,
+        "candidate_B_negative_count": 56,
+        "sample_count": 96,
+        "meaning": "numeric split-point displacement sketch; signed distance along support normal; not an implemented or rendered mesh"
+      },
+      "ring_inner_base": {
+        "current_min": 0.01999982728728722,
+        "candidate_B_min": -0.11726433048799734,
+        "candidate_B_missing_count": 0,
+        "current_missing_count": 0,
+        "candidate_B_negative_count": 65,
+        "sample_count": 96,
+        "meaning": "numeric split-point displacement sketch; signed distance along support normal; not an implemented or rendered mesh"
+      },
+      "support_outer_base": {
+        "current_min": -0.0015001807333495654,
+        "candidate_B_min": -0.2091308662347191,
+        "candidate_B_missing_count": 0,
+        "current_missing_count": 0,
+        "candidate_B_negative_count": 96,
+        "sample_count": 96,
+        "meaning": "numeric split-point displacement sketch; signed distance along support normal; not an implemented or rendered mesh"
+      },
+      "support_inner_base": {
+        "current_min": -0.0015002404324381269,
+        "candidate_B_min": -0.12604625775695066,
+        "candidate_B_missing_count": 0,
+        "current_missing_count": 0,
+        "candidate_B_negative_count": 96,
+        "sample_count": 96,
+        "meaning": "numeric split-point displacement sketch; signed distance along support normal; not an implemented or rendered mesh"
+      }
+    },
+    "displacement_dot_support_normal": 0.16187976412632685,
+    "bbox_preserved_if_only_this_split_point_moves": true,
+    "other_view_projection_changes_px": {
+      "front": 43.900998273540615,
+      "oblique-right": 28.259471197279556,
+      "right": 5.441383131380441,
+      "red-front": 43.574613425807236,
+      "silver-side": 33.30533386223467,
+      "7030": 14.454559430814207,
+      "7032": 6.869089193558206,
+      "7034": 1.704516692907154e-07
+    },
+    "camera_yaw_plus_minus7deg_sensitivity_px_approx": 2.722049076799274
+  },
+  "views": {
+    "front": {
+      "I": [
+        586.1242135252824,
+        406.8107748358066
+      ],
+      "V": [
+        480.0,
+        688.6957322163316
+      ],
+      "bottom": [
+        813.9130553766552,
+        648.7467724513021
+      ],
+      "A_U": [
+        729.8075574790423,
+        330.0806165082497
+      ],
+      "B_U": [
+        773.343154965345,
+        330.86492396098123
+      ],
+      "B_original_edge_point": [
+        729.4875846674609,
+        328.868275954757
+      ]
+    },
+    "oblique-right": {
+      "I": [
+        436.60481787091334,
+        434.4498045903306
+      ],
+      "V": [
+        229.1308387834266,
+        721.5788574150572
+      ],
+      "bottom": [
+        699.9926613534373,
+        682.2082960251091
+      ],
+      "A_U": [
+        636.0209217761392,
+        358.992842952508
+      ],
+      "B_U": [
+        663.2088688204665,
+        364.55438453685565
+      ],
+      "B_original_edge_point": [
+        635.7775462788654,
+        357.7631949526574
+      ]
+    },
+    "right": {
+      "I": [
+        312.5057795830496,
+        406.8107775183773
+      ],
+      "V": [
+        125.21747766059161,
+        688.6957477243714
+      ],
+      "bottom": [
+        457.20359456673526,
+        648.7467588519631
+      ],
+      "A_U": [
+        450.8393928735787,
+        330.0806068634671
+      ],
+      "B_U": [
+        445.7533575854799,
+        330.8649126355148
+      ],
+      "B_original_edge_point": [
+        450.815180764262,
+        328.8682663250192
+      ]
+    },
+    "red-front": {
+      "I": [
+        705.0000007260721,
+        609.9999758615513
+      ],
+      "V": [
+        599.9503383948377,
+        844.309789677313
+      ],
+      "bottom": [
+        928.6082389156429,
+        876.2248932033184
+      ],
+      "A_U": [
+        846.7528883805471,
+        565.0
+      ],
+      "B_U": [
+        890.0,
+        564.9999999999999
+      ],
+      "B_original_edge_point": [
+        846.4414760792301,
+        563.8159691506296
+      ]
+    },
+    "silver-side": {
+      "I": [
+        624.8206889894559,
+        632.0499081272527
+      ],
+      "V": [
+        299.90469100658555,
+        959.4155770495095
+      ],
+      "bottom": [
+        928.6732311308783,
+        978.5532513229867
+      ],
+      "A_U": [
+        900.7071430714852,
+        561.089923962643
+      ],
+      "B_U": [
+        933.9047092194213,
+        559.8041221265177
+      ],
+      "B_original_edge_point": [
+        900.6007482691363,
+        559.50171727073
+      ]
+    },
+    "7030": {
+      "I": [
+        268.6969075411797,
+        650.0319609300846
+      ],
+      "V": [
+        130.15839066594168,
+        786.5630617572333
+      ],
+      "bottom": [
+        397.0722980265653,
+        797.1535846107549
+      ],
+      "A_U": [
+        386.10848283732724,
+        621.0761365730215
+      ],
+      "B_U": [
+        400.52077782658984,
+        620.2797734529591
+      ],
+      "B_original_edge_point": [
+        386.066771856958,
+        620.406263645412
+      ]
+    },
+    "7032": {
+      "I": [
+        237.2628043382,
+        646.1842195510334
+      ],
+      "V": [
+        102.27919720821654,
+        769.6716398047287
+      ],
+      "bottom": [
+        330.21881622779887,
+        781.484570441832
+      ],
+      "A_U": [
+        338.772729343986,
+        620.7297990778659
+      ],
+      "B_U": [
+        345.6741344415323,
+        620.1740381265079
+      ],
+      "B_original_edge_point": [
+        338.8052720397458,
+        620.1182200794145
+      ]
+    },
+    "7034": {
+      "I": [
+        198.8067443316881,
+        546.257996862621
+      ],
+      "V": [
+        107.02532840070091,
+        695.9907207457857
+      ],
+      "bottom": [
+        291.2251749213752,
+        658.5287707821761
+      ],
+      "A_U": [
+        274.08388654905275,
+        500.24255413895247
+      ],
+      "B_U": [
+        274.0186740102522,
+        499.6403664977506
+      ],
+      "B_original_edge_point": [
+        274.01867385342973,
+        499.6403665645375
+      ]
+    }
+  },
+  "diagnostics": {
+    "internal_triangulation_angle_deg": 2.119086156369645,
+    "front_side_ridge_angle_deg": 50.16380429626518,
+    "front_collinearity_F03R_to_F02R_F04_px": 1.8747909576512793,
+    "coverage": {
+      "A": {
+        "frozen_ring_curve_samples_outside": 23,
+        "frozen_ring_samples": 96,
+        "source_observations_outside": 1,
+        "source_observations": 8,
+        "caution": "2D region inclusion for this provisional template only; not 3D fit or support clearance"
+      },
+      "B": {
+        "frozen_ring_curve_samples_outside": 0,
+        "frozen_ring_samples": 96,
+        "source_observations_outside": 0,
+        "source_observations": 8,
+        "caution": "2D region inclusion for this provisional template only; not 3D fit or support clearance"
+      }
+    }
+  },
+  "recommendation": {
+    "design_direction": "B only as a constrained design direction if full four-boundary coverage is required; naive B split-point deformation is rejected",
+    "A_use": "conservative topology/region prototype, cannot claim full target or unchanged ring fit improvement",
+    "next_step_minimum": "approval of boundary interpretation; preserve all old anchor coordinates and fixed ring/support contact cage; limit edit design to C:P01/C:P03 and R:P01/P02/P03 with mirror counterpart; reject new geometry if contact cannot be retained",
+    "not_ready_for_unconditional_implementation": true
+  }
+}
