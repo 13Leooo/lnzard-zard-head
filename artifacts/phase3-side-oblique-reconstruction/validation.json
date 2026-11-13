@@ -1,0 +1,203 @@
+{
+  "baseline_commit": "4a3b21f81e4463c728a4b1888cbf8a666093477e",
+  "source_sha256": "0736da9fb1fa2a3d1366e1d52b719b0dee35d01a21b48fb12fd76e3affb45420",
+  "protected_original_scenes": [
+    "Before_Phase3",
+    "After_Face3D",
+    "Integrated_Helmet_Trial",
+    "Surface_Before",
+    "Surface_After",
+    "Reconstruction_Before",
+    "MultiReference_Face_Trial"
+  ],
+  "preserved_inherited_objects": 75,
+  "modified_inherited_meshes": [
+    "ReconSource_SurfaceAfter_Trial_EyeOuterRing_L",
+    "ReconSource_SurfaceAfter_Trial_EyeOuterRing_R",
+    "ReconSource_SurfaceAfter_Trial_EyeDarkDish_L",
+    "ReconSource_SurfaceAfter_Trial_EyeDarkDish_R",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_00_L",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_00_R",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_01_L",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_01_R",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_02_L",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_02_R",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_03_L",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_03_R",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_04_L",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_04_R",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_05_L",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_05_R",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_06_L",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_06_R",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_07_L",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_07_R",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_08_L",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_08_R",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_09_L",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_09_R",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_10_L",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_10_R",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_11_L",
+    "ReconSource_SurfaceAfter_Trial_EyeInnerSegment_11_R",
+    "ReconSource_SurfaceAfter_Trial_Spike_upper_L",
+    "ReconSource_SurfaceAfter_Trial_Spike_upper_R",
+    "ReconSource_SurfaceAfter_Trial_Spike_middle_L",
+    "ReconSource_SurfaceAfter_Trial_Spike_middle_R",
+    "ReconSource_SurfaceAfter_Trial_Spike_lower_L",
+    "ReconSource_SurfaceAfter_Trial_Spike_lower_R",
+    "Recon_ForeheadUpper_L",
+    "Recon_ForeheadUpper_R",
+    "Recon_ForeheadLower_L",
+    "Recon_ForeheadLower_R",
+    "Recon_Nose_L",
+    "Recon_Nose_R",
+    "Recon_CheekSocket_L",
+    "Recon_CheekSocket_R",
+    "Recon_EyeWell_L",
+    "Recon_EyeWell_R",
+    "Recon_Ridge_00",
+    "Recon_Ridge_01",
+    "Recon_Ridge_02",
+    "Recon_Ridge_03"
+  ],
+  "front_landmark_xz_max_error_units": 0,
+  "spike_front_triangles_and_tips_exact": true,
+  "spikes": 6,
+  "max_visible_mirror_distance_units": 0.0,
+  "visible_world_points": 5163,
+  "mirrored_face_connectivity": true,
+  "mirror_negative_control": "detected",
+  "tolerance_units": 1e-07,
+  "new_exterior_vertices": 1674,
+  "new_exterior_faces": 3240,
+  "connected_exterior_components": 1,
+  "boundary_edges": 106,
+  "nonadjacent_shell_self_intersections": 0,
+  "preserved_rear_vertices": 498,
+  "preserved_rear_faces": 936,
+  "rear_threshold_y_units": 0.24,
+  "max_preserved_rear_vertex_displacement_units": 0,
+  "face_to_shell_anchor_max_distance_units": 3.026798367500305e-09,
+  "all_49_face_rim_points_max_distance_units": 2.9802322387695312e-08,
+  "rear_join_edges_all_incidence_two": true,
+  "max_adjusted_root_surface_distance_units": 3.340125687145701e-08,
+  "socket_rim_to_well_max_distance_units": 1.4901161193847656e-08,
+  "upper_face_profile_rake": {
+    "before_degrees_from_vertical": 18.292777217460333,
+    "after_degrees_from_vertical": 36.151062406449505,
+    "note": "Actual model centerline angle, not a measured reference camera or recovered source dimension."
+  },
+  "matched_standard_camera_pairs": 7,
+  "matched_reference_camera_pairs": 4,
+  "body_to_inherited_part_surface_candidates": [
+    {
+      "part": "ReconSource_SurfaceAfter_Trial_Spike_upper_L",
+      "category": "spike",
+      "candidate_triangle_pairs": 2,
+      "candidate_pairs_in_first_sweep_band": 2,
+      "candidate_pairs_beyond_first_sweep_band": 0
+    },
+    {
+      "part": "ReconSource_SurfaceAfter_Trial_Spike_upper_R",
+      "category": "spike",
+      "candidate_triangle_pairs": 2,
+      "candidate_pairs_in_first_sweep_band": 2,
+      "candidate_pairs_beyond_first_sweep_band": 0
+    },
+    {
+      "part": "ReconSource_SurfaceAfter_Trial_Spike_middle_L",
+      "category": "spike",
+      "candidate_triangle_pairs": 10,
+      "candidate_pairs_in_first_sweep_band": 6,
+      "candidate_pairs_beyond_first_sweep_band": 4
+    },
+    {
+      "part": "ReconSource_SurfaceAfter_Trial_Spike_middle_R",
+      "category": "spike",
+      "candidate_triangle_pairs": 10,
+      "candidate_pairs_in_first_sweep_band": 6,
+      "candidate_pairs_beyond_first_sweep_band": 4
+    },
+    {
+      "part": "ReconSource_SurfaceAfter_Trial_Spike_lower_L",
+      "category": "spike",
+      "candidate_triangle_pairs": 14,
+      "candidate_pairs_in_first_sweep_band": 0,
+      "candidate_pairs_beyond_first_sweep_band": 14
+    },
+    {
+      "part": "ReconSource_SurfaceAfter_Trial_Spike_lower_R",
+      "category": "spike",
+      "candidate_triangle_pairs": 14,
+      "candidate_pairs_in_first_sweep_band": 0,
+      "candidate_pairs_beyond_first_sweep_band": 14
+    },
+    {
+      "part": "Recon_MouthSeam_L",
+      "category": "mouthseam",
+      "candidate_triangle_pairs": 4,
+      "candidate_pairs_in_first_sweep_band": 4,
+      "candidate_pairs_beyond_first_sweep_band": 0
+    },
+    {
+      "part": "Recon_MouthSeam_R",
+      "category": "mouthseam",
+      "candidate_triangle_pairs": 5,
+      "candidate_pairs_in_first_sweep_band": 5,
+      "candidate_pairs_beyond_first_sweep_band": 0
+    },
+    {
+      "part": "Recon_CheekSocket_L",
+      "category": "cheek",
+      "candidate_triangle_pairs": 4,
+      "candidate_pairs_in_first_sweep_band": 4,
+      "candidate_pairs_beyond_first_sweep_band": 0
+    },
+    {
+      "part": "Recon_CheekSocket_R",
+      "category": "cheek",
+      "candidate_triangle_pairs": 5,
+      "candidate_pairs_in_first_sweep_band": 5,
+      "candidate_pairs_beyond_first_sweep_band": 0
+    }
+  ],
+  "eye_visibility": {
+    "before": {
+      "front": {
+        "unoccluded_blue_front_samples": 96,
+        "sample_count": 96,
+        "orthographic_front_disk_area_camera_plane_units_squared": 0.025315720764613303
+      },
+      "oblique": {
+        "unoccluded_blue_front_samples": 54,
+        "sample_count": 96,
+        "orthographic_front_disk_area_camera_plane_units_squared": 0.019159253422964206
+      },
+      "right": {
+        "unoccluded_blue_front_samples": 0,
+        "sample_count": 96,
+        "orthographic_front_disk_area_camera_plane_units_squared": 1.8584191963100238e-09
+      }
+    },
+    "after": {
+      "front": {
+        "unoccluded_blue_front_samples": 96,
+        "sample_count": 96,
+        "orthographic_front_disk_area_camera_plane_units_squared": 0.025315721190928286
+      },
+      "oblique": {
+        "unoccluded_blue_front_samples": 86,
+        "sample_count": 96,
+        "orthographic_front_disk_area_camera_plane_units_squared": 0.029420586675612537
+      },
+      "right": {
+        "unoccluded_blue_front_samples": 46,
+        "sample_count": 96,
+        "orthographic_front_disk_area_camera_plane_units_squared": 0.012447941651237304
+      }
+    }
+  },
+  "limitations": "Uncalibrated appearance surface, open underside, separate inherited facial meshes at coincident edges. Surface BVH includes intentional contact, not volumetric manufacturing clearance. Camera hypotheses and projected-eye visibility are diagnostics, not reference agreement or appearance approval.",
+  "manufacturing_ready": false
+}
