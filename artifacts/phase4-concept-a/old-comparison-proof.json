@@ -1,0 +1,29 @@
+{
+  "baseline": {
+    "commit": "b35c62877c697221e6fc6df8d6c7b4aa5dc46bd8",
+    "blend": "artifacts/phase3-side-oblique-reconstruction/zard-side-oblique-trial.blend",
+    "sha256": "5d1d43eaa1053949fb3f80a0127b6f65243fd51b13ab70a395e96f6cb07686d0",
+    "use": "Old-model render column only; not input to new geometry"
+  },
+  "old_blend_sha256_before_and_after": "5d1d43eaa1053949fb3f80a0127b6f65243fd51b13ab70a395e96f6cb07686d0",
+  "use": "Comparison only; no old coordinates used by concept builder",
+  "display_only_uniform_scale": 3.4803922219443266,
+  "old_display_center": [
+    0.0,
+    0.11749999225139618,
+    0.09299999475479126
+  ],
+  "target": [
+    0,
+    -0.155,
+    0.065
+  ],
+  "camera_and_lighting": "Same normalized concept review cameras and lights. Existing old materials retained. Not physical dimensional alignment.",
+  "images": {
+    "old-front.png": "538a444f9f40d8e5d0f6f2be58606e0b0cd79a125f2b836971b996dcf3ec270b",
+    "old-reference-silver-side.png": "8fa9297bd6cbc2e11e5231c593fa2495bcbd629f04d70b5bcb05d312031ed4b1",
+    "old-reference-ai-red-7030.png": "628824cd6cfbd3e9b66a1c513c2d0a39cd8f3f6abc499d10fda1ded2d3050e21",
+    "old-reference-ai-red-7032.png": "d2ef8b43c0428c7749a1e767357dcc0901f0637ccd24ca0da47b8592329574e1",
+    "old-reference-ai-red-7034.png": "85a350a8afcacd07876bb8a7c8671922a505cbc9d760d1bce87b8bb5b2e2d4f1"
+  }
+}

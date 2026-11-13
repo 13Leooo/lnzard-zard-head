@@ -1,0 +1,112 @@
+{
+  "concept_overview_common_crop": [
+    0,
+    46,
+    960,
+    859
+  ],
+  "silver_support_polygon_source_pixels": [
+    [
+      234,
+      951
+    ],
+    [
+      335,
+      610
+    ],
+    [
+      370,
+      500
+    ],
+    [
+      575,
+      462
+    ],
+    [
+      890,
+      472
+    ],
+    [
+      1117,
+      436
+    ],
+    [
+      1070,
+      544
+    ],
+    [
+      1210,
+      547
+    ],
+    [
+      1160,
+      700
+    ],
+    [
+      1302,
+      697
+    ],
+    [
+      1240,
+      780
+    ],
+    [
+      1275,
+      867
+    ],
+    [
+      1120,
+      1003
+    ],
+    [
+      750,
+      1265
+    ],
+    [
+      389,
+      1219
+    ],
+    [
+      278,
+      1000
+    ]
+  ],
+  "red_crop_source_pixels": [
+    235,
+    475,
+    975,
+    1085
+  ],
+  "reference_scaling": "Independently cropped/resized, not calibrated or photo-registered.",
+  "model_scaling": "Old body display height normalized uniformly to new concept body height. Same camera/light settings, old materials retained; no physical scale correspondence.",
+  "red-front": [
+    133,
+    102,
+    827,
+    765
+  ],
+  "silver-side": [
+    114,
+    54,
+    960,
+    814
+  ],
+  "ai-red-7030": [
+    126,
+    56,
+    960,
+    805
+  ],
+  "ai-red-7032": [
+    151,
+    60,
+    960,
+    792
+  ],
+  "ai-red-7034": [
+    107,
+    87,
+    923,
+    772
+  ]
+}

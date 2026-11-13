@@ -27,3 +27,5 @@ Phase 2の画像を含む検査には `scripts/blender/requirements.txt` のPill
 - [Phase 3 複数参考画像からの顔面立体再構築・レビュー待ち](docs/phase3-multireference-face-review.md)
 
 - [Phase 3 側面・斜め形状再構築・レビュー待ち](docs/phase3-side-oblique-review.md)
+
+- [Phase 4 独立コンセプトA・多方向設計レビュー](docs/phase4-concept-review.md)

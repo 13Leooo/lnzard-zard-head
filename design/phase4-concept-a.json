@@ -1,0 +1,321 @@
+{
+  "status": "Independent rough multi-view Concept A. Review only; not an approved or final mesh and not manufacturing CAD.",
+  "basis": "7034 primary for side silhouette, silver/7030/7032 for oblique transitions, red-front for identity only. No old model coordinates or topology used.",
+  "units": "Dimensionless design ratios; no physical scaling, wall thickness or fit claim",
+  "points": {
+    "top_L": [
+      -0.76,
+      -0.45,
+      1.0
+    ],
+    "top_C": [
+      0,
+      -0.48,
+      1.08
+    ],
+    "brow_L": [
+      -0.39,
+      -0.95,
+      0.55
+    ],
+    "brow_C": [
+      0,
+      -0.91,
+      0.61
+    ],
+    "nose_side_L": [
+      -0.22,
+      -1.3,
+      0.12
+    ],
+    "nose_ridge_C": [
+      0,
+      -1.22,
+      0.17
+    ],
+    "nose_C": [
+      0,
+      -1.55,
+      -0.1
+    ],
+    "temple_L": [
+      -1.0,
+      -0.35,
+      0.25
+    ],
+    "mouth_L": [
+      -0.91,
+      -0.66,
+      -0.24
+    ],
+    "mouth_C": [
+      0,
+      -1.56,
+      -0.24
+    ],
+    "v_C": [
+      0,
+      -1.38,
+      -0.85
+    ],
+    "chin_L": [
+      -0.43,
+      -1.02,
+      -0.95
+    ],
+    "chin_C": [
+      0,
+      -0.92,
+      -1.0
+    ],
+    "lower_L": [
+      -0.82,
+      -0.4,
+      -0.55
+    ],
+    "roof_mid_L": [
+      -0.72,
+      0.35,
+      1.0
+    ],
+    "roof_mid_C": [
+      0,
+      0.22,
+      1.13
+    ],
+    "roof_rear_L": [
+      -0.62,
+      0.9,
+      0.84
+    ],
+    "roof_rear_C": [
+      0,
+      0.9,
+      0.96
+    ],
+    "armor_tip_L": [
+      -0.82,
+      1.22,
+      0.17
+    ],
+    "rear_C": [
+      0,
+      1.25,
+      0.17
+    ],
+    "rear_lower_L": [
+      -0.6,
+      0.9,
+      -0.63
+    ],
+    "rear_lower_C": [
+      0,
+      0.97,
+      -0.55
+    ],
+    "jaw_rear_L": [
+      -0.72,
+      0.32,
+      -0.62
+    ],
+    "neck_front_L": [
+      -0.43,
+      -0.1,
+      -0.9
+    ],
+    "neck_rear_L": [
+      -0.43,
+      0.73,
+      -0.7
+    ],
+    "neck_rear_C": [
+      0,
+      0.7,
+      -0.7
+    ]
+  },
+  "left_panels": {
+    "forehead_upper": [
+      "top_L",
+      "top_C",
+      "brow_C",
+      "brow_L"
+    ],
+    "forehead_lower": [
+      "brow_L",
+      "brow_C",
+      "nose_ridge_C",
+      "nose_side_L"
+    ],
+    "nose": [
+      "nose_side_L",
+      "nose_ridge_C",
+      "nose_C"
+    ],
+    "crown_front": [
+      "top_L",
+      "top_C",
+      "roof_mid_C",
+      "roof_mid_L"
+    ],
+    "crown_rear": [
+      "roof_mid_L",
+      "roof_mid_C",
+      "roof_rear_C",
+      "roof_rear_L"
+    ],
+    "temple_upper": [
+      "top_L",
+      "roof_mid_L",
+      "roof_rear_L",
+      "armor_tip_L",
+      "temple_L"
+    ],
+    "cheek_wedge": [
+      "temple_L",
+      "armor_tip_L",
+      "jaw_rear_L",
+      "mouth_L"
+    ],
+    "jaw_front": [
+      "mouth_L",
+      "v_C",
+      "chin_L",
+      "lower_L"
+    ],
+    "jaw_side": [
+      "mouth_L",
+      "jaw_rear_L",
+      "neck_rear_L",
+      "neck_front_L",
+      "lower_L"
+    ],
+    "chin_underside": [
+      "v_C",
+      "chin_C",
+      "chin_L"
+    ],
+    "lower_return": [
+      "chin_L",
+      "lower_L",
+      "neck_front_L"
+    ],
+    "rear_upper": [
+      "roof_rear_L",
+      "roof_rear_C",
+      "rear_C",
+      "armor_tip_L"
+    ],
+    "rear_lower": [
+      "armor_tip_L",
+      "rear_C",
+      "rear_lower_C",
+      "rear_lower_L"
+    ],
+    "rear_jaw": [
+      "jaw_rear_L",
+      "armor_tip_L",
+      "rear_lower_L",
+      "neck_rear_L"
+    ],
+    "neck_rear_return": [
+      "neck_rear_L",
+      "rear_lower_L",
+      "rear_lower_C",
+      "neck_rear_C"
+    ]
+  },
+  "cheek_outer": [
+    "top_L",
+    "brow_L",
+    "nose_side_L",
+    "nose_C",
+    "mouth_C",
+    "mouth_L",
+    "temple_L"
+  ],
+  "eye": {
+    "center_left": [
+      -0.63,
+      -0.6,
+      0.24
+    ],
+    "radius": 0.35,
+    "outward_degrees": 33,
+    "elevation_degrees": 2,
+    "segments": 40,
+    "opening_radius": 0.38
+  },
+  "spikes": [
+    {
+      "name": "forward",
+      "base_left": [
+        -0.86,
+        0.0,
+        0.82
+      ],
+      "tip_left": [
+        -1.12,
+        0.15,
+        1.48
+      ]
+    },
+    {
+      "name": "middle",
+      "base_left": [
+        -0.88,
+        0.5,
+        0.56
+      ],
+      "tip_left": [
+        -1.22,
+        0.75,
+        1.06
+      ]
+    },
+    {
+      "name": "rearward",
+      "base_left": [
+        -0.87,
+        0.97,
+        0.27
+      ],
+      "tip_left": [
+        -1.3,
+        1.3,
+        0.55
+      ]
+    }
+  ],
+  "view_target": [
+    0,
+    -0.155,
+    0.065
+  ],
+  "body_height": 2.13,
+  "orthographic_scale": 3.6,
+  "reference_views": [
+    {
+      "id": "silver-side",
+      "yaw": 35,
+      "elevation": 15
+    },
+    {
+      "id": "ai-red-7030",
+      "yaw": 43,
+      "elevation": 12
+    },
+    {
+      "id": "ai-red-7032",
+      "yaw": 60,
+      "elevation": 9
+    },
+    {
+      "id": "ai-red-7034",
+      "yaw": 80,
+      "elevation": 3
+    }
+  ],
+  "camera_note": "Approximate view hypotheses, not calibration. 7034 uses a near-side view; its roll/body pose and perspective remain uncertain. Old/new comparison uses common normalized height, not a physical shared scale.",
+  "spike_base_width": 0.18
+}
