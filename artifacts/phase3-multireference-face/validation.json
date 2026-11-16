@@ -1,0 +1,128 @@
+{
+  "baseline_commit": "3dd6ab22df09b6799f57ebece65bd29ee47f5a7b",
+  "source_sha256": "4d79801abfab8b9ce4734a147ce70f08e25cb82bd4f030feea1ee2784f4fcfd8",
+  "protected_original_scenes": [
+    "Before_Phase3",
+    "After_Face3D",
+    "Integrated_Helmet_Trial",
+    "Surface_Before",
+    "Surface_After"
+  ],
+  "protected_source_copies": 70,
+  "depth_changed_eye_mouth_copies": 34,
+  "hidden_replaced_source_copies": [
+    "SurfaceAfter_Trial_Preserved_ForeheadLeftUpper",
+    "SurfaceAfter_Trial_Preserved_ForeheadRightUpper",
+    "SurfaceAfter_Trial_Preserved_ForeheadLeftLower",
+    "SurfaceAfter_Trial_Preserved_ForeheadRightLower",
+    "SurfaceAfter_Trial_Preserved_NoseLeft",
+    "SurfaceAfter_Trial_Preserved_NoseRight",
+    "SurfaceAfter_Trial_Preserved_MouthLeftSeam",
+    "SurfaceAfter_Trial_Preserved_MouthRightSeam",
+    "SurfaceAfter_Trial_Preserved_Ridge_00",
+    "SurfaceAfter_Trial_Preserved_Ridge_01",
+    "SurfaceAfter_Trial_Preserved_Ridge_02",
+    "SurfaceAfter_Trial_Preserved_Ridge_03",
+    "SurfaceAfter_Trial_Preserved_OuterContour",
+    "SurfaceAfter_Trial_EyeHousing_L",
+    "SurfaceAfter_Trial_EyeHousing_R",
+    "SurfaceAfter_Trial_FacetedCheek_L",
+    "SurfaceAfter_Trial_FacetedCheek_R",
+    "SurfaceAfter_Trial_FacetedJaw_L",
+    "SurfaceAfter_Trial_FacetedJaw_R"
+  ],
+  "rounded_shell_geometry_material_transform_exact": true,
+  "spikes_unchanged": 6,
+  "max_eye_mouth_projected_xz_error_units": 0,
+  "visible_world_points": 4534,
+  "max_mirror_distance_units": 0.0,
+  "mirrored_face_connectivity": true,
+  "mirror_negative_control": "detected",
+  "tolerance_units": 1e-07,
+  "matched_camera_pairs": 7,
+  "actual_front_landmark_xz_errors_units": {
+    "ForeheadUpper": 0.0,
+    "ForeheadLower": 0.0,
+    "Nose": 0.0,
+    "MouthSeam": 0.0,
+    "Jaw": 0.0,
+    "Cheek": 0.0
+  },
+  "eye_aperture_and_recess_checks": [
+    {
+      "side": "L",
+      "center_cheek_ray": "miss",
+      "old_filled_cheek_negative_control": "hit",
+      "eye_front_depth": 0.13699999451637268,
+      "armor_lip_depth": 0.155,
+      "recess_units": 0.018000005483627318
+    },
+    {
+      "side": "R",
+      "center_cheek_ray": "miss",
+      "old_filled_cheek_negative_control": "hit",
+      "eye_front_depth": 0.13699999451637268,
+      "armor_lip_depth": 0.155,
+      "recess_units": 0.018000005483627318
+    }
+  ],
+  "stored_mesh_profile_depths_units": {
+    "top_center": 0.125,
+    "brow_center": 0.1899999976158142,
+    "cheek_center": 0.19499999284744263,
+    "nose": 0.24500000476837158,
+    "v_tip": 0.20499999821186066
+  },
+  "temple_return_to_original_shell_max_distance_units": 0.0,
+  "face_or_spike_to_shell_surface_candidates": [
+    {
+      "part": "ReconSource_SurfaceAfter_Trial_Spike_upper_L",
+      "candidate_triangle_pairs": 9
+    },
+    {
+      "part": "ReconSource_SurfaceAfter_Trial_Spike_upper_R",
+      "candidate_triangle_pairs": 9
+    },
+    {
+      "part": "ReconSource_SurfaceAfter_Trial_Spike_middle_L",
+      "candidate_triangle_pairs": 11
+    },
+    {
+      "part": "ReconSource_SurfaceAfter_Trial_Spike_middle_R",
+      "candidate_triangle_pairs": 11
+    },
+    {
+      "part": "ReconSource_SurfaceAfter_Trial_Spike_lower_L",
+      "candidate_triangle_pairs": 8
+    },
+    {
+      "part": "ReconSource_SurfaceAfter_Trial_Spike_lower_R",
+      "candidate_triangle_pairs": 8
+    }
+  ],
+  "new_face_to_preserved_spike_candidates": [
+    {
+      "spike": "SurfaceAfter_Trial_Spike_upper_L",
+      "face_part": "Recon_TempleAndJawReturn",
+      "candidate_triangle_pairs": 12
+    },
+    {
+      "spike": "SurfaceAfter_Trial_Spike_upper_R",
+      "face_part": "Recon_TempleAndJawReturn",
+      "candidate_triangle_pairs": 12
+    },
+    {
+      "spike": "SurfaceAfter_Trial_Spike_middle_L",
+      "face_part": "Recon_TempleAndJawReturn",
+      "candidate_triangle_pairs": 10
+    },
+    {
+      "spike": "SurfaceAfter_Trial_Spike_middle_R",
+      "face_part": "Recon_TempleAndJawReturn",
+      "candidate_triangle_pairs": 10
+    }
+  ],
+  "inherited_lower_spike_issue": "Lower spike-shell seam crossings from surface refinement are retained; spike and shell geometry both unchanged. New face-to-spike contacts listed separately.",
+  "limitations": "Open appearance surfaces and eye cavity walls, not assigned wall thickness. BVH candidates include intended contact and do not establish volumetric clearance or a manufacturing-ready solid. Uncalibrated depth hypotheses; no fit or final appearance approval.",
+  "manufacturing_ready": false
+}

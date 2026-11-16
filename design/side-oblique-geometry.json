@@ -1,0 +1,139 @@
+{
+  "baseline_commit": "4a3b21f81e4463c728a4b1888cbf8a666093477e",
+  "source_blend": "artifacts/phase3-multireference-face/zard-multireference-face-trial.blend",
+  "source_sha256": "0736da9fb1fa2a3d1366e1d52b719b0dee35d01a21b48fb12fd76e3affb45420",
+  "status": "Side/oblique appearance hypothesis, not calibrated dimensions, thickness, fit or manufacturing design",
+  "rear_join_y": 0.24,
+  "arch_subdivisions": 4,
+  "samples_per_span": 6,
+  "left_arch_names": [
+    "chin_left",
+    "lower_left",
+    "jaw_left",
+    "mouth_left",
+    "temple_left",
+    "top_left",
+    "top_center"
+  ],
+  "left_control_stations": [
+    [
+      [
+        -0.115,
+        0,
+        -0.205
+      ],
+      [
+        -0.269,
+        0,
+        -0.083
+      ],
+      [
+        -0.29,
+        -0.015,
+        -0.036
+      ],
+      [
+        -0.292,
+        -0.02,
+        -0.012
+      ],
+      [
+        -0.306,
+        0.04,
+        0.187
+      ],
+      [
+        -0.225,
+        0.1,
+        0.357
+      ],
+      [
+        0,
+        0.08,
+        0.39
+      ]
+    ],
+    [
+      [
+        -0.113,
+        0.08,
+        -0.2
+      ],
+      [
+        -0.257,
+        0.08,
+        -0.097
+      ],
+      [
+        -0.284,
+        0.065,
+        -0.038
+      ],
+      [
+        -0.288,
+        0.065,
+        -0.01
+      ],
+      [
+        -0.309,
+        0.1,
+        0.175
+      ],
+      [
+        -0.218,
+        0.15,
+        0.361
+      ],
+      [
+        0,
+        0.14,
+        0.399
+      ]
+    ],
+    [
+      [
+        -0.115,
+        0.17,
+        -0.195
+      ],
+      [
+        -0.26,
+        0.17,
+        -0.107
+      ],
+      [
+        -0.288,
+        0.16,
+        -0.04
+      ],
+      [
+        -0.295,
+        0.16,
+        -0.01
+      ],
+      [
+        -0.307,
+        0.18,
+        0.173
+      ],
+      [
+        -0.197,
+        0.2,
+        0.355
+      ],
+      [
+        0,
+        0.2,
+        0.399
+      ]
+    ]
+  ],
+  "temple_front_depth": 0.075,
+  "eye_outward_degrees": 26,
+  "outer_socket_relief_units": 0.014,
+  "note": "Stations change X, Y and Z by height to create swept temple, forehead and lower-jaw surfaces. Existing rear mesh at Y>=0.24 is retained exactly. Eye angle is compensated in X so the established front outline remains fixed. No decorative seams are added.",
+  "rear_tangent_note": "Final sweep tangent follows the first retained rear longitudinal edge to reduce a pinched join; posterior vertices and faces stay fixed.",
+  "upper_face_rake_per_z": 0.4,
+  "upper_face_rake_pivot_z": 0.006,
+  "rake_note": "Matched oblique views showed an overly upright forehead/nose profile. Reuse upper face, socket and ridge topology with a height-dependent rake above nose level; keep X/Z anchors and the lower mouth/jaw. New shell stations follow this rake in X/Y/Z."
+}

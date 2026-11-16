@@ -1,0 +1,26 @@
+{
+  "baseline": "2a2476eda4fc767f2e3fc3bc6fd834a2d5221d0a",
+  "baseline_files_checked": 451,
+  "all_baseline_bytes_unchanged": true,
+  "blender_executed": false,
+  "mesh_edited": false,
+  "candidate_mesh_created": false,
+  "blend_saved": false,
+  "direct_white_line_visual_comparison": true,
+  "original_attachment_bytes_archived": false,
+  "method": "manual inline-image measurements registered against existing unmarked comparison layout; uncertainty explicitly retained",
+  "contacts_evaluated": 768,
+  "step2_started": false,
+  "full_collision_check": false,
+  "stop": "STEP1B review required; no geometry implementation authorized",
+  "review_document_sha256": "2a0359628fc4090c838508cf90b536d3564b374b11019687ef7ec4170463f144",
+  "files_sha256": {
+    "analyze.py": "a177bbf2a544d4ccdcbd64cfd8866edf930ae61e90336061e0023be1657d6b57",
+    "three-view-candidate-overlay.png": "75f44e11baf3dcd8be65f1bf8dc5976bfb1b90ab3ad99e1eb71425448f005014",
+    "white-line-observation.json": "be6735f53fe7f7bbb83e9bffeacae64dd43a800f960a07c6637b13983845d47a",
+    "protected-baseline.json": "21b14c213f414802e1fbdb01825d2a425b34432d4b321b92f368f25bc401b79b",
+    "analysis.json": "20d23a2b247a8c19864d5eb275b3a827a31c910779606725f3dcb4ce938760f5",
+    "contact-risk.png": "172e0aadff89f98ae732661a63a34b7fe649f18198427250ee0948882a4f5667",
+    "white-line-mesh-overlay.png": "6707c5c5f7f1624491dc1715856251c0caf5556ea99bc84b98884048f9d57f5d"
+  }
+}

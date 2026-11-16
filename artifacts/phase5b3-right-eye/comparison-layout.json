@@ -1,0 +1,112 @@
+{
+  "red-front": {
+    "comparison": {
+      "crop_original_xyxy": [
+        220,
+        450,
+        990,
+        1110
+      ],
+      "display_factor": 0.7532467532467533,
+      "map": "u=factor*(x-crop_x0), v=factor*(y-crop_y0); pane centering is display only"
+    },
+    "eye-detail": {
+      "crop_original_xyxy": [
+        688,
+        554,
+        948,
+        856
+      ],
+      "display_factor": 1.9205298013245033,
+      "map": "u=factor*(x-crop_x0), v=factor*(y-crop_y0); pane centering is display only"
+    }
+  },
+  "silver-side": {
+    "comparison": {
+      "crop_original_xyxy": [
+        200,
+        410,
+        1330,
+        1300
+      ],
+      "display_factor": 0.5132743362831859,
+      "map": "u=factor*(x-crop_x0), v=factor*(y-crop_y0); pane centering is display only"
+    },
+    "eye-detail": {
+      "crop_original_xyxy": [
+        576,
+        566,
+        992,
+        942
+      ],
+      "display_factor": 1.3942307692307692,
+      "map": "u=factor*(x-crop_x0), v=factor*(y-crop_y0); pane centering is display only"
+    }
+  },
+  "7030": {
+    "comparison": {
+      "crop_original_xyxy": [
+        90,
+        550,
+        570,
+        930
+      ],
+      "display_factor": 1.2083333333333333,
+      "map": "u=factor*(x-crop_x0), v=factor*(y-crop_y0); pane centering is display only"
+    },
+    "eye-detail": {
+      "crop_original_xyxy": [
+        235,
+        610,
+        443,
+        794
+      ],
+      "display_factor": 2.7884615384615383,
+      "map": "u=factor*(x-crop_x0), v=factor*(y-crop_y0); pane centering is display only"
+    }
+  },
+  "7032": {
+    "comparison": {
+      "crop_original_xyxy": [
+        85,
+        550,
+        540,
+        900
+      ],
+      "display_factor": 1.2747252747252746,
+      "map": "u=factor*(x-crop_x0), v=factor*(y-crop_y0); pane centering is display only"
+    },
+    "eye-detail": {
+      "crop_original_xyxy": [
+        193,
+        607,
+        382,
+        780
+      ],
+      "display_factor": 3.068783068783069,
+      "map": "u=factor*(x-crop_x0), v=factor*(y-crop_y0); pane centering is display only"
+    }
+  },
+  "7034": {
+    "comparison": {
+      "crop_original_xyxy": [
+        85,
+        395,
+        510,
+        810
+      ],
+      "display_factor": 1.3647058823529412,
+      "map": "u=factor*(x-crop_x0), v=factor*(y-crop_y0); pane centering is display only"
+    },
+    "eye-detail": {
+      "crop_original_xyxy": [
+        155,
+        495,
+        324,
+        671
+      ],
+      "display_factor": 3.2954545454545454,
+      "map": "u=factor*(x-crop_x0), v=factor*(y-crop_y0); pane centering is display only"
+    }
+  }
+}

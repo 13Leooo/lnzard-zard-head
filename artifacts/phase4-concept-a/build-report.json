@@ -1,0 +1,59 @@
+{
+  "creation": "Factory-empty scene; independent manual concept parameters. No prior blend or front-landmark input.",
+  "geometry_signature": "faba39aed8353a8d154bd721cb5c15dd695b72b0b9f92ec4c2f090d3f6390bec",
+  "input_references": [
+    {
+      "id": "red-front",
+      "path": "zard-front-red.jpg",
+      "sha256": "12e80648c8d10c64a4f81a4bcd8b336e9af27584db4d8eb576a543ecfd3a076b"
+    },
+    {
+      "id": "silver-side",
+      "path": "zard-side-silver.jpg",
+      "sha256": "f623ecc8ca32917ff6b4291ece4a9dc6ea80e94a528cb60f8cfbad6408df95e9"
+    },
+    {
+      "id": "structure-video",
+      "path": "zard-reference-motion.mp4",
+      "sha256": "cad5aae14a5fdccb637f64e2b0b712a64ae0d523cba6812c1415ede9a2f028bd"
+    },
+    {
+      "id": "ai-red-7030",
+      "path": "originals/7030.jpg",
+      "sha256": "f4f28664d741414283cad052d7ad57e145e8fb861817cc4c6f93ce81526998b3",
+      "view": "oblique-front",
+      "provenance": "User-provided screenshot of L-Nzard TikTok post; depicted mask is AI-generated; not calibrated geometry or a physical prototype",
+      "priority": "Supplementary only; red-front remains authoritative; no CAD changes authorized"
+    },
+    {
+      "id": "ai-red-7032",
+      "path": "originals/7032.jpg",
+      "sha256": "8910e2dbfa74c737fd915344d27a69641b645bd5116d41b17fa8d32eaae6268e",
+      "view": "near-side-oblique",
+      "provenance": "User-provided screenshot of L-Nzard TikTok post; depicted mask is AI-generated; not calibrated geometry or a physical prototype",
+      "priority": "Supplementary only; red-front remains authoritative; no CAD changes authorized"
+    },
+    {
+      "id": "ai-red-7034",
+      "path": "originals/7034.jpg",
+      "sha256": "73425f5baddbf449b7a99ad0cec6b10fee2da685f44121162fcc840ad13e7352",
+      "view": "worn-side",
+      "provenance": "User-provided screenshot of L-Nzard TikTok post; depicted mask is AI-generated; not calibrated geometry or a physical prototype",
+      "priority": "Supplementary only; red-front remains authoritative; no CAD changes authorized"
+    }
+  ],
+  "status": "Independent rough multi-view Concept A. Review only; not an approved or final mesh and not manufacturing CAD.",
+  "camera_views": [
+    "front",
+    "oblique",
+    "oblique-left",
+    "right",
+    "left",
+    "rear",
+    "top",
+    "reference-silver-side",
+    "reference-ai-red-7030",
+    "reference-ai-red-7032",
+    "reference-ai-red-7034"
+  ]
+}

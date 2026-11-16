@@ -1,0 +1,271 @@
+{
+  "source": "artifacts/phase5b3a-step1c-analysis/C5_biharmonic-numeric.json",
+  "sha256": "448e4e2cbfff51be481672eaf451d2dc905bec3168af2ac4cd65aea60c5467e7",
+  "worst_edges": [
+    {
+      "angle_deg": 115.64601715264371,
+      "edge_vertex_ids": [
+        446,
+        447
+      ],
+      "midpoint_before_xyz": [
+        1.3351305524508157,
+        0.7987240627408028,
+        0.10081451013684267
+      ],
+      "uv_hardware_hull_distance": 0.03965221728042962,
+      "source_face_boundary_distance": 0.14571756877441086,
+      "edge_displacements": [
+        0.0,
+        0.0
+      ],
+      "neighbor_areas": [
+        0.0018054767750242116,
+        0.00278710099282339
+      ]
+    },
+    {
+      "angle_deg": 107.97589235520574,
+      "edge_vertex_ids": [
+        445,
+        446
+      ],
+      "midpoint_before_xyz": [
+        1.3553816378116608,
+        0.8002564484874408,
+        0.024085453401009205
+      ],
+      "uv_hardware_hull_distance": 0.03666859213368334,
+      "source_face_boundary_distance": 0.14571756877441105,
+      "edge_displacements": [
+        0.0,
+        0.0
+      ],
+      "neighbor_areas": [
+        0.0018054767750242107,
+        0.0021711735394611695
+      ]
+    },
+    {
+      "angle_deg": 103.9338979287847,
+      "edge_vertex_ids": [
+        428,
+        447
+      ],
+      "midpoint_before_xyz": [
+        1.3180776660641036,
+        0.7746337118248146,
+        0.17484274754921592
+      ],
+      "uv_hardware_hull_distance": 0.03813182828064292,
+      "source_face_boundary_distance": 0.13114581189697005,
+      "edge_displacements": [
+        0.0,
+        0.0
+      ],
+      "neighbor_areas": [
+        0.001805476775024209,
+        0.0024136302987443937
+      ]
+    },
+    {
+      "angle_deg": 102.47513408388728,
+      "edge_vertex_ids": [
+        444,
+        445
+      ],
+      "midpoint_before_xyz": [
+        1.3756327231725058,
+        0.8017888342340789,
+        -0.05264360333482426
+      ],
+      "uv_hardware_hull_distance": 0.04414489943334738,
+      "source_face_boundary_distance": 0.14571756877441128,
+      "edge_displacements": [
+        0.0,
+        0.0
+      ],
+      "neighbor_areas": [
+        0.0018054767750242116,
+        0.0018917810099435381
+      ]
+    },
+    {
+      "angle_deg": 100.54410332405308,
+      "edge_vertex_ids": [
+        500,
+        640
+      ],
+      "midpoint_before_xyz": [
+        1.3285541155894796,
+        0.9561924514006261,
+        0.06048911015281585
+      ],
+      "uv_hardware_hull_distance": 0.13769948253845535,
+      "source_face_boundary_distance": 0.1407655183789649,
+      "edge_displacements": [
+        0.32199667688781963,
+        0.3485000000000001
+      ],
+      "neighbor_areas": [
+        0.0010408872919098647,
+        0.00042163592905736247
+      ]
+    },
+    {
+      "angle_deg": 97.5471353899483,
+      "edge_vertex_ids": [
+        408,
+        428
+      ],
+      "midpoint_before_xyz": [
+        1.3042229786515236,
+        0.7279853957394758,
+        0.24617016563812893
+      ],
+      "uv_hardware_hull_distance": 0.03205299146466149,
+      "source_face_boundary_distance": 0.1020022981420876,
+      "edge_displacements": [
+        0.0,
+        0.0
+      ],
+      "neighbor_areas": [
+        0.0020548354963253477,
+        0.0018054767750242066
+      ]
+    },
+    {
+      "angle_deg": 89.72886798820804,
+      "edge_vertex_ids": [
+        497,
+        513
+      ],
+      "midpoint_before_xyz": [
+        1.3836219583948453,
+        0.9619931690394878,
+        -0.1488314531743527
+      ],
+      "uv_hardware_hull_distance": 0.1647492863609922,
+      "source_face_boundary_distance": 0.21970545712011752,
+      "edge_displacements": [
+        0.27873305596637865,
+        0.3287734970084485
+      ],
+      "neighbor_areas": [
+        0.0006094087895198282,
+        0.0006100481285135574
+      ]
+    },
+    {
+      "angle_deg": 87.44490262428548,
+      "edge_vertex_ids": [
+        387,
+        408
+      ],
+      "midpoint_before_xyz": [
+        1.2903682912389436,
+        0.6813370796541373,
+        0.3174975837270419
+      ],
+      "uv_hardware_hull_distance": 0.03657080207392911,
+      "source_face_boundary_distance": 0.07285878438720539,
+      "edge_displacements": [
+        0.0,
+        0.0
+      ],
+      "neighbor_areas": [
+        0.0018054767750242046,
+        0.0016994599437936055
+      ]
+    },
+    {
+      "angle_deg": 86.27589266298615,
+      "edge_vertex_ids": [
+        485,
+        635
+      ],
+      "midpoint_before_xyz": [
+        1.2932798497694855,
+        0.8942195338126004,
+        0.21863278328301253
+      ],
+      "uv_hardware_hull_distance": 0.12464817512106639,
+      "source_face_boundary_distance": 0.1158040680987037,
+      "edge_displacements": [
+        0.25041041780890444,
+        0.2577500000000001
+      ],
+      "neighbor_areas": [
+        0.0005515630809255236,
+        0.0003083239372446038
+      ]
+    },
+    {
+      "angle_deg": 84.40851136171588,
+      "edge_vertex_ids": [
+        468,
+        634
+      ],
+      "midpoint_before_xyz": [
+        1.2811420429698304,
+        0.8543384372892138,
+        0.28071381172382376
+      ],
+      "uv_hardware_hull_distance": 0.12171144886317017,
+      "source_face_boundary_distance": 0.1153704815064081,
+      "edge_displacements": [
+        0.23177593303544236,
+        0.238
+      ],
+      "neighbor_areas": [
+        0.0010467141153141873,
+        0.0007108543977281063
+      ]
+    },
+    {
+      "angle_deg": 84.23483558449044,
+      "edge_vertex_ids": [
+        500,
+        638
+      ],
+      "midpoint_before_xyz": [
+        1.3220486574195212,
+        0.945529637304966,
+        0.08933816831355022
+      ],
+      "uv_hardware_hull_distance": 0.13250269154538205,
+      "source_face_boundary_distance": 0.13582510177231955,
+      "edge_displacements": [
+        0.32199667688781963,
+        0.313
+      ],
+      "neighbor_areas": [
+        0.0004303985196858021,
+        0.0008223367965630541
+      ]
+    },
+    {
+      "angle_deg": 83.3692565204196,
+      "edge_vertex_ids": [
+        443,
+        444
+      ],
+      "midpoint_before_xyz": [
+        1.3958838085333505,
+        0.8033212199807167,
+        -0.12937266007065779
+      ],
+      "uv_hardware_hull_distance": 0.061632213876968295,
+      "source_face_boundary_distance": 0.14571756877441105,
+      "edge_displacements": [
+        0.02849698658650297,
+        0.0
+      ],
+      "neighbor_areas": [
+        0.0015333354646559715,
+        0.0017897149262739846
+      ]
+    }
+  ],
+  "interpretation": "STEP1C hard interior path constraints meet exact zero-displacement footprint/boundary collar over short distances; irregular control-path tessellation changes those distances. Max normal angle is not solely caused by the smallest triangles. No existing vertices are edited."
+}

@@ -1,0 +1,612 @@
+{
+  "saved_C5_N24": {
+    "max_abs_error_px": 12.075992288511884,
+    "worst_location": {
+      "y": 531.7613072673316,
+      "signed_x_error_px": -12.075992288511884,
+      "outer_x": 839.571890215902,
+      "white_target_x": 851.6478825044139
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples"
+  },
+  "D1_compact4_N12": {
+    "max_abs_error_px": 13.667764913008796,
+    "worst_location": {
+      "y": 532.1647736670988,
+      "signed_x_error_px": -13.667764913008796,
+      "outer_x": 838.1168858625126,
+      "white_target_x": 851.7846507755214
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 22.866240882465,
+        "rms_px": 3.371882537355465
+      },
+      "right": {
+        "max_px": 22.804238107077943,
+        "rms_px": 3.3627395358157806
+      },
+      "oblique-right": {
+        "max_px": 1.0029612307771123,
+        "rms_px": 0.14789783231468742
+      }
+    }
+  },
+  "D1_compact4_N16": {
+    "max_abs_error_px": 14.855910183108676,
+    "worst_location": {
+      "y": 547.8038700096542,
+      "signed_x_error_px": -14.855910183108676,
+      "outer_x": 842.2301291831095,
+      "white_target_x": 857.0860393662182
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 30.13109405930138,
+        "rms_px": 3.610362524398587
+      },
+      "right": {
+        "max_px": 30.04939232849538,
+        "rms_px": 3.6005728743281384
+      },
+      "oblique-right": {
+        "max_px": 1.3216129112658759,
+        "rms_px": 0.15835806417133483
+      }
+    }
+  },
+  "D1_compact4_N24": {
+    "max_abs_error_px": 14.894422734853379,
+    "worst_location": {
+      "y": 549.8056921868973,
+      "signed_x_error_px": -14.894422734853379,
+      "outer_x": 842.8702004202607,
+      "white_target_x": 857.7646231551141
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 31.93833597846787,
+        "rms_px": 3.9149101246940115
+      },
+      "right": {
+        "max_px": 31.851733835068483,
+        "rms_px": 3.904294680976376
+      },
+      "oblique-right": {
+        "max_px": 1.4008823280832714,
+        "rms_px": 0.17171615995946993
+      }
+    }
+  },
+  "D1_compact4_N32": {
+    "max_abs_error_px": 15.04240363440158,
+    "worst_location": {
+      "y": 550.2586111304778,
+      "signed_x_error_px": -15.04240363440158,
+      "outer_x": 842.8757513659941,
+      "white_target_x": 857.9181550003957
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 32.86011508880903,
+        "rms_px": 4.000229272407218
+      },
+      "right": {
+        "max_px": 32.77101350252233,
+        "rms_px": 3.9893824822265174
+      },
+      "oblique-right": {
+        "max_px": 1.441313491026148,
+        "rms_px": 0.17545843652513501
+      }
+    }
+  },
+  "D2_smooth6_N12": {
+    "max_abs_error_px": 13.667764913008796,
+    "worst_location": {
+      "y": 532.1647736670988,
+      "signed_x_error_px": -13.667764913008796,
+      "outer_x": 838.1168858625126,
+      "white_target_x": 851.7846507755214
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 28.579892234232005,
+        "rms_px": 4.062571473764149
+      },
+      "right": {
+        "max_px": 28.50239665251886,
+        "rms_px": 4.051555640078318
+      },
+      "oblique-right": {
+        "max_px": 1.253573949389469,
+        "rms_px": 0.17819289608601172
+      }
+    }
+  },
+  "D2_smooth6_N16": {
+    "max_abs_error_px": 13.073692277958912,
+    "worst_location": {
+      "y": 524.3452254958213,
+      "signed_x_error_px": -13.073692277958912,
+      "outer_x": 836.0602642022143,
+      "white_target_x": 849.1339564801732
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 28.356214353696238,
+        "rms_px": 4.350721134027148
+      },
+      "right": {
+        "max_px": 28.279325283978395,
+        "rms_px": 4.338923970399293
+      },
+      "oblique-right": {
+        "max_px": 1.2437629689351861,
+        "rms_px": 0.1908317438699936
+      }
+    }
+  },
+  "D2_smooth6_N24": {
+    "max_abs_error_px": 13.667764913008682,
+    "worst_location": {
+      "y": 532.1647736670989,
+      "signed_x_error_px": -13.667764913008682,
+      "outer_x": 838.1168858625127,
+      "white_target_x": 851.7846507755214
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 28.579892234232005,
+        "rms_px": 4.334095000427937
+      },
+      "right": {
+        "max_px": 28.50239665251886,
+        "rms_px": 4.322342919261702
+      },
+      "oblique-right": {
+        "max_px": 1.253573949389469,
+        "rms_px": 0.19010248681793387
+      }
+    }
+  },
+  "D2_smooth6_N32": {
+    "max_abs_error_px": 13.987293143814782,
+    "worst_location": {
+      "y": 537.9159668135638,
+      "signed_x_error_px": -13.987293143814782,
+      "outer_x": 839.7469146305084,
+      "white_target_x": 853.7342077743232
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 28.870529314746086,
+        "rms_px": 4.360755964069622
+      },
+      "right": {
+        "max_px": 28.79224565834601,
+        "rms_px": 4.348931590577389
+      },
+      "oblique-right": {
+        "max_px": 1.2663219006370303,
+        "rms_px": 0.1912718925390205
+      }
+    }
+  },
+  "D3_fair6_N12": {
+    "max_abs_error_px": 13.667764913008796,
+    "worst_location": {
+      "y": 532.1647736670988,
+      "signed_x_error_px": -13.667764913008796,
+      "outer_x": 838.1168858625126,
+      "white_target_x": 851.7846507755214
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 25.780302776131904,
+        "rms_px": 3.836769160254051
+      },
+      "right": {
+        "max_px": 25.710398399166284,
+        "rms_px": 3.826365599053162
+      },
+      "oblique-right": {
+        "max_px": 1.1307780905075322,
+        "rms_px": 0.1682887335507483
+      }
+    }
+  },
+  "D3_fair6_N16": {
+    "max_abs_error_px": 14.85591018310879,
+    "worst_location": {
+      "y": 547.8038700096544,
+      "signed_x_error_px": -14.85591018310879,
+      "outer_x": 842.2301291831095,
+      "white_target_x": 857.0860393662183
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 25.075202348760453,
+        "rms_px": 3.597441892790912
+      },
+      "right": {
+        "max_px": 25.007209881305744,
+        "rms_px": 3.5876872775573494
+      },
+      "oblique-right": {
+        "max_px": 1.0998509085498447,
+        "rms_px": 0.1577913381997928
+      }
+    }
+  },
+  "D3_fair6_N24": {
+    "max_abs_error_px": 14.85235764723916,
+    "worst_location": {
+      "y": 547.950118685966,
+      "signed_x_error_px": -14.85235764723916,
+      "outer_x": 842.2832575414576,
+      "white_target_x": 857.1356151886968
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 27.718039183619876,
+        "rms_px": 3.5143563102369297
+      },
+      "right": {
+        "max_px": 27.64288055275858,
+        "rms_px": 3.5048269850604155
+      },
+      "oblique-right": {
+        "max_px": 1.215771268973738,
+        "rms_px": 0.15414703048141914
+      }
+    }
+  },
+  "D3_fair6_N32": {
+    "max_abs_error_px": 14.887409845614343,
+    "worst_location": {
+      "y": 548.4117109079682,
+      "signed_x_error_px": -14.887409845614343,
+      "outer_x": 842.4046772827442,
+      "white_target_x": 857.2920871283585
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 27.02236150606673,
+        "rms_px": 3.5541310445530248
+      },
+      "right": {
+        "max_px": 26.949089234533467,
+        "rms_px": 3.544493868508916
+      },
+      "oblique-right": {
+        "max_px": 1.1852573885641922,
+        "rms_px": 0.15589163365815334
+      }
+    }
+  },
+  "D4_broad6_N12": {
+    "max_abs_error_px": 15.632608873731556,
+    "worst_location": {
+      "y": 563.6867981898365,
+      "signed_x_error_px": -15.632608873731556,
+      "outer_x": 846.8374739433959,
+      "white_target_x": 862.4700828171275
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 24.17799336749471,
+        "rms_px": 3.6384724629314755
+      },
+      "right": {
+        "max_px": 24.11243371998746,
+        "rms_px": 3.628606591578576
+      },
+      "oblique-right": {
+        "max_px": 1.06049744294363,
+        "rms_px": 0.15959102496681354
+      }
+    }
+  },
+  "D4_broad6_N16": {
+    "max_abs_error_px": 14.85591018310879,
+    "worst_location": {
+      "y": 547.803870009655,
+      "signed_x_error_px": -14.85591018310879,
+      "outer_x": 842.2301291831097,
+      "white_target_x": 857.0860393662185
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 21.74426990433487,
+        "rms_px": 3.2515268473706955
+      },
+      "right": {
+        "max_px": 21.685309400517912,
+        "rms_px": 3.2427101953543644
+      },
+      "oblique-right": {
+        "max_px": 0.9537492331031044,
+        "rms_px": 0.1426187796020622
+      }
+    }
+  },
+  "D4_broad6_N24": {
+    "max_abs_error_px": 15.71191482131644,
+    "worst_location": {
+      "y": 559.0711277629767,
+      "signed_x_error_px": -15.71191482131644,
+      "outer_x": 845.1935339528077,
+      "white_target_x": 860.9054487741241
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 24.89596557150234,
+        "rms_px": 3.24343272500421
+      },
+      "right": {
+        "max_px": 24.828459112119383,
+        "rms_px": 3.2346380205416403
+      },
+      "oblique-right": {
+        "max_px": 1.091989207991256,
+        "rms_px": 0.14226375443756767
+      }
+    }
+  },
+  "D4_broad6_N32": {
+    "max_abs_error_px": 15.787421883369916,
+    "worst_location": {
+      "y": 560.064997997293,
+      "signed_x_error_px": -15.787421883369916,
+      "outer_x": 845.4549320549293,
+      "white_target_x": 861.2423539382992
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 24.94706873576278,
+        "rms_px": 3.2583484855564717
+      },
+      "right": {
+        "max_px": 24.879423707997205,
+        "rms_px": 3.249513336380841
+      },
+      "oblique-right": {
+        "max_px": 1.094230699838914,
+        "rms_px": 0.14291799094449065
+      }
+    }
+  },
+  "D5_contour_angle6_N12": {
+    "max_abs_error_px": 17.23038251159096,
+    "worst_location": {
+      "y": 708.3607219827586,
+      "signed_x_error_px": -17.23038251159096,
+      "outer_x": 914.4802855918573,
+      "white_target_x": 931.7106681034483
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 37.47831843307233,
+        "rms_px": 4.907901218839249
+      },
+      "right": {
+        "max_px": 37.376694393877216,
+        "rms_px": 4.894593237940366
+      },
+      "oblique-right": {
+        "max_px": 1.6438775650228339,
+        "rms_px": 0.21527082970400746
+      }
+    }
+  },
+  "D5_contour_angle6_N16": {
+    "max_abs_error_px": 14.855910183108676,
+    "worst_location": {
+      "y": 547.8038700096542,
+      "signed_x_error_px": -14.855910183108676,
+      "outer_x": 842.2301291831095,
+      "white_target_x": 857.0860393662182
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 31.854354543033615,
+        "rms_px": 4.464653266233949
+      },
+      "right": {
+        "max_px": 31.767980118834146,
+        "rms_px": 4.452547170830251
+      },
+      "oblique-right": {
+        "max_px": 1.3971987263805994,
+        "rms_px": 0.19582904588087338
+      }
+    }
+  },
+  "D5_contour_angle6_N24": {
+    "max_abs_error_px": 14.875231963001283,
+    "worst_location": {
+      "y": 550.0954819560706,
+      "signed_x_error_px": -14.875231963001283,
+      "outer_x": 842.9876250121716,
+      "white_target_x": 857.8628569751729
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 38.197297132498385,
+        "rms_px": 4.511040980416652
+      },
+      "right": {
+        "max_px": 38.09372355227292,
+        "rms_px": 4.4988091027718795
+      },
+      "oblique-right": {
+        "max_px": 1.675413477068284,
+        "rms_px": 0.1978637082090111
+      }
+    }
+  },
+  "D5_contour_angle6_N32": {
+    "max_abs_error_px": 15.032856015570701,
+    "worst_location": {
+      "y": 550.2156654770581,
+      "signed_x_error_px": -15.032856015570701,
+      "outer_x": 842.8707411362082,
+      "white_target_x": 857.9035971517789
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 38.13485936913841,
+        "rms_px": 4.494268838561027
+      },
+      "right": {
+        "max_px": 38.031455091538405,
+        "rms_px": 4.482082439285417
+      },
+      "oblique-right": {
+        "max_px": 1.6726748259578792,
+        "rms_px": 0.19712804692892713
+      }
+    }
+  },
+  "D6_gentle6_N12": {
+    "max_abs_error_px": 38.498700122273135,
+    "worst_location": {
+      "y": 708.3607219827586,
+      "signed_x_error_px": -38.498700122273135,
+      "outer_x": 893.2119679811751,
+      "white_target_x": 931.7106681034483
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 40.232942223882,
+        "rms_px": 6.070128622798323
+      },
+      "right": {
+        "max_px": 40.12384890624027,
+        "rms_px": 6.0536692133350956
+      },
+      "oblique-right": {
+        "max_px": 1.76470113553286,
+        "rms_px": 0.2662485585536845
+      }
+    }
+  },
+  "D6_gentle6_N16": {
+    "max_abs_error_px": 36.109767879473,
+    "worst_location": {
+      "y": 708.3607219827586,
+      "signed_x_error_px": -36.109767879473,
+      "outer_x": 895.6009002239753,
+      "white_target_x": 931.7106681034483
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 38.956805416632704,
+        "rms_px": 5.6333855935453085
+      },
+      "right": {
+        "max_px": 38.85117239770071,
+        "rms_px": 5.618110431203572
+      },
+      "oblique-right": {
+        "max_px": 1.7087271016101309,
+        "rms_px": 0.24709209429685305
+      }
+    }
+  },
+  "D6_gentle6_N24": {
+    "max_abs_error_px": 36.66431899138138,
+    "worst_location": {
+      "y": 702.9442902729995,
+      "signed_x_error_px": -36.66431899138138,
+      "outer_x": 890.9840253297475,
+      "white_target_x": 927.6483443211289
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 40.232942223882,
+        "rms_px": 5.899757500226204
+      },
+      "right": {
+        "max_px": 40.12384890624027,
+        "rms_px": 5.883760059238662
+      },
+      "oblique-right": {
+        "max_px": 1.76470113553286,
+        "rms_px": 0.2587757241834815
+      }
+    }
+  },
+  "D6_gentle6_N32": {
+    "max_abs_error_px": 36.153382709538505,
+    "worst_location": {
+      "y": 708.3607219827586,
+      "signed_x_error_px": -36.153382709538505,
+      "outer_x": 895.5572853939098,
+      "white_target_x": 931.7106681034483
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 43.016869408485896,
+        "rms_px": 5.835505650799749
+      },
+      "right": {
+        "max_px": 42.90022735501077,
+        "rms_px": 5.819682431408518
+      },
+      "oblique-right": {
+        "max_px": 1.8868100142862685,
+        "rms_px": 0.25595750345748897
+      }
+    }
+  },
+  "D3_fair6_N8": {
+    "max_abs_error_px": 14.855910183108676,
+    "worst_location": {
+      "y": 547.8038700096542,
+      "signed_x_error_px": -14.855910183108676,
+      "outer_x": 842.2301291831095,
+      "white_target_x": 857.0860393662182
+    },
+    "method": "Floating-point extrema of piecewise-linear outer envelope over all mesh-edge endpoints and upper-envelope line intersections, not only scanline samples",
+    "shape_difference_from_saved_C5": {
+      "front": {
+        "max_px": 21.893413555116762,
+        "rms_px": 3.5929723918358376
+      },
+      "right": {
+        "max_px": 21.834048642007982,
+        "rms_px": 3.583229895842388
+      },
+      "oblique-right": {
+        "max_px": 0.9602909860882454,
+        "rms_px": 0.1575952965241241
+      }
+    }
+  }
+}

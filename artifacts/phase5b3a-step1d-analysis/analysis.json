@@ -1,0 +1,2964 @@
+{
+  "baseline": "36372ec29335385e097b28ab0e548b9c056a6276",
+  "reference_c5": {
+    "panel": "trial",
+    "kind": "biharmonic",
+    "margin_relative": 0.02,
+    "transition_width_relative": 0.25,
+    "grid_subdivision_N": 24,
+    "auxiliary_numeric_vertices_total": 1248,
+    "changed_numeric_vertices": 243,
+    "changed_numeric_triangles": 558,
+    "original_faces_with_shape_change": [
+      "R:P01"
+    ],
+    "maximum_displacement": 0.384,
+    "modified_surface_area": 1.1994990842386821,
+    "all_old_vertices_fixed_max_error": 0.0,
+    "contact_bands": {
+      "ring_inner_base": {
+        "samples": 96,
+        "max_clearance_change": 0.0,
+        "minimum_signed_clearance": 0.019999999999999574,
+        "new_or_worsened_penetration_count": 0
+      },
+      "ring_inner_top": {
+        "samples": 96,
+        "max_clearance_change": 0.0,
+        "minimum_signed_clearance": 0.044999999999999596,
+        "new_or_worsened_penetration_count": 0
+      },
+      "ring_outer_base": {
+        "samples": 96,
+        "max_clearance_change": 0.0,
+        "minimum_signed_clearance": 0.019999999999999463,
+        "new_or_worsened_penetration_count": 0
+      },
+      "ring_outer_top": {
+        "samples": 96,
+        "max_clearance_change": 0.0,
+        "minimum_signed_clearance": 0.044999999999999485,
+        "new_or_worsened_penetration_count": 0
+      },
+      "support_inner_base": {
+        "samples": 96,
+        "max_clearance_change": 0.0,
+        "minimum_signed_clearance": -0.001500000000000501,
+        "new_or_worsened_penetration_count": 0
+      },
+      "support_inner_top": {
+        "samples": 96,
+        "max_clearance_change": 0.0,
+        "minimum_signed_clearance": 0.021999999999999575,
+        "new_or_worsened_penetration_count": 0
+      },
+      "support_outer_base": {
+        "samples": 96,
+        "max_clearance_change": 0.0,
+        "minimum_signed_clearance": -0.0015000000000005564,
+        "new_or_worsened_penetration_count": 0
+      },
+      "support_outer_top": {
+        "samples": 96,
+        "max_clearance_change": 0.0,
+        "minimum_signed_clearance": 0.02199999999999952,
+        "new_or_worsened_penetration_count": 0
+      }
+    },
+    "continuous_hardware_clearance_projection_lower_bound": 0.02364644931776461,
+    "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+    "right_graph_no_self_overlap": true,
+    "boundary_edges_on_original_perimeter": true,
+    "euler_characteristic": 1,
+    "central_left_triangle_intersections_before": 0,
+    "central_left_triangle_intersections_after": 0,
+    "new_central_left_intersection_pairs": 0,
+    "edge_nonmanifold_count": 0,
+    "max_modified_edge_dihedral_deg": 115.64601715264371,
+    "min_triangle_area": 4.7019056169353665e-05,
+    "actual_contour_residual_native_px_at_all_six_white_samples": [
+      -9.565553039927636,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1688300737764621
+    ],
+    "raw_white_polyline_max_abs_error_150_scanlines": 12.04173167257079,
+    "raw_white_polyline_mean_abs_error_150_scanlines": 1.6175274345933333,
+    "actual_contour_max_abs_error_native_px_100_scanlines": 3.7523549316058507,
+    "actual_contour_mean_abs_error_native_px_100_scanlines": 0.4783040490813755,
+    "contour_within_7_78px_entire_scanned_span": true,
+    "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim"
+  },
+  "reference_c5_N32": {
+    "panel": "trial",
+    "kind": "biharmonic",
+    "margin_relative": 0.02,
+    "transition_width_relative": 0.25,
+    "grid_subdivision_N": 32,
+    "auxiliary_numeric_vertices_total": 2168,
+    "changed_numeric_vertices": 431,
+    "changed_numeric_triangles": 960,
+    "original_faces_with_shape_change": [
+      "R:P01"
+    ],
+    "maximum_displacement": 0.384,
+    "modified_surface_area": 1.199299766952114,
+    "all_old_vertices_fixed_max_error": 0.0,
+    "contact_bands": {
+      "ring_inner_base": {
+        "samples": 96,
+        "max_clearance_change": 0.0,
+        "minimum_signed_clearance": 0.019999999999999574,
+        "new_or_worsened_penetration_count": 0
+      },
+      "ring_inner_top": {
+        "samples": 96,
+        "max_clearance_change": 0.0,
+        "minimum_signed_clearance": 0.04499999999999971,
+        "new_or_worsened_penetration_count": 0
+      },
+      "ring_outer_base": {
+        "samples": 96,
+        "max_clearance_change": 0.0,
+        "minimum_signed_clearance": 0.019999999999999407,
+        "new_or_worsened_penetration_count": 0
+      },
+      "ring_outer_top": {
+        "samples": 96,
+        "max_clearance_change": 0.0,
+        "minimum_signed_clearance": 0.044999999999999485,
+        "new_or_worsened_penetration_count": 0
+      },
+      "support_inner_base": {
+        "samples": 96,
+        "max_clearance_change": 0.0,
+        "minimum_signed_clearance": -0.001500000000000612,
+        "new_or_worsened_penetration_count": 0
+      },
+      "support_inner_top": {
+        "samples": 96,
+        "max_clearance_change": 0.0,
+        "minimum_signed_clearance": 0.021999999999999464,
+        "new_or_worsened_penetration_count": 0
+      },
+      "support_outer_base": {
+        "samples": 96,
+        "max_clearance_change": 0.0,
+        "minimum_signed_clearance": -0.001500000000000501,
+        "new_or_worsened_penetration_count": 0
+      },
+      "support_outer_top": {
+        "samples": 96,
+        "max_clearance_change": 0.0,
+        "minimum_signed_clearance": 0.02199999999999952,
+        "new_or_worsened_penetration_count": 0
+      }
+    },
+    "continuous_hardware_clearance_projection_lower_bound": 0.02051415762853683,
+    "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+    "right_graph_no_self_overlap": true,
+    "boundary_edges_on_original_perimeter": true,
+    "euler_characteristic": 1,
+    "central_left_triangle_intersections_before": 0,
+    "central_left_triangle_intersections_after": 0,
+    "new_central_left_intersection_pairs": 0,
+    "edge_nonmanifold_count": 0,
+    "max_modified_edge_dihedral_deg": 92.13393059331749,
+    "min_triangle_area": 2.9763232539259156e-05,
+    "actual_contour_residual_native_px_at_all_six_white_samples": [
+      -9.803691025902936,
+      0.0,
+      0.0,
+      0.0,
+      0.31731214976855426,
+      0.22891733663493596
+    ],
+    "raw_white_polyline_max_abs_error_150_scanlines": 11.89310101670742,
+    "raw_white_polyline_mean_abs_error_150_scanlines": 1.6802628992261452,
+    "actual_contour_max_abs_error_native_px_100_scanlines": 3.120042174621176,
+    "actual_contour_mean_abs_error_native_px_100_scanlines": 0.41863701608696036,
+    "contour_within_7_78px_entire_scanned_span": true,
+    "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim"
+  },
+  "provisional_white_image": true,
+  "candidates": {
+    "D1_compact4_N12": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.08,
+      "grid_subdivision_N": 12,
+      "auxiliary_numeric_vertices_total": 319,
+      "changed_numeric_vertices": 41,
+      "changed_numeric_triangles": 116,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.34379199292524515,
+      "modified_surface_area": 1.2328880000584632,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999596,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.0015000000000004454,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.04289933799295769,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 134.58047408783537,
+      "min_triangle_area": 0.004688596074416434,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        2.708340137268692,
+        0.06126282015191009,
+        -5.371344635336186,
+        2.6574863207024464,
+        -0.4393689808990757
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 13.640620946336526,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 4.200782592414149,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 8.750166223836459,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 3.0857815226231535,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 4,
+      "field_parameters_ref": "D1_compact4",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 51.53341987768156,
+          "rms": 10.388377098971272
+        },
+        "right": {
+          "max": 51.39368483885192,
+          "rms": 10.360208576859842
+        },
+        "oblique-right": {
+          "max": 2.2603637603728006,
+          "rms": 0.45565598361869897
+        }
+      },
+      "angle_95_percentile_deg": 29.669341009732793,
+      "mean_adjacent_angle_deg": 5.096181069839953,
+      "edges_over_60deg": 17
+    },
+    "D1_compact4_N16": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.08,
+      "grid_subdivision_N": 16,
+      "auxiliary_numeric_vertices_total": 555,
+      "changed_numeric_vertices": 86,
+      "changed_numeric_triangles": 219,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.35041500533874903,
+      "modified_surface_area": 1.2611792820121825,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.04499999999999971,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999963,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02155783363307614,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 129.55744726211657,
+      "min_triangle_area": 0.0026305715966487564,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        4.339225755766051,
+        0.9447631385492059,
+        -5.576559873515748,
+        2.899682496143555,
+        -0.4393689808990757
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 14.79952662327355,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 4.450507869574632,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 9.008416372745614,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 3.384412588023786,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 4,
+      "field_parameters_ref": "D1_compact4",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 52.526190176535984,
+          "rms": 11.044308374376405
+        },
+        "right": {
+          "max": 52.38376319922094,
+          "rms": 11.014361266980792
+        },
+        "oblique-right": {
+          "max": 2.303908745573234,
+          "rms": 0.4844265035597418
+        }
+      },
+      "angle_95_percentile_deg": 22.89945992483552,
+      "mean_adjacent_angle_deg": 4.021973895332318,
+      "edges_over_60deg": 21
+    },
+    "D1_compact4_N24": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.08,
+      "grid_subdivision_N": 24,
+      "auxiliary_numeric_vertices_total": 1219,
+      "changed_numeric_vertices": 214,
+      "changed_numeric_triangles": 500,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.35041500533874903,
+      "modified_surface_area": 1.293016952438529,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999596,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.0015000000000005564,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999952,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02364644931776461,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 133.2038615586523,
+      "min_triangle_area": 0.001158469418835767,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660374,
+        4.378188559426121,
+        1.5966504883399466,
+        -5.082468495034277,
+        2.950872047700841,
+        -0.43936898089896204
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 14.863138110430555,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 4.435903165433991,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 9.05042526484226,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 3.376976021516197,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 4,
+      "field_parameters_ref": "D1_compact4",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 52.526190176535984,
+          "rms": 11.428524287352186
+        },
+        "right": {
+          "max": 52.38376319922094,
+          "rms": 11.39753536232355
+        },
+        "oblique-right": {
+          "max": 2.303908745573234,
+          "rms": 0.5012790184502792
+        }
+      },
+      "angle_95_percentile_deg": 12.99308380400992,
+      "mean_adjacent_angle_deg": 3.0096529536882457,
+      "edges_over_60deg": 48
+    },
+    "D1_compact4_N32": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.08,
+      "grid_subdivision_N": 32,
+      "auxiliary_numeric_vertices_total": 2139,
+      "changed_numeric_vertices": 402,
+      "changed_numeric_triangles": 902,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.35041500533874903,
+      "modified_surface_area": 1.2971758874469437,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.04499999999999971,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999407,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000612,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999464,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999952,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02051415762853683,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 133.93163074720277,
+      "min_triangle_area": 0.0006511059735580663,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        4.539371022325781,
+        1.7810888784362078,
+        -4.784347095896692,
+        2.982416962360162,
+        -0.43936898089896204
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 14.99173028044504,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 4.425316969385332,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 9.07052846032343,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 3.384862611632226,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 4,
+      "field_parameters_ref": "D1_compact4",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 52.526190176535984,
+          "rms": 11.53370113049359
+        },
+        "right": {
+          "max": 52.38376319922094,
+          "rms": 11.502427014024233
+        },
+        "oblique-right": {
+          "max": 2.303908745573234,
+          "rms": 0.5058922951400759
+        }
+      },
+      "angle_95_percentile_deg": 8.478738515675483,
+      "mean_adjacent_angle_deg": 2.3471825105765105,
+      "edges_over_60deg": 67
+    },
+    "D2_smooth6_N12": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.12,
+      "grid_subdivision_N": 12,
+      "auxiliary_numeric_vertices_total": 319,
+      "changed_numeric_vertices": 41,
+      "changed_numeric_triangles": 116,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.35299900136866735,
+      "modified_surface_area": 1.2588171862351865,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999596,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.0015000000000004454,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.04289933799295769,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 148.14029942927831,
+      "min_triangle_area": 0.004827518519166544,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        1.1344369475339136,
+        6.106564777333233,
+        -4.286061910954345,
+        0.5396921230013731,
+        -0.4393689808990757
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 13.640620946336526,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 2.607591409165772,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 6.064678712010732,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 1.5589233105750122,
+      "contour_within_7_78px_entire_scanned_span": true,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D2_smooth6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 52.913523666298204,
+          "rms": 10.738437743343264
+        },
+        "right": {
+          "max": 52.77004641790924,
+          "rms": 10.709320017048412
+        },
+        "oblique-right": {
+          "max": 2.320898003913073,
+          "rms": 0.4710103768716511
+        }
+      },
+      "angle_95_percentile_deg": 29.97765429154212,
+      "mean_adjacent_angle_deg": 5.420625032164484,
+      "edges_over_60deg": 19
+    },
+    "D2_smooth6_N16": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.12,
+      "grid_subdivision_N": 16,
+      "auxiliary_numeric_vertices_total": 555,
+      "changed_numeric_vertices": 86,
+      "changed_numeric_triangles": 219,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.35114733622130984,
+      "modified_surface_area": 1.2808564928894641,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.04499999999999971,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999963,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02155783363307614,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 128.14816506526637,
+      "min_triangle_area": 0.002611829204787307,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        0.9643246851918548,
+        4.9922592588834505,
+        -4.865232586555749,
+        0.5540419516129305,
+        -0.4393689808990757
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 13.058409577355178,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 3.059013054944813,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 9.109387035371924,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 2.30176458426815,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D2_smooth6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 52.63596444596946,
+          "rms": 11.34474022647006
+        },
+        "right": {
+          "max": 52.49323981109843,
+          "rms": 11.31397848545189
+        },
+        "oblique-right": {
+          "max": 2.3087236750119033,
+          "rms": 0.49760407400909296
+        }
+      },
+      "angle_95_percentile_deg": 26.227880556427287,
+      "mean_adjacent_angle_deg": 4.489553611453195,
+      "edges_over_60deg": 27
+    },
+    "D2_smooth6_N24": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.12,
+      "grid_subdivision_N": 24,
+      "auxiliary_numeric_vertices_total": 1219,
+      "changed_numeric_vertices": 214,
+      "changed_numeric_triangles": 500,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.35529866760489,
+      "modified_surface_area": 1.2886710729226367,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999596,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.0015000000000005564,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999952,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02364644931776461,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 126.5601882086595,
+      "min_triangle_area": 0.0011576868212072019,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660374,
+        2.7496377570951154,
+        6.259993545571774,
+        -3.8984758252739766,
+        0.5467430660913806,
+        -0.43936898089896204
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 13.640620946336526,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 2.941033594908237,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 9.418219452664516,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 2.423330432044878,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D2_smooth6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 53.25823694691136,
+          "rms": 11.516411978767096
+        },
+        "right": {
+          "max": 53.11382499394116,
+          "rms": 11.485184742560945
+        },
+        "oblique-right": {
+          "max": 2.336017850588591,
+          "rms": 0.5051339567239034
+        }
+      },
+      "angle_95_percentile_deg": 18.297670239029856,
+      "mean_adjacent_angle_deg": 3.251320544883529,
+      "edges_over_60deg": 48
+    },
+    "D2_smooth6_N32": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.12,
+      "grid_subdivision_N": 32,
+      "auxiliary_numeric_vertices_total": 2139,
+      "changed_numeric_vertices": 402,
+      "changed_numeric_triangles": 902,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.35555241356076844,
+      "modified_surface_area": 1.3002186312950617,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.04499999999999971,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999407,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000612,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999464,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999952,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02051415762853683,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 126.79001134276054,
+      "min_triangle_area": 0.000652309046064136,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        3.303047891410529,
+        5.728244881677483,
+        -3.1869947465479527,
+        0.5509051884077962,
+        -0.43936898089896204
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 13.969817422748406,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 3.0143171663178245,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 9.59982036744168,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 2.5051649274592127,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D2_smooth6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 53.29627272771966,
+          "rms": 11.60081493198721
+        },
+        "right": {
+          "max": 53.15175763912754,
+          "rms": 11.569358833617954
+        },
+        "oblique-right": {
+          "max": 2.3376861796212345,
+          "rms": 0.5088360470796349
+        }
+      },
+      "angle_95_percentile_deg": 15.159099729833002,
+      "mean_adjacent_angle_deg": 2.5418730544142694,
+      "edges_over_60deg": 50
+    },
+    "D3_fair6_N12": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.16,
+      "grid_subdivision_N": 12,
+      "auxiliary_numeric_vertices_total": 319,
+      "changed_numeric_vertices": 41,
+      "changed_numeric_triangles": 116,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.3383072408137744,
+      "modified_surface_area": 1.2401058511779464,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999596,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.0015000000000004454,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.04289933799295769,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 149.62602255917074,
+      "min_triangle_area": 0.0048458781183489215,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        7.902525538428222,
+        4.4490992951062935,
+        -8.571933001240268,
+        -0.05967695142953744,
+        -0.4393689808990757
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 13.640620946336526,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 4.168804304569353,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 9.17050400685332,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 2.8511270256204764,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D3_fair6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 50.711271487660966,
+          "rms": 10.150363568469645
+        },
+        "right": {
+          "max": 50.57376573882365,
+          "rms": 10.122840430072435
+        },
+        "oblique-right": {
+          "max": 2.2243026095532654,
+          "rms": 0.44521621152321267
+        }
+      },
+      "angle_95_percentile_deg": 31.07802632132101,
+      "mean_adjacent_angle_deg": 5.447480679463251,
+      "edges_over_60deg": 19
+    },
+    "D3_fair6_N16": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.16,
+      "grid_subdivision_N": 16,
+      "auxiliary_numeric_vertices_total": 555,
+      "changed_numeric_vertices": 86,
+      "changed_numeric_triangles": 219,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.3686002858057832,
+      "modified_surface_area": 1.242705339784829,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.04499999999999971,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999963,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02155783363307614,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 122.76507943051536,
+      "min_triangle_area": 0.0026055579931255394,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        3.928886444583327,
+        1.1501799535484452,
+        -3.149811430265345,
+        -0.14708661284146274,
+        -0.4393689808990757
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 14.78439035847066,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 3.377579527237179,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 8.126236675751443,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 2.4073520623994114,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D3_fair6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 55.252110829681925,
+          "rms": 10.395949669192081
+        },
+        "right": {
+          "max": 55.10229240368699,
+          "rms": 10.367760613737516
+        },
+        "oblique-right": {
+          "max": 2.4234733363308862,
+          "rms": 0.455988132413419
+        }
+      },
+      "angle_95_percentile_deg": 25.364449803859046,
+      "mean_adjacent_angle_deg": 4.42315703622029,
+      "edges_over_60deg": 27
+    },
+    "D3_fair6_N24": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.16,
+      "grid_subdivision_N": 24,
+      "auxiliary_numeric_vertices_total": 1219,
+      "changed_numeric_vertices": 214,
+      "changed_numeric_triangles": 500,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.37326393277836695,
+      "modified_surface_area": 1.256616565966785,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999596,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.0015000000000005564,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999952,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02364644931776461,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 127.87024236522139,
+      "min_triangle_area": 0.0011654037705031305,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660374,
+        8.957161410518552,
+        4.8063454256168825,
+        -2.041528303662062,
+        -0.0765914148887532,
+        -0.43936898089896204
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 14.810257487801664,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 3.6816739611638796,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 9.353486106888113,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 2.6170989764249133,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D3_fair6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 55.95117794743086,
+          "rms": 10.517543405632976
+        },
+        "right": {
+          "max": 55.7994639714983,
+          "rms": 10.489024643639947
+        },
+        "oblique-right": {
+          "max": 2.4541358846884704,
+          "rms": 0.4613214884373675
+        }
+      },
+      "angle_95_percentile_deg": 17.32373959087988,
+      "mean_adjacent_angle_deg": 3.063601872663051,
+      "edges_over_60deg": 41
+    },
+    "D3_fair6_N32": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.16,
+      "grid_subdivision_N": 32,
+      "auxiliary_numeric_vertices_total": 2139,
+      "changed_numeric_vertices": 402,
+      "changed_numeric_triangles": 902,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.37004577245086157,
+      "modified_surface_area": 1.27294254408856,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.04499999999999971,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999407,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000612,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999464,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999952,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02051415762853683,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 109.02275069062472,
+      "min_triangle_area": 0.0006516021688044449,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        10.042728266002086,
+        3.921981006694182,
+        -1.781956293226358,
+        -0.07590336036571443,
+        -0.43936898089896204
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 14.875379600738938,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 3.763981967065175,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 10.587961653029424,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 2.715296127172294,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D3_fair6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 55.46878507382161,
+          "rms": 10.60438325818013
+        },
+        "right": {
+          "max": 55.31837912648653,
+          "rms": 10.575629026268814
+        },
+        "oblique-right": {
+          "max": 2.4329771226199433,
+          "rms": 0.46513046630298555
+        }
+      },
+      "angle_95_percentile_deg": 14.181377040275713,
+      "mean_adjacent_angle_deg": 2.4257795104494617,
+      "edges_over_60deg": 41
+    },
+    "D4_broad6_N12": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.18,
+      "grid_subdivision_N": 12,
+      "auxiliary_numeric_vertices_total": 319,
+      "changed_numeric_vertices": 41,
+      "changed_numeric_triangles": 116,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.35093816518026716,
+      "modified_surface_area": 1.2318918530801681,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999596,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.0015000000000004454,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.04289933799295769,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 148.18277735491398,
+      "min_triangle_area": 0.004700301906253939,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        11.141673100250046,
+        0.49716891851335276,
+        -9.271337178722092,
+        0.2673780348136461,
+        -0.4393689808990757
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 15.540729525346478,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 4.939816654904352,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 12.634614297624239,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 3.640438035577446,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D4_broad6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 52.604610315256316,
+          "rms": 9.997784040071195
+        },
+        "right": {
+          "max": 52.46197069843162,
+          "rms": 9.970674627492606
+        },
+        "oblique-right": {
+          "max": 2.3073484171508194,
+          "rms": 0.4385237537475524
+        }
+      },
+      "angle_95_percentile_deg": 32.19194415177243,
+      "mean_adjacent_angle_deg": 5.431834742521363,
+      "edges_over_60deg": 19
+    },
+    "D4_broad6_N16": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.18,
+      "grid_subdivision_N": 16,
+      "auxiliary_numeric_vertices_total": 555,
+      "changed_numeric_vertices": 86,
+      "changed_numeric_triangles": 219,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.3679936070083649,
+      "modified_surface_area": 1.2323893681729965,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.04499999999999971,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999963,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02155783363307614,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 121.53723214670049,
+      "min_triangle_area": 0.002619385855730901,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        7.5555486977023065,
+        -2.6226429848728685,
+        -3.244626598298396,
+        0.27323524049711523,
+        -0.4393689808990757
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 14.854840135940663,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 4.080452292472426,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 10.444766204333291,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 2.996832653830148,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D4_broad6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 55.16117144237312,
+          "rms": 10.158789428117613
+        },
+        "right": {
+          "max": 55.011599602357826,
+          "rms": 10.131243442647031
+        },
+        "oblique-right": {
+          "max": 2.4194845442819473,
+          "rms": 0.445585787379877
+        }
+      },
+      "angle_95_percentile_deg": 26.16895738487935,
+      "mean_adjacent_angle_deg": 4.404373073570804,
+      "edges_over_60deg": 26
+    },
+    "D4_broad6_N24": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.18,
+      "grid_subdivision_N": 24,
+      "auxiliary_numeric_vertices_total": 1219,
+      "changed_numeric_vertices": 214,
+      "changed_numeric_triangles": 500,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.37702006025795226,
+      "modified_surface_area": 1.250789154705909,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999596,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.0015000000000005564,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999952,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02364644931776461,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 126.22647680811563,
+      "min_triangle_area": 0.0011594782169739844,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660374,
+        11.832012807602723,
+        0.46006558732858593,
+        -1.7602137140223704,
+        0.2109410810328427,
+        -0.43936898089896204
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 15.698121539407111,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 4.428372373123212,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 12.700740989566384,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 3.248075294451214,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D4_broad6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 56.514210532548816,
+          "rms": 10.322728403892334
+        },
+        "right": {
+          "max": 56.36096987004408,
+          "rms": 10.294737890983052
+        },
+        "oblique-right": {
+          "max": 2.478831673447109,
+          "rms": 0.4527764943159473
+        }
+      },
+      "angle_95_percentile_deg": 17.38671756255082,
+      "mean_adjacent_angle_deg": 3.0334434166300497,
+      "edges_over_60deg": 33
+    },
+    "D4_broad6_N32": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.18,
+      "grid_subdivision_N": 32,
+      "auxiliary_numeric_vertices_total": 2139,
+      "changed_numeric_vertices": 402,
+      "changed_numeric_triangles": 902,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.38378014587796017,
+      "modified_surface_area": 1.2677895268082322,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.04499999999999971,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999407,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000612,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999464,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999952,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02051415762853683,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 119.75988736995619,
+      "min_triangle_area": 0.0006524278573371584,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        13.495721369043281,
+        -0.4160171445788592,
+        -1.0714559481317565,
+        0.22753845081228974,
+        -0.43936898089896204
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 15.772904245558948,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 4.698723768859041,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 13.750009860574778,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 3.514953586123429,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D4_broad6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 57.52752770640369,
+          "rms": 10.397705125822993
+        },
+        "right": {
+          "max": 57.371539391696324,
+          "rms": 10.369511310373824
+        },
+        "oblique-right": {
+          "max": 2.5232778876316937,
+          "rms": 0.45606513041900065
+        }
+      },
+      "angle_95_percentile_deg": 14.81668698465998,
+      "mean_adjacent_angle_deg": 2.3862170625100716,
+      "edges_over_60deg": 31
+    },
+    "D5_contour_angle6_N12": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.18,
+      "grid_subdivision_N": 12,
+      "auxiliary_numeric_vertices_total": 319,
+      "changed_numeric_vertices": 41,
+      "changed_numeric_triangles": 116,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.3083670491758942,
+      "modified_surface_area": 1.1956390619105537,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999596,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.0015000000000004454,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.04289933799295769,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 142.32380235214754,
+      "min_triangle_area": 0.004706407600319134,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        7.913992034528292,
+        -6.971775040541843,
+        -17.23038251159096,
+        -1.3075287554166835,
+        -0.4393689808990757
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 16.857859653386072,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 6.95346928396787,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 16.73912059807492,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 5.329214955859676,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D5_contour_angle6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 46.223323837208824,
+          "rms": 10.143763162853594
+        },
+        "right": {
+          "max": 46.09798734747934,
+          "rms": 10.116257921734245
+        },
+        "oblique-right": {
+          "max": 2.0274518231779504,
+          "rms": 0.44492670390478645
+        }
+      },
+      "angle_95_percentile_deg": 37.507432738058334,
+      "mean_adjacent_angle_deg": 5.632566278569726,
+      "edges_over_60deg": 18
+    },
+    "D5_contour_angle6_N16": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.18,
+      "grid_subdivision_N": 16,
+      "auxiliary_numeric_vertices_total": 555,
+      "changed_numeric_vertices": 86,
+      "changed_numeric_triangles": 219,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.31941892047358095,
+      "modified_surface_area": 1.2004193704341979,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.04499999999999971,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999963,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02155783363307614,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 114.1055995427292,
+      "min_triangle_area": 0.002609992497607615,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        6.460989147084433,
+        -9.87801532046376,
+        -11.525984285695131,
+        -1.2137870365653498,
+        -0.4393689808990757
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 14.803130444253497,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 6.567810903472401,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 11.718521868406242,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 5.147619472437421,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D5_contour_angle6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 47.87996720220316,
+          "rms": 10.192239570571747
+        },
+        "right": {
+          "max": 47.750138654203845,
+          "rms": 10.164602883630824
+        },
+        "oblique-right": {
+          "max": 2.1001156718993843,
+          "rms": 0.4470529807072775
+        }
+      },
+      "angle_95_percentile_deg": 29.075198241223475,
+      "mean_adjacent_angle_deg": 4.4865071129143566,
+      "edges_over_60deg": 26
+    },
+    "D5_contour_angle6_N24": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.18,
+      "grid_subdivision_N": 24,
+      "auxiliary_numeric_vertices_total": 1219,
+      "changed_numeric_vertices": 214,
+      "changed_numeric_triangles": 500,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.32641427458169214,
+      "modified_surface_area": 1.22072833467608,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999596,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.0015000000000005564,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999952,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02364644931776461,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 114.54301630181452,
+      "min_triangle_area": 0.0011567194637221337,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660374,
+        9.335059991563412,
+        -7.429326671541503,
+        -9.858436358320887,
+        -1.233925658706653,
+        -0.43936898089896204
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 14.859077875717844,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 6.529602407095351,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 10.50559009450842,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 5.1332623205472,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D5_contour_angle6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 48.928550438185624,
+          "rms": 10.343413384656529
+        },
+        "right": {
+          "max": 48.7958786125705,
+          "rms": 10.315366783550555
+        },
+        "oblique-right": {
+          "max": 2.1461087294526746,
+          "rms": 0.4536837809081119
+        }
+      },
+      "angle_95_percentile_deg": 16.792380146837008,
+      "mean_adjacent_angle_deg": 3.0981120286418125,
+      "edges_over_60deg": 28
+    },
+    "D5_contour_angle6_N32": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.18,
+      "grid_subdivision_N": 32,
+      "auxiliary_numeric_vertices_total": 2139,
+      "changed_numeric_vertices": 402,
+      "changed_numeric_triangles": 902,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.3326143846264949,
+      "modified_surface_area": 1.2386761492426857,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.04499999999999971,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999407,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000612,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999464,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999952,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02051415762853683,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 110.57253225720484,
+      "min_triangle_area": 0.0006518599419445572,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        11.054404453784628,
+        -8.124362845978112,
+        -10.031307015607922,
+        -1.2445216689343397,
+        -0.43936898089896204
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 14.986831621641272,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 6.624062796382044,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 12.33202787403252,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 5.223137393028134,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D5_contour_angle6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 49.85792890191289,
+          "rms": 10.415739673626064
+        },
+        "right": {
+          "max": 49.72273702744368,
+          "rms": 10.387496956740828
+        },
+        "oblique-right": {
+          "max": 2.186873215956211,
+          "rms": 0.4568561634687285
+        }
+      },
+      "angle_95_percentile_deg": 15.135930916581124,
+      "mean_adjacent_angle_deg": 2.438310794866363,
+      "edges_over_60deg": 26
+    },
+    "D6_gentle6_N12": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.22,
+      "grid_subdivision_N": 12,
+      "auxiliary_numeric_vertices_total": 319,
+      "changed_numeric_vertices": 41,
+      "changed_numeric_triangles": 116,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.3030671537679956,
+      "modified_surface_area": 1.0444322951356504,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999596,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.0015000000000004454,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.04289933799295769,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 112.66413414086503,
+      "min_triangle_area": 0.004628351595837538,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        -8.152049138185589,
+        -26.53365985751691,
+        -38.498700122273135,
+        -1.8134212842118131,
+        -0.4393689808990757
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 38.13524681974366,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 14.792575258243435,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 37.99909444681566,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 12.497784803551578,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D6_gentle6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 45.42888492942885,
+          "rms": 9.054424243161268
+        },
+        "right": {
+          "max": 45.305702594263366,
+          "rms": 9.029872790410776
+        },
+        "oblique-right": {
+          "max": 1.9926060683020799,
+          "rms": 0.3971460166792755
+        }
+      },
+      "angle_95_percentile_deg": 37.48273944695139,
+      "mean_adjacent_angle_deg": 5.122873799524609,
+      "edges_over_60deg": 13
+    },
+    "D6_gentle6_N16": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.22,
+      "grid_subdivision_N": 16,
+      "auxiliary_numeric_vertices_total": 555,
+      "changed_numeric_vertices": 86,
+      "changed_numeric_triangles": 219,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.3310262613256919,
+      "modified_surface_area": 1.070095656577166,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.04499999999999971,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999963,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02155783363307614,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 81.9692659794456,
+      "min_triangle_area": 0.0026133157167541605,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        -4.95917250141531,
+        -28.051709743101128,
+        -36.10976787947311,
+        -1.792169467019562,
+        -0.4393689808990757
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 35.91085526840732,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 14.262076851696456,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 35.63014410759354,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 12.029425930945088,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D6_gentle6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 49.61987383791494,
+          "rms": 8.961160878246801
+        },
+        "right": {
+          "max": 49.48532745977986,
+          "rms": 8.936862313038976
+        },
+        "oblique-right": {
+          "max": 2.1764316221144195,
+          "rms": 0.3930552901037164
+        }
+      },
+      "angle_95_percentile_deg": 23.537999015754536,
+      "mean_adjacent_angle_deg": 3.867620740911078,
+      "edges_over_60deg": 17
+    },
+    "D6_gentle6_N24": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.22,
+      "grid_subdivision_N": 24,
+      "auxiliary_numeric_vertices_total": 1219,
+      "changed_numeric_vertices": 214,
+      "changed_numeric_triangles": 500,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.33562749028451844,
+      "modified_surface_area": 1.092178724460229,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999596,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.0015000000000005564,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999952,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02364644931776461,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 70.23818116318851,
+      "min_triangle_area": 0.001158054777293799,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660374,
+        -4.97810589793994,
+        -27.306480133751734,
+        -36.449503799908825,
+        -1.8422510252040638,
+        -0.43936898089896204
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 36.58740044651768,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 14.243510670014027,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 36.558340245835666,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 12.023428940897757,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D6_gentle6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 50.309584676934165,
+          "rms": 9.16214644526821
+        },
+        "right": {
+          "max": 50.17316811880504,
+          "rms": 9.137302899228938
+        },
+        "oblique-right": {
+          "max": 2.2066837844851492,
+          "rms": 0.4018709381459292
+        }
+      },
+      "angle_95_percentile_deg": 18.350970967196243,
+      "mean_adjacent_angle_deg": 2.7812480025892974,
+      "edges_over_60deg": 7
+    },
+    "D6_gentle6_N32": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.22,
+      "grid_subdivision_N": 32,
+      "auxiliary_numeric_vertices_total": 2139,
+      "changed_numeric_vertices": 402,
+      "changed_numeric_triangles": 902,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.3375683323458952,
+      "modified_surface_area": 1.1107629604098186,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999574,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.04499999999999971,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999407,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000612,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999464,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.02199999999999952,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.02051415762853683,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 69.25936370224875,
+      "min_triangle_area": 0.0006509049825202398,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        -3.986050907433196,
+        -27.754962670378745,
+        -36.153382709538505,
+        -1.8113639257055638,
+        -0.43936898089896204
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 36.00259257940331,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 14.086955383208315,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 35.78979323881492,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 11.877977804712796,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D6_gentle6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 50.600511257318246,
+          "rms": 9.235903091398434
+        },
+        "right": {
+          "max": 50.46330583951137,
+          "rms": 9.210859551106203
+        },
+        "oblique-right": {
+          "max": 2.219444433803427,
+          "rms": 0.4051060591682705
+        }
+      },
+      "angle_95_percentile_deg": 13.021063449384439,
+      "mean_adjacent_angle_deg": 2.15045729596781,
+      "edges_over_60deg": 2
+    },
+    "D3_fair6_N8": {
+      "panel": "trial",
+      "kind": "smooth_low_control_field",
+      "margin_relative": 0.02,
+      "transition_width_relative": 0.16,
+      "grid_subdivision_N": 8,
+      "auxiliary_numeric_vertices_total": 147,
+      "changed_numeric_vertices": 14,
+      "changed_numeric_triangles": 49,
+      "original_faces_with_shape_change": [
+        "R:P01"
+      ],
+      "maximum_displacement": 0.35317343426924974,
+      "modified_surface_area": 1.1206423356976907,
+      "all_old_vertices_fixed_max_error": 0.0,
+      "contact_bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999685,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.04499999999999971,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.019999999999999463,
+          "new_or_worsened_penetration_count": 0
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.044999999999999485,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": -0.001500000000000501,
+          "new_or_worsened_penetration_count": 0
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "max_clearance_change": 0.0,
+          "minimum_signed_clearance": 0.021999999999999575,
+          "new_or_worsened_penetration_count": 0
+        }
+      },
+      "continuous_hardware_clearance_projection_lower_bound": 0.04289933799295769,
+      "all_modified_triangle_uv_domains_outside_full_hardware_hull_plus_margin": true,
+      "right_graph_no_self_overlap": true,
+      "boundary_edges_on_original_perimeter": true,
+      "euler_characteristic": 1,
+      "central_left_triangle_intersections_before": 0,
+      "central_left_triangle_intersections_after": 0,
+      "new_central_left_intersection_pairs": 0,
+      "edge_nonmanifold_count": 0,
+      "max_modified_edge_dihedral_deg": 128.77351132754595,
+      "min_triangle_area": 0.011055415905009344,
+      "actual_contour_residual_native_px_at_all_six_white_samples": [
+        -12.752169571660488,
+        0.9141442875737766,
+        -8.589993926161355,
+        -10.318354049524487,
+        -0.1615302335129627,
+        -0.4393689808990757
+      ],
+      "raw_white_polyline_max_abs_error_150_scanlines": 14.706762595947794,
+      "raw_white_polyline_mean_abs_error_150_scanlines": 4.3060393588229156,
+      "actual_contour_max_abs_error_native_px_100_scanlines": 10.307000280016723,
+      "actual_contour_mean_abs_error_native_px_100_scanlines": 3.3351792472437864,
+      "contour_within_7_78px_entire_scanned_span": false,
+      "status": "NUMERICAL EXPERIMENT ONLY; not an approved mesh or a successful design claim",
+      "basis_control_coefficients": 6,
+      "field_parameters_ref": "D3_fair6",
+      "max_new_interference_count": 0,
+      "view_displacement_px": {
+        "front": {
+          "max": 52.93967065078641,
+          "rms": 9.284633245234657
+        },
+        "right": {
+          "max": 52.79612250374769,
+          "rms": 9.259457571077554
+        },
+        "oblique-right": {
+          "max": 2.3220448654316566,
+          "rms": 0.40724346580710685
+        }
+      },
+      "angle_95_percentile_deg": 40.428240244530215,
+      "mean_adjacent_angle_deg": 7.16647465451064,
+      "edges_over_60deg": 11
+    }
+  },
+  "decision": "No automatic aesthetics decision from metrics. STEP2 remains unstarted. See review for feasibility."
+}

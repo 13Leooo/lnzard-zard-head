@@ -1,0 +1,174 @@
+{
+  "scope": "Phase5A image-space interpretation; all geometry remains unmodified",
+  "potential_conflicts": [
+    {
+      "id": "C01",
+      "sources": [
+        "red-front",
+        "7034"
+      ],
+      "parts": [
+        "eye_R",
+        "eye_L"
+      ],
+      "evidence": "Red shows near-round paired rims;7034 shows one broad slanted rim.",
+      "classification": "projection-or-design ambiguity",
+      "resolution": "No physical angle/circle normal recovered from uncalibrated AI images; keep independent rim observations."
+    },
+    {
+      "id": "C02",
+      "sources": [
+        "red-front",
+        "silver-side",
+        "7030",
+        "7032",
+        "7034"
+      ],
+      "parts": [
+        "cheek_R"
+      ],
+      "evidence": "S02R posterior wedge is visible in obliques/side, absent in front.7034 has no supported S01R interior junction while silver/7030 do.",
+      "classification": "occlusion/projection plus possible panel-layout conflict",
+      "resolution": "Same cheek/side part, partial nonidentical boundaries; no red S02R coordinate or 7034 S01R."
+    },
+    {
+      "id": "C03",
+      "sources": [
+        "red-front",
+        "7030",
+        "7032",
+        "7034"
+      ],
+      "parts": [
+        "spike_R1",
+        "spike_R2",
+        "spike_R3"
+      ],
+      "evidence": "Front upper/middle/lower tips vs side anterior/posterior progression; apparent broad bases vary.",
+      "classification": "identity/order and view ambiguity",
+      "resolution": "Tips share tentative IDs; root terminations are image-local; no attachment plane."
+    },
+    {
+      "id": "C04",
+      "sources": [
+        "silver-side",
+        "7030",
+        "7032",
+        "7034"
+      ],
+      "parts": [
+        "central_armor",
+        "forehead"
+      ],
+      "evidence": "Silver/7030 have visible medial tonal junctions;7034 lacks a confirmable median junction;7032 interior candidate removed.",
+      "classification": "occlusion/reflection or real panel-layout difference",
+      "resolution": "Do not copy front creases into hidden side surfaces."
+    },
+    {
+      "id": "C05",
+      "sources": [
+        "red-front",
+        "silver-side",
+        "7030",
+        "7032",
+        "7034"
+      ],
+      "parts": [
+        "mouth_jaw"
+      ],
+      "evidence": "V stroke gaps/endpoints and dark jaw outlines differ;7034 far stroke not reliably visible.",
+      "classification": "light-band treatment, occlusion and possible design conflict",
+      "resolution": "Trace only visible band centerline anchors; physical mouth aperture and jaw thickness remain unknown."
+    },
+    {
+      "id": "C06",
+      "sources": [
+        "7030",
+        "7032",
+        "7034"
+      ],
+      "parts": [
+        "rear_shell"
+      ],
+      "evidence": "Posterior wedge tip is visible but hair/accordion/person boundary is ambiguous.",
+      "classification": "insufficient evidence, not demonstrated design conflict",
+      "resolution": "B01=null in all5; no rear-shell closed polygon."
+    }
+  ],
+  "concept_a_differences": [
+    {
+      "id": "D01",
+      "part": "eye_R",
+      "evidence": [
+        "7034:ER01..ER10",
+        "red-front:ER01..ER08"
+      ],
+      "concept_comparison": "Existing7034 Concept A render has a smaller/narrower visible rim relative to surrounding armor; red Concept A eyes project more elliptically.",
+      "next_review": "Eye projected width, relative location and outward angle; NOT a fixed 3D prescription."
+    },
+    {
+      "id": "D02",
+      "part": "cheek_R",
+      "evidence": [
+        "7034:F02R",
+        "7034:S02R",
+        "7034:S03R",
+        "7034:S04R"
+      ],
+      "concept_comparison": "Reference has one long tapering side region; Concept A adds broad lower facets/rear closure and visible rough folds.",
+      "next_review": "Retain wedge direction; choose which faceting is supported before reconstructing."
+    },
+    {
+      "id": "D03",
+      "part": "spikes",
+      "evidence": [
+        "TR1",
+        "TR2",
+        "TR3",
+        "image-local root-edge terminations"
+      ],
+      "concept_comparison": "Concept A spikes are taller/thinner needle-like forms; reference shows broader visible triangles.",
+      "next_review": "Base width, leaning and ordering; root silhouette is not a measured cross section."
+    },
+    {
+      "id": "D04",
+      "part": "mouth_jaw",
+      "evidence": [
+        "M01R",
+        "M02R",
+        "M03R",
+        "7034:J01R"
+      ],
+      "concept_comparison": "Concept A has a thick projecting lower wedge/underside; references support V marks and only partial dark jaw edges.",
+      "next_review": "Underside thickness is not extractable here; do not enforce the rough Concept A underside."
+    },
+    {
+      "id": "D05",
+      "part": "forehead",
+      "evidence": [
+        "F01",
+        "F02R",
+        "image-local silhouette O samples"
+      ],
+      "concept_comparison": "Concept A has a hard polygonal roof; visible reference outer silhouettes include softer transitions.",
+      "next_review": "Separate silhouette from color/highlight edges; no fixed curvature from single images."
+    },
+    {
+      "id": "D06",
+      "part": "rear_shell",
+      "evidence": [
+        "B01=null in all images"
+      ],
+      "concept_comparison": "Concept A closes the full-head rear, a design hypothesis absent from observable image boundaries.",
+      "next_review": "Approval/additional evidence needed; cannot extract hidden rear vertices."
+    }
+  ],
+  "not_claimed": [
+    "calibrated cameras",
+    "same exact physical object across AI sources",
+    "3D triangulation",
+    "manufacturing geometry",
+    "all listed differences are proven design errors"
+  ],
+  "stop": "Phase5B must wait for Phase5A review by L-Nzard and ChatGPT"
+}

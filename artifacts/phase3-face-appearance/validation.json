@@ -1,0 +1,140 @@
+{
+  "baseline_objects_preserved": 45,
+  "matched_camera_pairs": 5,
+  "new_mesh_objects": 46,
+  "prototype_vertices_checked": 3264,
+  "prototype_max_mirror_error": 0.0,
+  "all_visible_points": 3376,
+  "all_visible_max_mirror_error": 0.0,
+  "tolerance_units": 1e-07,
+  "asymmetric_edit_negative_control": "detected",
+  "projected_guide_xz_errors": {
+    "eye_L": 0.0,
+    "spike_L_upper": 0.0,
+    "spike_L_middle": 0.0,
+    "spike_L_lower": 0.0,
+    "eye_R": 0.0,
+    "spike_R_upper": 0.0,
+    "spike_R_middle": 0.0,
+    "spike_R_lower": 0.0,
+    "mouth_frame_L": 0.0,
+    "mouth_frame_R": 0.0
+  },
+  "spikes": 6,
+  "inner_ring_segments_each": 12,
+  "new_materials_emission": false,
+  "new_source_image_textures": false,
+  "new_part_surface_overlap_candidates": [
+    {
+      "a": "EyeOuterRing_L",
+      "b": "EyeDarkDish_L",
+      "candidate_triangle_pairs": 165
+    },
+    {
+      "a": "EyeOuterRing_L",
+      "b": "EyeHousing_L",
+      "candidate_triangle_pairs": 96
+    },
+    {
+      "a": "EyeOuterRing_R",
+      "b": "EyeDarkDish_R",
+      "candidate_triangle_pairs": 163
+    },
+    {
+      "a": "EyeOuterRing_R",
+      "b": "EyeHousing_R",
+      "candidate_triangle_pairs": 96
+    },
+    {
+      "a": "EyeDarkDish_L",
+      "b": "EyeHousing_L",
+      "candidate_triangle_pairs": 67
+    },
+    {
+      "a": "EyeDarkDish_L",
+      "b": "FacetedCheek_L",
+      "candidate_triangle_pairs": 5
+    },
+    {
+      "a": "EyeDarkDish_R",
+      "b": "EyeHousing_R",
+      "candidate_triangle_pairs": 71
+    },
+    {
+      "a": "EyeHousing_L",
+      "b": "FacetedCheek_L",
+      "candidate_triangle_pairs": 96
+    },
+    {
+      "a": "EyeHousing_R",
+      "b": "FacetedCheek_R",
+      "candidate_triangle_pairs": 48
+    },
+    {
+      "a": "MouthFrame_R",
+      "b": "FacetedCheek_R",
+      "candidate_triangle_pairs": 2
+    },
+    {
+      "a": "MouthDarkBacking_L",
+      "b": "MouthDarkBacking_R",
+      "candidate_triangle_pairs": 2
+    },
+    {
+      "a": "FacetedCheek_L",
+      "b": "Spike_upper_L",
+      "candidate_triangle_pairs": 5
+    },
+    {
+      "a": "FacetedCheek_R",
+      "b": "Spike_upper_R",
+      "candidate_triangle_pairs": 5
+    }
+  ],
+  "baseline_attachment_candidates": [
+    {
+      "part": "EyeHousing_L",
+      "intersecting_baseline_surfaces": [
+        {
+          "baseline": "CheekLeft",
+          "triangle_pairs": 97
+        }
+      ],
+      "vertex_min_distance_to_baseline_units": 0.001913603744469583,
+      "back_vertex_distance_to_baseline_units": null,
+      "warning": "Contact candidates only; a missing intersection may indicate a floating part"
+    },
+    {
+      "part": "Spike_upper_L",
+      "intersecting_baseline_surfaces": [
+        {
+          "baseline": "CheekLeft",
+          "triangle_pairs": 3
+        },
+        {
+          "baseline": "FullHead_Exterior_Surface",
+          "triangle_pairs": 2
+        }
+      ],
+      "vertex_min_distance_to_baseline_units": 0.0004013714788015932,
+      "back_vertex_distance_to_baseline_units": 0.0004013714788015932,
+      "warning": "Contact candidates only; a missing intersection may indicate a floating part"
+    },
+    {
+      "part": "Spike_middle_L",
+      "intersecting_baseline_surfaces": [],
+      "vertex_min_distance_to_baseline_units": 0.0011634727707132697,
+      "back_vertex_distance_to_baseline_units": 0.0011634727707132697,
+      "warning": "Contact candidates only; a missing intersection may indicate a floating part"
+    },
+    {
+      "part": "Spike_lower_L",
+      "intersecting_baseline_surfaces": [],
+      "vertex_min_distance_to_baseline_units": 0.013745858334004879,
+      "back_vertex_distance_to_baseline_units": 0.013745858334004879,
+      "warning": "Contact candidates only; a missing intersection may indicate a floating part"
+    }
+  ],
+  "diagnostic_limit": "BVH triangle surface tests include coplanar/edge contacts; not robust signed collisions, self-intersection or manufacturability validation",
+  "manufacturing_ready": false
+}

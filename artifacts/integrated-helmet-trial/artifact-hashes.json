@@ -1,0 +1,29 @@
+{
+  "source_model_sha256": "768ce61eeb0f08f039c58cfe82507884510e7752f963cfee7cd0adb5d1e0d721",
+  "files": {
+    "zard-integrated-helmet-trial.blend": "130a4fba22f42f462e7b98621c8ababbab726d7b39aedf23df33aa47867fa167",
+    "parameters.json": "6befccdb11c0b3399d3844f3f9e5bb31bdd40a3489f4cb95897b2b8ee71d904e",
+    "build-report.json": "45a47b7b3d38f32022c128f3bdfde0c5ddaa52c6fce312a3f98dedadd37a5ef4",
+    "validation.json": "98ffa920f0a5c6bea633f90689d7ceddac9add38cb0eef563c96034aba10de0a",
+    "trial-overview.png": "d6387447919a579b9bfeb142dc826765e081cdc110a17b3e4736d03f47a1c1c6",
+    "before-trial-overview.png": "691ce7eace40efa7b1c19c5511e027b3169279c88e7305f921b2d91c935458fb",
+    "before-trial-front.png": "b9d6e5cc8bd9ee8e6c83e1692a964bcf363983a31a3ecc54580ae2dea79c6918",
+    "before-trial-side.png": "73f437111db04939f4498913fc519670558ba3148cbf851d7ecd9488aecf7702",
+    "before-trial-oblique.png": "f50999855b0df3de424838d72225e8928c72e49870d3fcaf5daf008622dbb4d1",
+    "boundary-detail.png": "d466022d7cfc1547e0ec6d71fe885c168fc440a5d70163813f9d5e827fac8d60",
+    "before-front.png": "07f87adb88dd9ecbbd5355946239099853f47fc2f7b2622dfe4dd860e6e9e39e",
+    "before-left.png": "a828eea62dd670479d868d09d96b62ba064a20587ae828d8376295cde0e1261a",
+    "before-right.png": "545b1cf448fbf4da6cc444092e5bc5203cfc6be8fd580b793a4839d4152d82dd",
+    "before-oblique.png": "3d46a1f3053519d03ebaf2dc8db960d25f2f05e9f9456f1447f69d091b8c5d4c",
+    "before-oblique-left.png": "aa53dcc06c03b8055ad0303b2f95fe8227030f9caaf6ad45d6e034a954ddd6ce",
+    "before-rear.png": "588855c6607eb7959cd8eb602c2cf69698d8aee180886f6c1c7f4b2a9249a4cf",
+    "before-top.png": "c6001e9742d17195375c0d4bc7fe5e02357cdcb2f4120e0c4a84659c1f695e0b",
+    "trial-front.png": "dcdf492c6d1dfc5468bb87f3c569fa8cd96c6b4c9a9e134cf6e8d12fa0b0e038",
+    "trial-left.png": "7b551301043a956bef06603431412bdd65145002ac7ed616bad4028fc6054586",
+    "trial-right.png": "173fa2b986dbbd16f8be8fde411ac7a55963e719fe40a83be4e715489077dd00",
+    "trial-oblique.png": "07e1318f4a84cb2d61c91f9738b7e72780db5817e3893f212474906e527ba242",
+    "trial-oblique-left.png": "9023a234074f4e8cfe9520e794f5e4bce69682198b8188e3e8d43c19374f71fe",
+    "trial-rear.png": "6edbf39b9b6e7ae017d9088ba0d4a662c3713c46fe1c676c3f4aef3edb815eca",
+    "trial-top.png": "e84bfb2d599af756d6867325af18dc013ddf7f196e0a3845318eed99cd0707d8"
+  }
+}

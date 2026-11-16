@@ -1,0 +1,41 @@
+{
+  "crops": {
+    "spike-oblique": [
+      468,
+      327,
+      607,
+      587
+    ],
+    "spike-right": [
+      169,
+      194,
+      294,
+      464
+    ],
+    "cheek-oblique": [
+      244,
+      312,
+      596,
+      700
+    ],
+    "cheek-right": [
+      110,
+      203,
+      280,
+      595
+    ],
+    "boundary-oblique": [
+      240,
+      120,
+      850,
+      840
+    ],
+    "boundary-right": [
+      100,
+      150,
+      680,
+      830
+    ]
+  },
+  "note": "Matched before/after source-pixel crops, rescaled only on review sheets."
+}

@@ -1,0 +1,50 @@
+{
+  "scope": "Phase 4 concept proposals and review only",
+  "supersedes_for_design": "Manifest priority notes that make red-front absolute and 7034 supplementary. Manifest filenames, provenance and SHA-256 values remain unchanged.",
+  "priority": [
+    {
+      "id": "ai-red-7034",
+      "role": "Primary side silhouette and armor/eye/jaw/spike relationships"
+    },
+    {
+      "id": "silver-side",
+      "role": "Oblique face-to-temple surface interpretation"
+    },
+    {
+      "id": "ai-red-7030",
+      "role": "Oblique transitions and eye surround"
+    },
+    {
+      "id": "ai-red-7032",
+      "role": "Near-side rake and rearward wedge"
+    },
+    {
+      "id": "red-front",
+      "role": "Recognition features only: paired circular eyes, central face, V mouth, three spikes per side"
+    }
+  ],
+  "constraints_revoked": [
+    "Old front vertex coordinates",
+    "Old outline/depth/angles",
+    "Old spherical exterior",
+    "Old rounded rear silhouette",
+    "Old face-to-head placement",
+    "Old spike roots"
+  ],
+  "constraints_retained": [
+    "Full-head coverage goal",
+    "Left-right symmetry",
+    "Six spikes",
+    "Circular eye identity",
+    "V mouth identity",
+    "Original evidence and old artifacts immutable"
+  ],
+  "uncertainty": "AI 703x images are not calibrated multi-view evidence of a single consistent object. Hidden crown/rear/underside must remain explicit design hypotheses.",
+  "stop_gate": "No final mesh, manufacturing CAD, electronics, moving mouth or additional ornament before L-Nzard reviews the concept.",
+  "comparison_only_baseline": {
+    "commit": "b35c62877c697221e6fc6df8d6c7b4aa5dc46bd8",
+    "blend": "artifacts/phase3-side-oblique-reconstruction/zard-side-oblique-trial.blend",
+    "sha256": "5d1d43eaa1053949fb3f80a0127b6f65243fd51b13ab70a395e96f6cb07686d0",
+    "use": "Old-model render column only; not input to new geometry"
+  }
+}

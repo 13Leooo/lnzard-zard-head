@@ -1,0 +1,198 @@
+{
+  "single_saved_geometry": "faba39aed8353a8d154bd721cb5c15dd695b72b0b9f92ec4c2f090d3f6390bec",
+  "concept_blend_sha256": "35268525ca8af98e035a99e0246a0d8034702024cb89c9515c56da3bdd63ef68",
+  "views": {
+    "front": {
+      "scene": "ConceptA_Blockout",
+      "geometry_signature": "faba39aed8353a8d154bd721cb5c15dd695b72b0b9f92ec4c2f090d3f6390bec",
+      "blend_sha256": "35268525ca8af98e035a99e0246a0d8034702024cb89c9515c56da3bdd63ef68",
+      "camera_location": [
+        0.0,
+        -6.545000076293945,
+        0.06499999761581421
+      ],
+      "camera_rotation": [
+        1.5707964897155762,
+        -0.0,
+        0.0
+      ],
+      "ortho_scale": 3.5999999046325684,
+      "image_sha256": "39d0aa958a9ad7032937638a1df0078b81879bb3a45a967343642974d15c9a86"
+    },
+    "oblique": {
+      "scene": "ConceptA_Blockout",
+      "geometry_signature": "faba39aed8353a8d154bd721cb5c15dd695b72b0b9f92ec4c2f090d3f6390bec",
+      "blend_sha256": "35268525ca8af98e035a99e0246a0d8034702024cb89c9515c56da3bdd63ef68",
+      "camera_location": [
+        4.364450931549072,
+        -4.519451141357422,
+        1.7188537120819092
+      ],
+      "camera_rotation": [
+        1.3089970350265503,
+        -8.141809360040497e-08,
+        0.7853983044624329
+      ],
+      "ortho_scale": 3.5999999046325684,
+      "image_sha256": "7d5734b6a5b2169a40171d429d3e754743e329a1308fb7bb1c8172eaf465d532"
+    },
+    "oblique-left": {
+      "scene": "ConceptA_Blockout",
+      "geometry_signature": "faba39aed8353a8d154bd721cb5c15dd695b72b0b9f92ec4c2f090d3f6390bec",
+      "blend_sha256": "35268525ca8af98e035a99e0246a0d8034702024cb89c9515c56da3bdd63ef68",
+      "camera_location": [
+        -4.364450931549072,
+        -4.519451141357422,
+        1.7188537120819092
+      ],
+      "camera_rotation": [
+        1.3089970350265503,
+        8.141809360040497e-08,
+        -0.7853983044624329
+      ],
+      "ortho_scale": 3.5999999046325684,
+      "image_sha256": "90d39aeeada5d1606cfccc21e5288bb98a78c945708a7df4d2158ce5fcc371fb"
+    },
+    "right": {
+      "scene": "ConceptA_Blockout",
+      "geometry_signature": "faba39aed8353a8d154bd721cb5c15dd695b72b0b9f92ec4c2f090d3f6390bec",
+      "blend_sha256": "35268525ca8af98e035a99e0246a0d8034702024cb89c9515c56da3bdd63ef68",
+      "camera_location": [
+        6.389999866485596,
+        -0.1550000011920929,
+        0.06499999761581421
+      ],
+      "camera_rotation": [
+        1.5707963705062866,
+        -0.0,
+        1.5707963705062866
+      ],
+      "ortho_scale": 3.5999999046325684,
+      "image_sha256": "4bf48704445fbc55e822c1fdb37d97e835c04b991a7d913fcb868e967a697be7"
+    },
+    "left": {
+      "scene": "ConceptA_Blockout",
+      "geometry_signature": "faba39aed8353a8d154bd721cb5c15dd695b72b0b9f92ec4c2f090d3f6390bec",
+      "blend_sha256": "35268525ca8af98e035a99e0246a0d8034702024cb89c9515c56da3bdd63ef68",
+      "camera_location": [
+        -6.389999866485596,
+        -0.1550000011920929,
+        0.06499999761581421
+      ],
+      "camera_rotation": [
+        1.5707963705062866,
+        -0.0,
+        -1.5707963705062866
+      ],
+      "ortho_scale": 3.5999999046325684,
+      "image_sha256": "4ef2187b42017156e10a91699f879c6d1f82d758f2849e2bfa840dabe13c1e90"
+    },
+    "rear": {
+      "scene": "ConceptA_Blockout",
+      "geometry_signature": "faba39aed8353a8d154bd721cb5c15dd695b72b0b9f92ec4c2f090d3f6390bec",
+      "blend_sha256": "35268525ca8af98e035a99e0246a0d8034702024cb89c9515c56da3bdd63ef68",
+      "camera_location": [
+        7.825492818918961e-16,
+        6.234999656677246,
+        0.06499999761581421
+      ],
+      "camera_rotation": [
+        -1.570796251296997,
+        -3.141592502593994,
+        -0.0
+      ],
+      "ortho_scale": 3.5999999046325684,
+      "image_sha256": "e5ff36ab55ef8762a99b156ce6f4e4d00c41b8f9f5ffcb756079ce0abc34d677"
+    },
+    "top": {
+      "scene": "ConceptA_Blockout",
+      "geometry_signature": "faba39aed8353a8d154bd721cb5c15dd695b72b0b9f92ec4c2f090d3f6390bec",
+      "blend_sha256": "35268525ca8af98e035a99e0246a0d8034702024cb89c9515c56da3bdd63ef68",
+      "camera_location": [
+        0.0,
+        -0.16615265607833862,
+        6.454990386962891
+      ],
+      "camera_rotation": [
+        0.0017605236498638988,
+        -0.0,
+        0.0
+      ],
+      "ortho_scale": 3.5999999046325684,
+      "image_sha256": "3faad87844962e5d4ace526d53b5ec09d09f9e05a63c012768691461cd22fdad"
+    },
+    "reference-silver-side": {
+      "scene": "ConceptA_Blockout",
+      "geometry_signature": "faba39aed8353a8d154bd721cb5c15dd695b72b0b9f92ec4c2f090d3f6390bec",
+      "blend_sha256": "35268525ca8af98e035a99e0246a0d8034702024cb89c9515c56da3bdd63ef68",
+      "camera_location": [
+        3.540266275405884,
+        -5.211024761199951,
+        1.7188537120819092
+      ],
+      "camera_rotation": [
+        1.3089970350265503,
+        -1.1389769127845284e-08,
+        0.6108652353286743
+      ],
+      "ortho_scale": 3.5999999046325684,
+      "image_sha256": "889d0d32b4e9c89989cbcd083950846e492be2543f0eceec8bf08c9fb7f3ad33"
+    },
+    "reference-ai-red-7030": {
+      "scene": "ConceptA_Blockout",
+      "geometry_signature": "faba39aed8353a8d154bd721cb5c15dd695b72b0b9f92ec4c2f090d3f6390bec",
+      "blend_sha256": "35268525ca8af98e035a99e0246a0d8034702024cb89c9515c56da3bdd63ef68",
+      "camera_location": [
+        4.262737274169922,
+        -4.726226329803467,
+        1.3935556411743164
+      ],
+      "camera_rotation": [
+        1.3613568544387817,
+        -4.719435953148832e-09,
+        0.7504915595054626
+      ],
+      "ortho_scale": 3.5999999046325684,
+      "image_sha256": "71a0335c672cca0633770366f08bd62288ae9d21169b3d0f08f89f5fa31acdba"
+    },
+    "reference-ai-red-7032": {
+      "scene": "ConceptA_Blockout",
+      "geometry_signature": "faba39aed8353a8d154bd721cb5c15dd695b72b0b9f92ec4c2f090d3f6390bec",
+      "blend_sha256": "35268525ca8af98e035a99e0246a0d8034702024cb89c9515c56da3bdd63ef68",
+      "camera_location": [
+        5.465770721435547,
+        -3.310664176940918,
+        1.0646162033081055
+      ],
+      "camera_rotation": [
+        1.4137166738510132,
+        1.0109289405590971e-07,
+        1.047197699546814
+      ],
+      "ortho_scale": 3.5999999046325684,
+      "image_sha256": "fbcc111b3cfdae5f623a45260a7350296a367347c3ae07f3c56e1e41451f5edd"
+    },
+    "reference-ai-red-7034": {
+      "scene": "ConceptA_Blockout",
+      "geometry_signature": "faba39aed8353a8d154bd721cb5c15dd695b72b0b9f92ec4c2f090d3f6390bec",
+      "blend_sha256": "35268525ca8af98e035a99e0246a0d8034702024cb89c9515c56da3bdd63ef68",
+      "camera_location": [
+        6.284297466278076,
+        -1.2630910873413086,
+        0.39942675828933716
+      ],
+      "camera_rotation": [
+        1.5184365510940552,
+        -3.624922584322121e-08,
+        1.3962633609771729
+      ],
+      "ortho_scale": 3.5999999046325684,
+      "image_sha256": "bbc1d055f11155ca0d3cb03aaf5676890761680de23250af0aa774082d99a98d"
+    }
+  },
+  "mirror_max_distance": 0.0,
+  "mirrored_face_connectivity": true,
+  "six_spikes": true,
+  "independent_scene_only": true,
+  "stage": "Coarse appearance review blockout only; no final modeling or manufacturing validation."
+}

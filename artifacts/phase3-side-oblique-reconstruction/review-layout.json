@@ -1,0 +1,225 @@
+{
+  "view-front": [
+    239,
+    449,
+    961,
+    1064
+  ],
+  "view-left": [
+    268,
+    187,
+    936,
+    750
+  ],
+  "view-right": [
+    23,
+    186,
+    691,
+    750
+  ],
+  "view-oblique": [
+    33,
+    206,
+    725,
+    836
+  ],
+  "view-oblique-left": [
+    235,
+    206,
+    927,
+    836
+  ],
+  "view-rear": [
+    150,
+    183,
+    810,
+    744
+  ],
+  "view-top": [
+    150,
+    204,
+    810,
+    872
+  ],
+  "forehead-temple-front": [
+    579,
+    430,
+    908,
+    640
+  ],
+  "forehead-temple-oblique": [
+    217,
+    191,
+    677,
+    497
+  ],
+  "forehead-temple-right": [
+    57,
+    167,
+    491,
+    366
+  ],
+  "eye-temple-front": [
+    579,
+    480,
+    939,
+    881
+  ],
+  "eye-temple-oblique": [
+    186,
+    307,
+    696,
+    707
+  ],
+  "eye-temple-right": [
+    7,
+    215,
+    454,
+    585
+  ],
+  "jaw-return-front": [
+    579,
+    837,
+    927,
+    1084
+  ],
+  "jaw-return-oblique": [
+    208,
+    593,
+    713,
+    856
+  ],
+  "jaw-return-right": [
+    44,
+    542,
+    491,
+    769
+  ],
+  "spike-roots-front": [
+    823,
+    470,
+    981,
+    735
+  ],
+  "spike-roots-oblique": [
+    480,
+    339,
+    595,
+    575
+  ],
+  "spike-roots-right": [
+    181,
+    206,
+    316,
+    452
+  ],
+  "reference-models-red-front": [
+    239,
+    449,
+    961,
+    1064
+  ],
+  "reference-models-silver-side": [
+    114,
+    165,
+    618,
+    628
+  ],
+  "reference-models-ai-red-7030": [
+    121,
+    167,
+    622,
+    623
+  ],
+  "reference-models-ai-red-7032": [
+    150,
+    169,
+    631,
+    614
+  ],
+  "reference-models-ai-red-7034": [
+    153,
+    171,
+    635,
+    601
+  ],
+  "silver_support_polygon_source_pixels": [
+    [
+      234,
+      951
+    ],
+    [
+      335,
+      610
+    ],
+    [
+      370,
+      500
+    ],
+    [
+      575,
+      462
+    ],
+    [
+      890,
+      472
+    ],
+    [
+      1117,
+      436
+    ],
+    [
+      1070,
+      544
+    ],
+    [
+      1210,
+      547
+    ],
+    [
+      1160,
+      700
+    ],
+    [
+      1302,
+      697
+    ],
+    [
+      1240,
+      780
+    ],
+    [
+      1275,
+      867
+    ],
+    [
+      1120,
+      1003
+    ],
+    [
+      750,
+      1265
+    ],
+    [
+      389,
+      1219
+    ],
+    [
+      278,
+      1000
+    ]
+  ],
+  "red_crop_source_pixels": [
+    235,
+    475,
+    975,
+    1085
+  ],
+  "verified_existing_derived_sha256": {
+    "ai-red-7030": "7b0ae9028b1a6819a045997cca344ac5713360ecb0203edf6fc41d6afc95ab41",
+    "ai-red-7032": "698bb31c8b69e264b1569e97f05899d08b4aa82739743ae7a5c94bf063711573",
+    "ai-red-7034": "e866eb20bcb8491f432f9ec889f169fba5a83f6b216f85812f29f38a4077d654"
+  },
+  "reference_scaling": "Independent fit into each reference cell; old/new model cells share identical source-pixel crop and scale.",
+  "camera_uncertainty": "See camera-validation.json and side-oblique-references.json; no calibrated or numeric shape-accuracy claim."
+}

@@ -1,0 +1,16 @@
+{
+  "baseline_commit": "bd19b645fb9959b121ba08970685f2b592988df6",
+  "source_blend": "artifacts/integrated-helmet-trial/zard-integrated-helmet-trial.blend",
+  "source_sha256": "130a4fba22f42f462e7b98621c8ababbab726d7b39aedf23df33aa47867fa167",
+  "front_band_max_displacement_units": 0.001,
+  "front_band_rows": [
+    1,
+    2,
+    3
+  ],
+  "front_band_fairing_weight": 0.25,
+  "spike_root_target_y": 0.008,
+  "status": "Surface appearance review only. All lengths are uncalibrated Blender units; not manufacturing dimensions.",
+  "preserve": "Original scenes and artifacts; front panel polygons, spike tips and front triangular outlines; rear/crown shell vertices outside local front band; exact X reflection.",
+  "spike_root_center_y_offset": 0.004
+}

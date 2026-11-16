@@ -1,0 +1,14 @@
+{
+  "method": "Qualitative weak camera estimates from visible eye count, near/far eye width and amount of visible forehead top. Not a calibrated camera solution; shape and perspective remain coupled.",
+  "lens_note": "65 mm on a 36 mm sensor is a nominal long-normal perspective assumption (horizontal FOV about 31 degrees), not recovered EXIF. Plausible range 45-90 mm; yaw/elevation ranges are exploratory, not statistical intervals.",
+  "target": [0, 0.1, 0.08],
+  "distance_units": 2.1,
+  "lens_mm": 65,
+  "sensor_width_mm": 36,
+  "views": [
+    {"id":"silver-side","yaw_degrees":35,"elevation_degrees":15,"roll_degrees":0,"yaw_range":[25,45],"elevation_range":[7,23],"evidence":"Two eyes visible, near eye broad, clear upper forehead plane. Oblique, not a side projection."},
+    {"id":"ai-red-7030","yaw_degrees":43,"elevation_degrees":12,"roll_degrees":0,"yaw_range":[31,55],"elevation_range":[4,20],"evidence":"Far eye reduced to a narrow strip, near eye broad, upper plane visible."},
+    {"id":"ai-red-7032","yaw_degrees":60,"elevation_degrees":9,"roll_degrees":0,"yaw_range":[48,72],"elevation_range":[0,19],"evidence":"Far eye not identifiable, near eye and long side wedge visible. AI projection inconsistency remains."},
+    {"id":"ai-red-7034","yaw_degrees":72,"elevation_degrees":3,"roll_degrees":0,"yaw_range":[57,87],"elevation_range":[-7,13],"evidence":"Near-side depiction with one eye, little top plane. Head/mask pose is not separated from camera roll; roll uncertainty approximately +/-10 degrees."}
+  ]
+}

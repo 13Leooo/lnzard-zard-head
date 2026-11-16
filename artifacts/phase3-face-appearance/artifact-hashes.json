@@ -1,0 +1,26 @@
+{
+  "files": {
+    "zard-face-appearance.blend": "768ce61eeb0f08f039c58cfe82507884510e7752f963cfee7cd0adb5d1e0d721",
+    "parameters.json": "2a5201b6cdb0b6ba26c50d9a43cef40568df9196dd6af49608a6e1cae8dd0a0e",
+    "build-report.json": "69f9a1a6dce8daf07e79643b074a8eb694b4d46af77d170c7bec89ac8ba2b59c",
+    "validation.json": "58a6d5da1b54c2a1a2462d2e0c23fea6cc786c2e6386a8a623af9f4567664238",
+    "before-after-front.png": "b74e693206d2ac748ce27c6b62131fc007943ac0a502060492d90eba72e7a58f",
+    "before-after-views.png": "b91d4ed0639cd14173b81ffcc7620b751897eeacee7ca0eaaf4e12f0890dab92",
+    "after-views.png": "c710e04b4c8afd34f339df4efb826235997c8622692847925a94bf7cd331adea",
+    "eye-closeup.png": "8b98ce14fd4531383abe2d8365deeda5c60a93f2e7680c3a1d49679868f4a496",
+    "mouth-closeup.png": "771336bb7b50cc5753a8c643faaaab62ebe28b2e259759355e53a8a33b1c8bad",
+    "spike-closeup.png": "0fd1aa68558cdc625fd7431a25600312d33426d45760fa632de03ade45868e0f",
+    "before-front.png": "a4ca4d8f064c3e72526e7359383cb5a70862e5a3b2715e6c874de1a5dcd5152e",
+    "before-left.png": "f16f9354f80563803ec99c7d557d4bb9e059a94460ecb4c2656ea96338487925",
+    "before-right.png": "ce585e57d039453b16cbdff6a9a39dee9b8d52692b172e0f71bd2d5e8e1d83d9",
+    "before-oblique.png": "7db0e7abd12abdfd5a681281f26ed68255dde90ac273ab85fac8a1463ddf0ff9",
+    "before-rear.png": "fd28e62613dbf7829faf84a0218535b299d99084b7bef5d46f7f5844fc7bc79c",
+    "after-front.png": "e8ffd43e0c13acb0399aa4932ba438d9312362fef07272fdd0f3079f33fb0f43",
+    "after-left.png": "bfbc5cafdf072f8157e50ebe44d04952dcdff56524ab80f8c5c0cb014556bc11",
+    "after-right.png": "aa88a28b3344cd895ddb32d3b48c9f0a1c24185289a2367562fbfcaf02c0b288",
+    "after-oblique.png": "762a039111275a79dd2fc7cc11fd9920213cfd44249ee3e8e6f659c48311725e",
+    "after-rear.png": "82bdcbfd913a53e9dc490457ec3f81e5781c200c5a22572543768579d03d351d"
+  },
+  "references_manifest_sha256": "d777be9b48fd617b2fa547fe19ec9337b04f6a3228d32ce708badb676a0dd010",
+  "source_model_sha256": "df505976405a2e387ccbf6ba8f04b77512c586d80454cca4d283f1092e40ae84"
+}

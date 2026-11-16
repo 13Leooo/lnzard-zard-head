@@ -1,0 +1,36 @@
+{
+  "phase2_objects_unchanged": 37,
+  "phase2_source_sha256": "1c2f73179cecf41df10879821fdd0ab14791b6509aeb4a7864aa706051b32d70",
+  "axis_world_x": 0,
+  "max_exterior_reflection_error_units": 0.0,
+  "tolerance_units": 1e-07,
+  "all_visible_geometry_points": 558,
+  "max_full_head_reflection_error_units": 0.0,
+  "max_front_attachment_error_units": 0.0,
+  "exterior_vertices": 55,
+  "exterior_faces": 41,
+  "exterior_boundary_edges": 19,
+  "connected_exterior": true,
+  "asymmetric_edit_negative_control": "detected",
+  "rear_max_y_units": 0.6200000047683716,
+  "provisional_scale_meters_per_unit": 0.4234527687296417,
+  "surface_mesh_bounds_mm": {
+    "x": [
+      -130.00000474507337,
+      130.00000474507337
+    ],
+    "y": [
+      -54.20195697184882,
+      262.54071863155804
+    ],
+    "z": [
+      -90.19543953749567,
+      156.25406651232842
+    ]
+  },
+  "head_study_ellipse_circumference_mm": 597.3160432276593,
+  "head_sample_count": 482,
+  "head_sample_nearest_surface_distance_min_mm": 16.818306733420307,
+  "head_study_warning": "Unsigned sampled distance only; no wall thickness, containment, continuous collision or fit validation. Head proportions and placement unmeasured.",
+  "manufacturing_ready": false
+}

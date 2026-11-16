@@ -1,0 +1,1963 @@
+{
+  "phase": "5B-1",
+  "baseline": "7ca2844c32a8ec8a840df0b5e16f78a1b2368c5c",
+  "coordinate_convention": "+X = red-front image R, +Y posterior, +Z up; near-side identity tentative",
+  "units": "arbitrary relative units; not manufacturing dimensions",
+  "vertices": {
+    "F01": {
+      "xyz": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "coordinate_status": "estimated_all_axes",
+      "sources": [
+        {
+          "observation_id": "red-front:F01",
+          "xy": [
+            600,
+            481
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "silver-side:F01",
+          "xy": [
+            575,
+            462
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1.3
+        },
+        {
+          "observation_id": "7030:F01",
+          "xy": [
+            247,
+            580
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "7032:F01",
+          "xy": [
+            237,
+            582
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        }
+      ],
+      "source_id_is_hypothesis": true,
+      "note": "2D observations constrain projections only; no axis is a direct measured 3D coordinate."
+    },
+    "F02L": {
+      "xyz": [
+        -1.1107795602952646,
+        -0.0019402368465405667,
+        0.9040020327191738
+      ],
+      "coordinate_status": "estimated_all_axes",
+      "sources": [
+        {
+          "observation_id": "red-front:F02L",
+          "xy": [
+            370,
+            500
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        }
+      ],
+      "source_id_is_hypothesis": true,
+      "note": "2D observations constrain projections only; no axis is a direct measured 3D coordinate."
+    },
+    "F02R": {
+      "xyz": [
+        1.1139739266631599,
+        0.5539895670265468,
+        1.0329195758454468
+      ],
+      "coordinate_status": "estimated_all_axes",
+      "sources": [
+        {
+          "observation_id": "red-front:F02R",
+          "xy": [
+            830,
+            502
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "silver-side:F02R",
+          "xy": [
+            894,
+            472
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:F02R",
+          "xy": [
+            384,
+            585
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7032:F02R",
+          "xy": [
+            341,
+            585
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7034:F02R",
+          "xy": [
+            271,
+            468
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.54
+        }
+      ],
+      "source_id_is_hypothesis": true,
+      "note": "2D observations constrain projections only; no axis is a direct measured 3D coordinate."
+    },
+    "F03L": {
+      "xyz": [
+        -0.49233101539256835,
+        -0.5409924392497152,
+        -0.15161385493585894
+      ],
+      "coordinate_status": "estimated_all_axes",
+      "sources": [
+        {
+          "observation_id": "red-front:F03L",
+          "xy": [
+            498,
+            693
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "silver-side:F03L",
+          "xy": [
+            333,
+            748
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        }
+      ],
+      "source_id_is_hypothesis": true,
+      "note": "2D observations constrain projections only; no axis is a direct measured 3D coordinate."
+    },
+    "F03C": {
+      "xyz": [
+        0.0,
+        -0.6457707720966676,
+        -0.31727611661011734
+      ],
+      "coordinate_status": "estimated_all_axes",
+      "sources": [
+        {
+          "observation_id": "red-front:F03C",
+          "xy": [
+            600,
+            721
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "silver-side:F03C",
+          "xy": [
+            397,
+            792
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:F03C",
+          "xy": [
+            170,
+            714
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        }
+      ],
+      "source_id_is_hypothesis": true,
+      "note": "2D observations constrain projections only; no axis is a direct measured 3D coordinate."
+    },
+    "F03R": {
+      "xyz": [
+        0.4747048733787188,
+        -0.36804058288001296,
+        -0.11500503792015235
+      ],
+      "coordinate_status": "estimated_all_axes",
+      "sources": [
+        {
+          "observation_id": "red-front:F03R",
+          "xy": [
+            698,
+            692
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "silver-side:F03R",
+          "xy": [
+            548,
+            750
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:F03R",
+          "xy": [
+            236,
+            696
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        }
+      ],
+      "source_id_is_hypothesis": true,
+      "note": "2D observations constrain projections only; no axis is a direct measured 3D coordinate."
+    },
+    "F04": {
+      "xyz": [
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "coordinate_status": "estimated_all_axes",
+      "sources": [
+        {
+          "observation_id": "red-front:F04",
+          "xy": [
+            600,
+            844
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "silver-side:F04",
+          "xy": [
+            300,
+            960
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1.3
+        },
+        {
+          "observation_id": "7030:F04",
+          "xy": [
+            130,
+            786
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "7032:F04",
+          "xy": [
+            102,
+            769
+          ],
+          "identity_status": "medium",
+          "soft_weight": 1
+        },
+        {
+          "observation_id": "7034:F04",
+          "xy": [
+            107,
+            696
+          ],
+          "identity_status": "medium",
+          "soft_weight": 3
+        }
+      ],
+      "source_id_is_hypothesis": true,
+      "note": "2D observations constrain projections only; no axis is a direct measured 3D coordinate."
+    },
+    "S02R": {
+      "xyz": [
+        1.2866842446003584,
+        2.4269311826030155,
+        -0.055939284221994436
+      ],
+      "coordinate_status": "estimated_all_axes",
+      "sources": [
+        {
+          "observation_id": "silver-side:S02R",
+          "xy": [
+            1275,
+            870
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:S02R",
+          "xy": [
+            543,
+            752
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7032:S02R",
+          "xy": [
+            507,
+            741
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7034:S02R",
+          "xy": [
+            475,
+            570
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.54
+        }
+      ],
+      "source_id_is_hypothesis": true,
+      "note": "2D observations constrain projections only; no axis is a direct measured 3D coordinate."
+    },
+    "S03R": {
+      "xyz": [
+        1.4464865153181234,
+        1.673549146891935,
+        -0.6789384837485458
+      ],
+      "coordinate_status": "estimated_all_axes",
+      "sources": [
+        {
+          "observation_id": "silver-side:S03R",
+          "xy": [
+            1128,
+            997
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:S03R",
+          "xy": [
+            480,
+            808
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7032:S03R",
+          "xy": [
+            431,
+            792
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7034:S03R",
+          "xy": [
+            402,
+            641
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.54
+        }
+      ],
+      "source_id_is_hypothesis": true,
+      "note": "2D observations constrain projections only; no axis is a direct measured 3D coordinate."
+    },
+    "S04R": {
+      "xyz": [
+        1.5999999999999999,
+        0.5907668373869704,
+        -0.8085778065769855
+      ],
+      "coordinate_status": "estimated_all_axes",
+      "sources": [
+        {
+          "observation_id": "silver-side:S04R",
+          "xy": [
+            928,
+            976
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.23399999999999999
+        },
+        {
+          "observation_id": "7030:S04R",
+          "xy": [
+            399,
+            801
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7032:S04R",
+          "xy": [
+            330,
+            785
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.18
+        },
+        {
+          "observation_id": "7034:S04R",
+          "xy": [
+            291,
+            658
+          ],
+          "identity_status": "tentative",
+          "soft_weight": 0.54
+        }
+      ],
+      "source_id_is_hypothesis": true,
+      "note": "2D observations constrain projections only; no axis is a direct measured 3D coordinate."
+    }
+  },
+  "parts": {
+    "CentralArmor": [
+      [
+        "F01",
+        "F02L",
+        "F03L",
+        "F03C"
+      ],
+      [
+        "F01",
+        "F03C",
+        "F03R",
+        "F02R"
+      ],
+      [
+        "F03L",
+        "F04",
+        "F03C"
+      ],
+      [
+        "F03C",
+        "F04",
+        "F03R"
+      ]
+    ],
+    "RightWedgeArmor": [
+      [
+        "F02R",
+        "S02R",
+        "S03R"
+      ],
+      [
+        "F02R",
+        "S03R",
+        "S04R"
+      ],
+      [
+        "F02R",
+        "S04R",
+        "F03R"
+      ],
+      [
+        "F03R",
+        "S04R",
+        "F04"
+      ]
+    ]
+  },
+  "seam": {
+    "chain": [
+      "F02R",
+      "F03R",
+      "F04"
+    ],
+    "method": "identical shared endpoint coordinates across two object boundaries; no overlap/offset; no welded manufacturing solid",
+    "supported_side_perimeter": [
+      "F02R",
+      "S02R",
+      "S03R",
+      "S04R"
+    ],
+    "inferred_connector_faces": [
+      [
+        "F02R",
+        "S04R",
+        "F03R"
+      ],
+      [
+        "F03R",
+        "S04R",
+        "F04"
+      ]
+    ],
+    "caution": "Connector spans unmodeled front/eye-region support; a coarse surface hypothesis, no eye construction; not an observed seam topology."
+  },
+  "cameras": {
+    "red-front": {
+      "yaw_deg": -0.44842925227063996,
+      "elevation_deg": -11.999999999999998,
+      "image_roll_deg": 0.2884913403266731,
+      "pixels_per_unit": 207.12708671835725,
+      "image_translation_px": [
+        599.1325704569349,
+        684.7656397359368
+      ],
+      "projection": "ORTHO",
+      "original_resolution": [
+        1195,
+        1536
+      ],
+      "camera_distance": 10,
+      "principal_point": "image_translation is alignment, not calibrated optical center"
+    },
+    "silver-side": {
+      "yaw_deg": 49.23780525134571,
+      "elevation_deg": -7.646859094496331,
+      "image_roll_deg": 7.1465339815501485,
+      "pixels_per_unit": 278.39404134146037,
+      "image_translation_px": [
+        540.4467538914448,
+        735.873411472116
+      ],
+      "projection": "ORTHO",
+      "original_resolution": [
+        1528,
+        1536
+      ],
+      "camera_distance": 10,
+      "principal_point": "image_translation is alignment, not calibrated optical center"
+    },
+    "7030": {
+      "yaw_deg": 48.477741780319235,
+      "elevation_deg": -8.879315580058707,
+      "image_roll_deg": 7.6321862201686095,
+      "pixels_per_unit": 118.11538377601885,
+      "image_translation_px": [
+        231.7018818578853,
+        694.6209119153173
+      ],
+      "projection": "ORTHO",
+      "original_resolution": [
+        658,
+        1536
+      ],
+      "camera_distance": 10,
+      "principal_point": "image_translation is alignment, not calibrated optical center"
+    },
+    "7032": {
+      "yaw_deg": 66.13357515816362,
+      "elevation_deg": -5.826767702278606,
+      "image_roll_deg": 10.383264349664444,
+      "pixels_per_unit": 107.67077606571571,
+      "image_translation_px": [
+        217.63904991140186,
+        686.4079045535033
+      ],
+      "projection": "ORTHO",
+      "original_resolution": [
+        658,
+        1536
+      ],
+      "camera_distance": 10,
+      "principal_point": "image_translation is alignment, not calibrated optical center"
+    },
+    "7034": {
+      "yaw_deg": 83.4160375269587,
+      "elevation_deg": -2.589581489713683,
+      "image_roll_deg": -3.2754131269316966,
+      "pixels_per_unit": 105.4806275868388,
+      "image_translation_px": [
+        205.64978757458533,
+        585.3485078346044
+      ],
+      "projection": "ORTHO",
+      "original_resolution": [
+        658,
+        1536
+      ],
+      "camera_distance": 10,
+      "principal_point": "image_translation is alignment, not calibrated optical center"
+    }
+  },
+  "solver": {
+    "method": "scipy least_squares soft_l1",
+    "success": true,
+    "cost": 0.825745439282251,
+    "robust_scale": 2,
+    "tentative_identity_weight": 0.18,
+    "prior_weight": 0.25,
+    "prior_vector": [
+      1.25,
+      0.0,
+      0.9,
+      0.52,
+      -0.65,
+      -0.14,
+      -0.55,
+      -0.3,
+      1.12,
+      2.05,
+      0.0,
+      1.08,
+      1.5,
+      -0.65,
+      1.1,
+      -0.05,
+      -0.65,
+      -1.25,
+      0.0,
+      0.9,
+      -0.52,
+      -0.65,
+      -0.14,
+      0.0,
+      0.0,
+      0.0,
+      181.0,
+      600.0,
+      662.0,
+      43.0,
+      9.0,
+      0.0,
+      250.0,
+      750.0,
+      730.0,
+      48.0,
+      9.0,
+      0.0,
+      105.0,
+      330.0,
+      690.0,
+      65.0,
+      8.0,
+      0.0,
+      96.0,
+      290.0,
+      690.0,
+      85.0,
+      2.0,
+      0.0,
+      100.0,
+      275.0,
+      582.0
+    ],
+    "lower_bounds": [
+      0.65,
+      -0.6,
+      0.6,
+      0.2,
+      -1.4,
+      -0.65,
+      -1.4,
+      -0.8,
+      0.55,
+      0.8,
+      -0.5,
+      0.55,
+      0.4,
+      -1.2,
+      0.55,
+      -0.65,
+      -1.2,
+      -1.8,
+      -0.6,
+      0.6,
+      -0.9,
+      -1.4,
+      -0.65,
+      -4.0,
+      -12.0,
+      -12.0,
+      40.0,
+      0.0,
+      0.0,
+      28.0,
+      -12.0,
+      -12.0,
+      40.0,
+      0.0,
+      0.0,
+      33.0,
+      -12.0,
+      -12.0,
+      40.0,
+      0.0,
+      0.0,
+      50.0,
+      -12.0,
+      -12.0,
+      40.0,
+      0.0,
+      0.0,
+      70.0,
+      -12.0,
+      -12.0,
+      40.0,
+      0.0,
+      0.0
+    ],
+    "upper_bounds": [
+      1.8,
+      0.6,
+      1.3,
+      0.9,
+      0.3,
+      0.3,
+      0.3,
+      0.1,
+      1.6,
+      3.0,
+      0.7,
+      1.6,
+      2.8,
+      -0.1,
+      1.6,
+      0.8,
+      -0.2,
+      -0.65,
+      0.6,
+      1.3,
+      -0.2,
+      0.3,
+      0.3,
+      15.0,
+      28.0,
+      12.0,
+      500.0,
+      1600.0,
+      1500.0,
+      58.0,
+      28.0,
+      12.0,
+      500.0,
+      1600.0,
+      1500.0,
+      63.0,
+      28.0,
+      12.0,
+      500.0,
+      1600.0,
+      1500.0,
+      80.0,
+      28.0,
+      12.0,
+      500.0,
+      1600.0,
+      1500.0,
+      98.0,
+      28.0,
+      12.0,
+      500.0,
+      1600.0,
+      1500.0
+    ],
+    "solution_vector": [
+      1.1139739266631599,
+      0.5539895670265468,
+      1.0329195758454468,
+      0.4747048733787188,
+      -0.36804058288001296,
+      -0.11500503792015235,
+      -0.6457707720966676,
+      -0.31727611661011734,
+      1.2866842446003584,
+      2.4269311826030155,
+      -0.055939284221994436,
+      1.4464865153181234,
+      1.673549146891935,
+      -0.6789384837485458,
+      1.5999999999999999,
+      0.5907668373869704,
+      -0.8085778065769855,
+      -1.1107795602952646,
+      -0.0019402368465405667,
+      0.9040020327191738,
+      -0.49233101539256835,
+      -0.5409924392497152,
+      -0.15161385493585894,
+      -0.44842925227063996,
+      -11.999999999999998,
+      0.2884913403266731,
+      207.12708671835725,
+      599.1325704569349,
+      684.7656397359368,
+      49.23780525134571,
+      -7.646859094496331,
+      7.1465339815501485,
+      278.39404134146037,
+      540.4467538914448,
+      735.873411472116,
+      48.477741780319235,
+      -8.879315580058707,
+      7.6321862201686095,
+      118.11538377601885,
+      231.7018818578853,
+      694.6209119153173,
+      66.13357515816362,
+      -5.826767702278606,
+      10.383264349664444,
+      107.67077606571571,
+      217.63904991140186,
+      686.4079045535033,
+      83.4160375269587,
+      -2.589581489713683,
+      -3.2754131269316966,
+      105.4806275868388,
+      205.64978757458533,
+      585.3485078346044
+    ],
+    "gauge": "F01=(0,0,1), F04=(0,-1,-1); central L points are independent estimates; no mirrored left-side armor is created",
+    "identifiability": "NOT uniquely identifiable. Priors, camera bounds, orthographic assumption and semantic matching control depth.",
+    "projection": "orthographic candidate only; perspective/lens unknown"
+  },
+  "residuals": [
+    {
+      "image": "red-front",
+      "feature_id": "F01",
+      "observed_xy": [
+        600,
+        481
+      ],
+      "projected_xy": [
+        600.1526865636173,
+        482.167345026238
+      ],
+      "residual_px": 1.1772882387044863,
+      "soft_weight": 1,
+      "identity_status": "medium",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            600.1526865636173,
+            482.167345026238
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            600.1526865636173,
+            482.167345026238
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "red-front",
+      "feature_id": "F02L",
+      "observed_xy": [
+        370,
+        500
+      ],
+      "projected_xy": [
+        369.99763702691394,
+        500.00005754645974
+      ],
+      "residual_px": 0.002363673708551085,
+      "soft_weight": 1,
+      "identity_status": "medium",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            372.01021583849933,
+            494.18419698190525
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            371.4146799948752,
+            505.8400135993129
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "red-front",
+      "feature_id": "F02R",
+      "observed_xy": [
+        830,
+        502
+      ],
+      "projected_xy": [
+        829.8903926666835,
+        500.8866107215347
+      ],
+      "residual_px": 1.1187714033341563,
+      "soft_weight": 1,
+      "identity_status": "medium",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            813.9453739313225,
+            506.44919867081967
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            842.4110519820529,
+            494.9455354996817
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "red-front",
+      "feature_id": "F03L",
+      "observed_xy": [
+        498,
+        693
+      ],
+      "projected_xy": [
+        498.0023497674454,
+        691.5110242160315
+      ],
+      "residual_px": 1.4889776380629944,
+      "soft_weight": 1,
+      "identity_status": "medium",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            512.5205463894684,
+            689.1974314733924
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            484.98946612435986,
+            694.1819741865417
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "red-front",
+      "feature_id": "F03C",
+      "observed_xy": [
+        600,
+        721
+      ],
+      "projected_xy": [
+        599.995762868976,
+        721.2421503719916
+      ],
+      "residual_px": 0.2421874396721747,
+      "soft_weight": 1,
+      "identity_status": "medium",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            616.2869081260495,
+            721.5579888998685
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            583.6869243988028,
+            721.3407918708012
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "red-front",
+      "feature_id": "F03R",
+      "observed_xy": [
+        698,
+        692
+      ],
+      "projected_xy": [
+        698.0108414868554,
+        692.8748528661258
+      ],
+      "residual_px": 0.8749200393211933,
+      "soft_weight": 1,
+      "identity_status": "medium",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            706.4563829154716,
+            695.5407397972217
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            688.0895038332975,
+            690.4354229632611
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "red-front",
+      "feature_id": "F04",
+      "observed_xy": [
+        600,
+        844
+      ],
+      "projected_xy": [
+        599.950336986234,
+        844.3098187398405
+      ],
+      "residual_px": 0.3137739098342262,
+      "soft_weight": 1,
+      "identity_status": "medium",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            625.1777798514164,
+            844.7989064185094
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            574.6954955241123,
+            844.4625687605475
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "silver-side",
+      "feature_id": "F01",
+      "observed_xy": [
+        575,
+        462
+      ],
+      "projected_xy": [
+        574.7730259024577,
+        462.0986633759507
+      ],
+      "residual_px": 0.24749081338333206,
+      "soft_weight": 1.3,
+      "identity_status": "medium",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            574.7730259024577,
+            462.0986633759507
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            574.7730259024577,
+            462.0986633759507
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "silver-side",
+      "feature_id": "F02R",
+      "observed_xy": [
+        894,
+        472
+      ],
+      "projected_xy": [
+        894.9461353915092,
+        475.0911279817522
+      ],
+      "residual_px": 3.2326837733743345,
+      "soft_weight": 0.23399999999999999,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            908.1513504234949,
+            482.0995613494898
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            876.98472253764,
+            467.754650551112
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "silver-side",
+      "feature_id": "F03L",
+      "observed_xy": [
+        333,
+        748
+      ],
+      "projected_xy": [
+        333.16727837685096,
+        752.7797031054099
+      ],
+      "residual_px": 4.782629384682344,
+      "soft_weight": 0.23399999999999999,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            334.4217307705041,
+            749.6044794980701
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            334.9253008410451,
+            756.3216821898052
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "silver-side",
+      "feature_id": "F03C",
+      "observed_xy": [
+        397,
+        792
+      ],
+      "projected_xy": [
+        396.3878111661352,
+        790.296925947351
+      ],
+      "residual_px": 1.8097614199432241,
+      "soft_weight": 0.23399999999999999,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            411.8491941538805,
+            790.1273189791374
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            382.9116568781421,
+            790.95011883583
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "silver-side",
+      "feature_id": "F03R",
+      "observed_xy": [
+        548,
+        750
+      ],
+      "projected_xy": [
+        547.8768360530687,
+        746.3897871525087
+      ],
+      "residual_px": 3.6123131317778943,
+      "soft_weight": 0.23399999999999999,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            567.9681151062398,
+            749.2176693614931
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            527.6159405603676,
+            743.8745059208863
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "silver-side",
+      "feature_id": "F04",
+      "observed_xy": [
+        300,
+        960
+      ],
+      "projected_xy": [
+        299.9048366421266,
+        959.4156686778861
+      ],
+      "residual_px": 0.5920296940907301,
+      "soft_weight": 1.3,
+      "identity_status": "medium",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            323.8473618473876,
+            959.1530259948438
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            279.0365117344521,
+            960.4271621004796
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "silver-side",
+      "feature_id": "S02R",
+      "observed_xy": [
+        1275,
+        870
+      ],
+      "projected_xy": [
+        1275.5519661037051,
+        866.3728731481004
+      ],
+      "residual_px": 3.668884814137702,
+      "soft_weight": 0.23399999999999999,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            1248.0179975694073,
+            874.9372486837326
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            1292.0985835122715,
+            856.0913590647839
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "silver-side",
+      "feature_id": "S03R",
+      "observed_xy": [
+        1128,
+        997
+      ],
+      "projected_xy": [
+        1128.1868782806023,
+        998.254704612714
+      ],
+      "residual_px": 1.2685452916339688,
+      "soft_weight": 0.23399999999999999,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            1122.487838407139,
+            1007.6057141748026
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            1124.7766363923947,
+            987.763180509027
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "silver-side",
+      "feature_id": "S04R",
+      "observed_xy": [
+        928,
+        976
+      ],
+      "projected_xy": [
+        928.6733255626573,
+        978.5533382865984
+      ],
+      "residual_px": 2.6406256302507485,
+      "soft_weight": 0.23399999999999999,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            952.546460920923,
+            988.5657235678094
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            898.5988562105679,
+            968.2232440265464
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7030",
+      "feature_id": "F01",
+      "observed_xy": [
+        247,
+        580
+      ],
+      "projected_xy": [
+        247.2011609746975,
+        578.9548974895824
+      ],
+      "residual_px": 1.0642861433948783,
+      "soft_weight": 1,
+      "identity_status": "medium",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            247.2011609746975,
+            578.9548974895824
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            247.2011609746975,
+            578.9548974895824
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7030",
+      "feature_id": "F02R",
+      "observed_xy": [
+        384,
+        585
+      ],
+      "projected_xy": [
+        383.849917711834,
+        584.8035526301854
+      ],
+      "residual_px": 0.247217034866539,
+      "soft_weight": 0.18,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            389.1545226721231,
+            588.1636123272198
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            376.51580087884486,
+            581.2995392750977
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7030",
+      "feature_id": "F03C",
+      "observed_xy": [
+        170,
+        714
+      ],
+      "projected_xy": [
+        171.21950326467697,
+        715.9987973822585
+      ],
+      "residual_px": 2.3414480963458075,
+      "soft_weight": 0.18,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            177.88394062160043,
+            715.8666826549301
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            165.38340950434684,
+            716.359300683036
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7030",
+      "feature_id": "F03R",
+      "observed_xy": [
+        236,
+        696
+      ],
+      "projected_xy": [
+        235.95232073511505,
+        697.7060412470952
+      ],
+      "residual_px": 1.7067073706672935,
+      "soft_weight": 0.18,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            244.44735802509547,
+            699.0142923475584
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            227.3673462938554,
+            696.5501027554855
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7030",
+      "feature_id": "F04",
+      "observed_xy": [
+        130,
+        786
+      ],
+      "projected_xy": [
+        130.15840578188931,
+        786.5630616574823
+      ],
+      "residual_px": 0.5849195003269159,
+      "soft_weight": 1,
+      "identity_status": "medium",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            140.47853429325806,
+            786.3584771004893
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            121.12099806307651,
+            787.1213143941417
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7030",
+      "feature_id": "S02R",
+      "observed_xy": [
+        543,
+        752
+      ],
+      "projected_xy": [
+        541.8456662076162,
+        754.6403933130701
+      ],
+      "residual_px": 2.8816945278680586,
+      "soft_weight": 0.18,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            529.5300984147311,
+            758.886999135752
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            549.524779274607,
+            749.5954921478794
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7030",
+      "feature_id": "S03R",
+      "observed_xy": [
+        480,
+        808
+      ],
+      "projected_xy": [
+        480.05684704802525,
+        808.3269556173511
+      ],
+      "residual_px": 0.3318607578287082,
+      "soft_weight": 0.18,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            477.0973896696296,
+            812.8851812801673
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            479.1570293838856,
+            803.2443377801295
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7030",
+      "feature_id": "S04R",
+      "observed_xy": [
+        399,
+        801
+      ],
+      "projected_xy": [
+        397.07231780809843,
+        797.1535820126394
+      ],
+      "residual_px": 4.302428380166912,
+      "soft_weight": 0.18,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            406.8062016771956,
+            801.9377083856858
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            384.68631281633907,
+            792.2351716118125
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7032",
+      "feature_id": "F01",
+      "observed_xy": [
+        237,
+        582
+      ],
+      "projected_xy": [
+        236.9444906971633,
+        581.0475115238323
+      ],
+      "residual_px": 0.9541045959084528,
+      "soft_weight": 1,
+      "identity_status": "medium",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            236.9444906971633,
+            581.0475115238323
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            236.9444906971633,
+            581.0475115238323
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7032",
+      "feature_id": "F02R",
+      "observed_xy": [
+        341,
+        585
+      ],
+      "projected_xy": [
+        340.5348331509875,
+        587.6138052984843
+      ],
+      "residual_px": 2.6548744482187487,
+      "soft_weight": 0.18,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            349.793023635403,
+            590.6725605092078
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            329.7418235010348,
+            584.4054556263704
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7032",
+      "feature_id": "F04",
+      "observed_xy": [
+        102,
+        769
+      ],
+      "projected_xy": [
+        102.27917038720591,
+        769.6716921139126
+      ],
+      "residual_px": 0.7273970036954446,
+      "soft_weight": 1,
+      "identity_status": "medium",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            108.43690966419916,
+            769.5949963015173
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            97.55338155128109,
+            770.0777974191268
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7032",
+      "feature_id": "S02R",
+      "observed_xy": [
+        507,
+        741
+      ],
+      "projected_xy": [
+        507.13022641293776,
+        743.379947598583
+      ],
+      "residual_px": 2.3835078121600177,
+      "soft_weight": 0.18,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            506.8196098965061,
+            747.0499910104286
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            503.1090969609651,
+            738.9484450065247
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7032",
+      "feature_id": "S03R",
+      "observed_xy": [
+        431,
+        792
+      ],
+      "projected_xy": [
+        429.87282563779763,
+        792.0556638570381
+      ],
+      "residual_px": 1.128547964327025,
+      "soft_weight": 0.18,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            436.01881186010274,
+            796.1006167957648
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            420.36752439156055,
+            787.502141794576
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7032",
+      "feature_id": "S04R",
+      "observed_xy": [
+        330,
+        785
+      ],
+      "projected_xy": [
+        330.2187866611929,
+        781.4846186283954
+      ],
+      "residual_px": 3.5221831001440576,
+      "soft_weight": 0.18,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            344.7782126347008,
+            785.8621895560511
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            313.7483477009321,
+            776.9596905066452
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7034",
+      "feature_id": "F02R",
+      "observed_xy": [
+        271,
+        468
+      ],
+      "projected_xy": [
+        270.5527093834998,
+        467.63500931108103
+      ],
+      "residual_px": 0.5773102273532553,
+      "soft_weight": 0.54,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            283.43216761504516,
+            467.3295078433582
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            256.6129909951485,
+            468.07541882967314
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7034",
+      "feature_id": "F04",
+      "observed_xy": [
+        107,
+        696
+      ],
+      "projected_xy": [
+        107.02531403327393,
+        695.9906932830474
+      ],
+      "residual_px": 0.0269706370156231,
+      "soft_weight": 3,
+      "identity_status": "medium",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            109.24387488927911,
+            695.289893605433
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            106.36676938692305,
+            696.6103740878378
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7034",
+      "feature_id": "S02R",
+      "observed_xy": [
+        475,
+        570
+      ],
+      "projected_xy": [
+        475.14092781987057,
+        571.0566892444726
+      ],
+      "residual_px": 1.0660454070055472,
+      "soft_weight": 0.54,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            486.0525331685548,
+            571.956187769442
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            460.21685097327884,
+            570.4579784671838
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7034",
+      "feature_id": "S03R",
+      "observed_xy": [
+        402,
+        641
+      ],
+      "projected_xy": [
+        401.9403605609072,
+        639.8304025870865
+      ],
+      "residual_px": 1.1711169757924542,
+      "soft_weight": 0.54,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            416.5472910161097,
+            640.1024129379076
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            384.46812618049427,
+            639.8109727603721
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    },
+    {
+      "image": "7034",
+      "feature_id": "S04R",
+      "observed_xy": [
+        291,
+        658
+      ],
+      "projected_xy": [
+        291.2251664455514,
+        658.5287454950474
+      ],
+      "residual_px": 0.5746927237534222,
+      "soft_weight": 0.54,
+      "identity_status": "tentative",
+      "yaw_only_sensitivity": [
+        {
+          "yaw_delta_deg": -7,
+          "projected_xy": [
+            310.17856887089636,
+            657.9463404635162
+          ]
+        },
+        {
+          "yaw_delta_deg": 7,
+          "projected_xy": [
+            271.06860408019907,
+            659.2882953403875
+          ]
+        }
+      ],
+      "interpretation": "image reprojection discrepancy, not a physical shape error"
+    }
+  ],
+  "inputs_sha256": {
+    "design/phase5a/annotations.json": "3bc23a213b8fbca66ee2563cbf6776ac9104f03088b012bece31a2996c532eef",
+    "artifacts/phase5a-reference-annotations/correspondence.md": "ed0a73365450c7d1e7853491e7513debbaee8743392c2989421db88a9a88d089",
+    "docs/phase5a-reference-review.md": "f2025cc082b5367fdee9ddb57a04b6c2c3c9558280153c22c3c9788ce51f8da1"
+  }
+}

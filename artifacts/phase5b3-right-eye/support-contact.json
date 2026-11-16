@@ -1,0 +1,8 @@
+{
+  "blend_sha256": "e5ab0cea4fe1db837d01269a06bbb0652e5eb9369d2b0443898cba1f058bc5cc",
+  "sample_count": 2400,
+  "missing_support_hits": 0,
+  "ring_base_to_support_top_signed_gap_min": -0.0033949613571166992,
+  "ring_base_to_support_top_signed_gap_max": 6.23464584350586e-05,
+  "method": "all ring base vertices + bottom triangle centroids, ray along supporting-facet normal; negative = shallow ring/support overlap; not manufacturing joint validation"
+}

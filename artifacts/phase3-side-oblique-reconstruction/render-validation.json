@@ -1,0 +1,40 @@
+{
+  "alpha_threshold": 128,
+  "views": {
+    "front": {
+      "silhouette_changed_pixels": 6492,
+      "changed_fraction_of_union": 0.01932902211583122,
+      "note": "Full model silhouette, including the intentionally rebuilt anterior exterior; not photographic agreement."
+    },
+    "left": {
+      "silhouette_changed_pixels": 22622,
+      "changed_fraction_of_union": 0.0743396449626363,
+      "note": "Full model silhouette, including the intentionally rebuilt anterior exterior; not photographic agreement."
+    },
+    "right": {
+      "silhouette_changed_pixels": 22648,
+      "changed_fraction_of_union": 0.07442190596052169,
+      "note": "Full model silhouette, including the intentionally rebuilt anterior exterior; not photographic agreement."
+    },
+    "oblique": {
+      "silhouette_changed_pixels": 12911,
+      "changed_fraction_of_union": 0.03905347279777857,
+      "note": "Full model silhouette, including the intentionally rebuilt anterior exterior; not photographic agreement."
+    },
+    "oblique-left": {
+      "silhouette_changed_pixels": 12898,
+      "changed_fraction_of_union": 0.03901356007053777,
+      "note": "Full model silhouette, including the intentionally rebuilt anterior exterior; not photographic agreement."
+    },
+    "rear": {
+      "silhouette_changed_pixels": 4396,
+      "changed_fraction_of_union": 0.015616396505849044,
+      "note": "Full model silhouette, including the intentionally rebuilt anterior exterior; not photographic agreement."
+    },
+    "top": {
+      "silhouette_changed_pixels": 9277,
+      "changed_fraction_of_union": 0.029706077305607235,
+      "note": "Full model silhouette, including the intentionally rebuilt anterior exterior; not photographic agreement."
+    }
+  }
+}

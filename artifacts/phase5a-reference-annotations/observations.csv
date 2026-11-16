@@ -1,0 +1,267 @@
+image,vertex_id,part,x_px,y_px,state,coordinate_confidence,correspondence_confidence,uncertainty_px,evidence
+red-front,F01,forehead,600,481,observed_manual,medium,medium,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+red-front,F02L,forehead,370,500,observed_manual,medium,medium,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+red-front,F02R,forehead,830,502,observed_manual,medium,medium,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+red-front,F03L,central_armor,498,693,observed_manual,medium,medium,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+red-front,F03C,central_armor,600,721,observed_manual,medium,medium,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+red-front,F03R,central_armor,698,692,observed_manual,medium,medium,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+red-front,F04,central_armor,600,844,observed_manual,medium,medium,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+red-front,S01L,cheek_L,293,654,observed_manual,medium,medium,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+red-front,S01R,cheek_R,914,653,observed_manual,medium,medium,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+red-front,M01L,mouth_jaw,299,856,observed_manual,medium,medium,6,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+red-front,M01R,mouth_jaw,907,858,observed_manual,medium,medium,6,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+red-front,M02L,mouth_jaw,297,877,observed_manual,medium,medium,6,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+red-front,M02R,mouth_jaw,903,880,observed_manual,medium,medium,6,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+red-front,M03L,mouth_jaw,582,1031,observed_manual,medium,medium,6,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+red-front,M03R,mouth_jaw,616,1032,observed_manual,medium,medium,6,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+red-front,J01L,mouth_jaw,,,unobserved,none,unresolved,,Rejected after raw-patch review: cannot distinguish jaw edge from dark background/person at a defensible pixel.
+red-front,J01R,mouth_jaw,,,unobserved,none,unresolved,,Rejected after raw-patch review: cannot distinguish jaw edge from dark background/person at a defensible pixel.
+red-front,J02,mouth_jaw,,,unobserved,none,unresolved,,Rejected after raw-patch review: cannot distinguish jaw edge from dark background/person at a defensible pixel.
+red-front,TL1,spike_L1,299,490,observed_manual,medium,medium,6,visible spike silhouette apex
+red-front,TL2,spike_L2,267,555,observed_manual,medium,medium,6,visible spike silhouette apex
+red-front,TL3,spike_L3,240,655,observed_manual,medium,medium,6,visible spike silhouette apex
+red-front,TR1,spike_R1,905,485,observed_manual,medium,medium,6,visible spike silhouette apex
+red-front,TR2,spike_R2,938,551,observed_manual,medium,medium,6,visible spike silhouette apex
+red-front,TR3,spike_R3,966,650,observed_manual,medium,medium,6,visible spike silhouette apex
+red-front,red-front:EL01,eye_L,390,603,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+red-front,red-front:EL02,eye_L,439,623,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+red-front,red-front:EL03,eye_L,462,690,observed_manual,medium,not_applicable_view_dependent_sample,9,visible blue outer rim boundary sample; not a fixed physical vertex
+red-front,red-front:EL04,eye_L,448,752,observed_manual,medium,not_applicable_view_dependent_sample,9,visible blue outer rim boundary sample; not a fixed physical vertex
+red-front,red-front:EL05,eye_L,391,787,observed_manual,medium,not_applicable_view_dependent_sample,9,visible blue outer rim boundary sample; not a fixed physical vertex
+red-front,red-front:EL06,eye_L,328,774,observed_manual,medium,not_applicable_view_dependent_sample,9,visible blue outer rim boundary sample; not a fixed physical vertex
+red-front,red-front:EL07,eye_L,297,713,observed_manual,medium,not_applicable_view_dependent_sample,9,visible blue outer rim boundary sample; not a fixed physical vertex
+red-front,red-front:EL08,eye_L,311,646,observed_manual,medium,not_applicable_view_dependent_sample,9,visible blue outer rim boundary sample; not a fixed physical vertex
+red-front,red-front:ER01,eye_R,795,602,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+red-front,red-front:ER02,eye_R,856,616,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+red-front,red-front:ER03,eye_R,891,675,observed_manual,medium,not_applicable_view_dependent_sample,9,visible blue outer rim boundary sample; not a fixed physical vertex
+red-front,red-front:ER04,eye_R,881,741,observed_manual,medium,not_applicable_view_dependent_sample,9,visible blue outer rim boundary sample; not a fixed physical vertex
+red-front,red-front:ER05,eye_R,836,786,observed_manual,medium,not_applicable_view_dependent_sample,9,visible blue outer rim boundary sample; not a fixed physical vertex
+red-front,red-front:ER06,eye_R,775,782,observed_manual,medium,not_applicable_view_dependent_sample,9,visible blue outer rim boundary sample; not a fixed physical vertex
+red-front,red-front:ER07,eye_R,730,728,observed_manual,medium,not_applicable_view_dependent_sample,9,visible blue outer rim boundary sample; not a fixed physical vertex
+red-front,red-front:ER08,eye_R,731,658,observed_manual,medium,not_applicable_view_dependent_sample,9,visible blue outer rim boundary sample; not a fixed physical vertex
+red-front,red-front:RL1A,spike_L1,354,534,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+red-front,red-front:RL1B,spike_L1,326,588,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+red-front,red-front:RL2A,spike_L2,317,599,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+red-front,red-front:RL2B,spike_L2,287,651,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+red-front,red-front:RL3A,spike_L3,286,675,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+red-front,red-front:RL3B,spike_L3,271,714,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+red-front,red-front:RR1A,spike_R1,849,536,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+red-front,red-front:RR1B,spike_R1,878,588,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+red-front,red-front:RR2A,spike_R2,884,599,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+red-front,red-front:RR2B,spike_R2,916,650,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+red-front,red-front:RR3A,spike_R3,917,675,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+red-front,red-front:RR3B,spike_R3,934,714,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+red-front,S02L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+red-front,S02R,cheek_R,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+red-front,S03L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+red-front,S03R,cheek_R,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+red-front,S04L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+red-front,S04R,cheek_R,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+red-front,B01,rear_shell,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+red-front,red-front:OL,cheek_L,285,800,observed_manual,low,not_applicable_view_dependent_sample,9,visible outer face boundary below spike overlap; low contrast
+red-front,red-front:OR,cheek_R,928,800,observed_manual,low,not_applicable_view_dependent_sample,9,visible outer face boundary below spike overlap; low contrast
+silver-side,F01,forehead,575,462,observed_manual,medium,medium,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+silver-side,F02R,forehead,894,472,observed_manual,medium,tentative,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+silver-side,F03L,central_armor,333,748,observed_manual,medium,tentative,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+silver-side,F03C,central_armor,397,792,observed_manual,medium,tentative,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+silver-side,F03R,central_armor,548,750,observed_manual,medium,tentative,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+silver-side,F04,central_armor,300,960,observed_manual,medium,medium,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+silver-side,S01R,cheek_R,984,750,observed_manual,medium,tentative,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+silver-side,S02R,cheek_R,1275,870,observed_manual,medium,tentative,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+silver-side,S03R,cheek_R,1128,997,observed_manual,medium,tentative,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+silver-side,S04R,cheek_R,928,976,observed_manual,medium,tentative,6,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+silver-side,M01L,mouth_jaw,245,958,observed_manual,medium,tentative,6,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+silver-side,M01R,mouth_jaw,915,986,observed_manual,medium,tentative,6,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+silver-side,M02L,mouth_jaw,292,983,observed_manual,medium,tentative,6,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+silver-side,M02R,mouth_jaw,970,1007,observed_manual,medium,tentative,6,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+silver-side,M03L,mouth_jaw,378,1207,observed_manual,medium,tentative,6,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+silver-side,M03R,mouth_jaw,410,1207,observed_manual,medium,tentative,6,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+silver-side,J02,mouth_jaw,,,unobserved,none,unresolved,,Rejected after raw-patch review: cannot distinguish jaw edge from dark background/person at a defensible pixel.
+silver-side,TR1,spike_R1,1117,436,observed_manual,medium,tentative,6,visible spike silhouette apex
+silver-side,TR2,spike_R2,1210,547,observed_manual,medium,tentative,6,visible spike silhouette apex
+silver-side,TR3,spike_R3,1302,697,observed_manual,medium,tentative,6,visible spike silhouette apex
+silver-side,silver-side:ER01,eye_R,800,617,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:ER02,eye_R,895,640,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:ER03,eye_R,950,712,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:ER04,eye_R,938,802,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:ER05,eye_R,859,866,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:ER06,eye_R,747,881,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:ER07,eye_R,650,837,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:ER08,eye_R,618,757,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:ER09,eye_R,674,679,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:EL01,eye_L,311,639,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:EL02,eye_L,318,677,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:EL03,eye_L,299,756,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:EL04,eye_L,272,826,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:EL05,eye_L,255,870,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:EL06,eye_L,257,824,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:EL07,eye_L,280,734,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:EL08,eye_L,296,671,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+silver-side,silver-side:RR1A,spike_R1,970,545,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+silver-side,silver-side:RR1B,spike_R1,1042,619,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+silver-side,silver-side:RR2A,spike_R2,1048,628,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+silver-side,silver-side:RR2B,spike_R2,1138,724,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+silver-side,silver-side:RR3A,spike_R3,1145,727,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+silver-side,silver-side:RR3B,spike_R3,1209,808,observed_manual,low,not_applicable_view_dependent_sample,12,visible spike edge termination against armor; not necessarily attachment/root plane
+silver-side,F02L,forehead,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+silver-side,S01L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+silver-side,S02L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+silver-side,S03L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+silver-side,S04L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+silver-side,J01L,mouth_jaw,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+silver-side,J01R,mouth_jaw,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+silver-side,B01,rear_shell,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+silver-side,TL1,spike_L1,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+silver-side,TL2,spike_L2,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+silver-side,TL3,spike_L3,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7030,F01,forehead,247,580,observed_manual,medium,medium,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7030,F02R,forehead,384,585,observed_manual,medium,tentative,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7030,F03C,central_armor,170,714,observed_manual,medium,tentative,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7030,F03R,central_armor,236,696,observed_manual,medium,tentative,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7030,F04,central_armor,130,786,observed_manual,medium,medium,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7030,S01R,cheek_R,420,704,observed_manual,medium,tentative,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7030,S02R,cheek_R,543,752,observed_manual,medium,tentative,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7030,S03R,cheek_R,480,808,observed_manual,medium,tentative,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7030,S04R,cheek_R,399,801,observed_manual,medium,tentative,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7030,M01L,mouth_jaw,107,788,observed_manual,medium,tentative,4,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+7030,M01R,mouth_jaw,394,802,observed_manual,medium,tentative,4,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+7030,M02L,mouth_jaw,126,801,observed_manual,medium,tentative,4,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+7030,M02R,mouth_jaw,416,813,observed_manual,medium,tentative,4,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+7030,M03L,mouth_jaw,162,892,observed_manual,medium,tentative,4,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+7030,M03R,mouth_jaw,179,891,observed_manual,medium,tentative,4,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+7030,J02,mouth_jaw,,,unobserved,none,unresolved,,Rejected after raw-patch review: cannot distinguish jaw edge from dark background/person at a defensible pixel.
+7030,TR1,spike_R1,475,568,observed_manual,medium,tentative,4,visible spike silhouette apex
+7030,TR2,spike_R2,515,611,observed_manual,medium,tentative,4,visible spike silhouette apex
+7030,TR3,spike_R3,558,679,observed_manual,medium,tentative,4,visible spike silhouette apex
+7030,7030:ER01,eye_R,339,640,observed_manual,medium,not_applicable_view_dependent_sample,4,visible blue outer rim boundary sample; not a fixed physical vertex
+7030,7030:ER02,eye_R,385,649,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7030,7030:ER03,eye_R,413,683,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7030,7030:ER04,eye_R,406,721,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7030,7030:ER05,eye_R,370,748,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7030,7030:ER06,eye_R,324,754,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7030,7030:ER07,eye_R,280,742,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7030,7030:ER08,eye_R,265,710,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7030,7030:ER09,eye_R,284,675,observed_manual,medium,not_applicable_view_dependent_sample,4,visible blue outer rim boundary sample; not a fixed physical vertex
+7030,7030:EL01,eye_L,137,648,observed_manual,medium,not_applicable_view_dependent_sample,4,visible blue outer rim boundary sample; not a fixed physical vertex
+7030,7030:EL02,eye_L,142,666,observed_manual,medium,not_applicable_view_dependent_sample,4,visible blue outer rim boundary sample; not a fixed physical vertex
+7030,7030:EL03,eye_L,128,708,observed_manual,medium,not_applicable_view_dependent_sample,4,visible blue outer rim boundary sample; not a fixed physical vertex
+7030,7030:EL04,eye_L,118,742,observed_manual,medium,not_applicable_view_dependent_sample,4,visible blue outer rim boundary sample; not a fixed physical vertex
+7030,7030:EL05,eye_L,111,744,observed_manual,medium,not_applicable_view_dependent_sample,4,visible blue outer rim boundary sample; not a fixed physical vertex
+7030,7030:EL06,eye_L,115,712,observed_manual,medium,not_applicable_view_dependent_sample,4,visible blue outer rim boundary sample; not a fixed physical vertex
+7030,7030:EL07,eye_L,125,675,observed_manual,medium,not_applicable_view_dependent_sample,4,visible blue outer rim boundary sample; not a fixed physical vertex
+7030,7030:RR1A,spike_R1,410,621,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7030,7030:RR1B,spike_R1,448,648,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7030,7030:RR2A,spike_R2,450,649,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7030,7030:RR2B,spike_R2,487,685,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7030,7030:RR3A,spike_R3,491,690,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7030,7030:RR3B,spike_R3,524,725,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7030,F02L,forehead,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7030,F03L,central_armor,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7030,S01L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7030,S02L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7030,S03L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7030,S04L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7030,J01L,mouth_jaw,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7030,J01R,mouth_jaw,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7030,B01,rear_shell,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7030,TL1,spike_L1,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7030,TL2,spike_L2,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7030,TL3,spike_L3,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,F01,forehead,237,582,observed_manual,medium,medium,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7032,F02R,forehead,341,585,observed_manual,medium,tentative,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7032,F03R,central_armor,,,unobserved,none,unresolved,,No reliable corresponding nose-side junction; former selection lay on an uninterrupted tonal face. Removed after overlay review.
+7032,F04,central_armor,102,769,observed_manual,medium,medium,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7032,S01R,cheek_R,362,694,observed_manual,medium,tentative,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7032,S02R,cheek_R,507,741,observed_manual,medium,tentative,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7032,S03R,cheek_R,431,792,observed_manual,medium,tentative,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7032,S04R,cheek_R,330,785,observed_manual,medium,tentative,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7032,M01R,mouth_jaw,326,784,observed_manual,medium,tentative,4,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+7032,M02R,mouth_jaw,358,793,observed_manual,medium,tentative,4,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+7032,M03R,mouth_jaw,146,863,observed_manual,medium,tentative,4,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+7032,J02,mouth_jaw,,,unobserved,none,unresolved,,Rejected after raw-patch review: cannot distinguish jaw edge from dark background/person at a defensible pixel.
+7032,TR1,spike_R1,444,569,observed_manual,medium,tentative,4,visible spike silhouette apex
+7032,TR2,spike_R2,489,612,observed_manual,medium,tentative,4,visible spike silhouette apex
+7032,TR3,spike_R3,527,676,observed_manual,medium,tentative,4,visible spike silhouette apex
+7032,7032:ER01,eye_R,299,639,observed_manual,medium,not_applicable_view_dependent_sample,4,visible blue outer rim boundary sample; not a fixed physical vertex
+7032,7032:ER02,eye_R,341,648,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7032,7032:ER03,eye_R,352,676,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7032,7032:ER04,eye_R,344,708,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7032,7032:ER05,eye_R,312,735,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7032,7032:ER06,eye_R,272,740,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7032,7032:ER07,eye_R,237,728,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7032,7032:ER08,eye_R,223,700,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7032,7032:ER09,eye_R,243,669,observed_manual,medium,not_applicable_view_dependent_sample,4,visible blue outer rim boundary sample; not a fixed physical vertex
+7032,7032:RR1A,spike_R1,377,616,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7032,7032:RR1B,spike_R1,412,645,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7032,7032:RR2A,spike_R2,413,646,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7032,7032:RR2B,spike_R2,449,681,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7032,7032:RR3A,spike_R3,451,686,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7032,7032:RR3B,spike_R3,486,722,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7032,F02L,forehead,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,F03L,central_armor,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,F03C,central_armor,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,S01L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,S02L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,S03L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,S04L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,M01L,mouth_jaw,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,M02L,mouth_jaw,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,M03L,mouth_jaw,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,J01L,mouth_jaw,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,J01R,mouth_jaw,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,B01,rear_shell,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,TL1,spike_L1,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,TL2,spike_L2,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,TL3,spike_L3,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7032,7032:O1,forehead,186,602,observed_manual,medium,not_applicable_view_dependent_sample,5,"visible front silhouette sample; contour location, not shared 3D vertex"
+7032,7032:O2,forehead,148,650,observed_manual,medium,not_applicable_view_dependent_sample,5,"visible front silhouette sample; contour location, not shared 3D vertex"
+7034,F02R,forehead,271,468,observed_manual,medium,tentative,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7034,F04,central_armor,107,696,observed_manual,medium,medium,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7034,S01R,cheek_R,,,unobserved,none,unresolved,,Horizontal bright streak is not a defensible plane junction; no counterpart assigned.
+7034,S02R,cheek_R,475,570,observed_manual,medium,tentative,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7034,S03R,cheek_R,402,641,observed_manual,medium,tentative,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7034,S04R,cheek_R,291,658,observed_manual,medium,tentative,4,visible silhouette corner / armor tonal-edge junction; inspect evidence patch
+7034,M01R,mouth_jaw,289,657,observed_manual,medium,tentative,4,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+7034,M02R,mouth_jaw,324,659,observed_manual,medium,tentative,4,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+7034,M03R,mouth_jaw,191,765,observed_manual,medium,tentative,4,"visible luminous V line endpoint; centerline of band, not structural cut edge"
+7034,J01R,mouth_jaw,312,759,observed_manual,low,tentative,7,low-contrast candidate jaw silhouette; material/person boundary ambiguity; not confirmed shell edge
+7034,J02,mouth_jaw,,,unobserved,none,unresolved,,Rejected after raw-patch review: cannot distinguish jaw edge from dark background/person at a defensible pixel.
+7034,TR1,spike_R1,374,416,observed_manual,medium,tentative,4,visible spike silhouette apex
+7034,TR2,spike_R2,432,447,observed_manual,medium,tentative,4,visible spike silhouette apex
+7034,TR3,spike_R3,491,496,observed_manual,medium,tentative,4,visible spike silhouette apex
+7034,7034:ER01,eye_R,253,533,observed_manual,medium,not_applicable_view_dependent_sample,4,visible blue outer rim boundary sample; not a fixed physical vertex
+7034,7034:ER02,eye_R,277,542,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7034,7034:ER03,eye_R,289,575,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7034,7034:ER04,eye_R,278,607,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7034,7034:ER05,eye_R,249,632,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7034,7034:ER06,eye_R,219,640,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7034,7034:ER07,eye_R,192,631,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7034,7034:ER08,eye_R,185,607,observed_manual,medium,not_applicable_view_dependent_sample,6,visible blue outer rim boundary sample; not a fixed physical vertex
+7034,7034:ER09,eye_R,202,577,observed_manual,medium,not_applicable_view_dependent_sample,4,visible blue outer rim boundary sample; not a fixed physical vertex
+7034,7034:ER10,eye_R,226,548,observed_manual,medium,not_applicable_view_dependent_sample,4,visible blue outer rim boundary sample; not a fixed physical vertex
+7034,7034:RR1A,spike_R1,321,490,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7034,7034:RR1B,spike_R1,359,504,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7034,7034:RR2A,spike_R2,364,506,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7034,7034:RR2B,spike_R2,411,528,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7034,7034:RR3A,spike_R3,415,534,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7034,7034:RR3B,spike_R3,460,549,observed_manual,low,not_applicable_view_dependent_sample,7,visible spike edge termination against armor; not necessarily attachment/root plane
+7034,F01,forehead,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,F02L,forehead,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,F03L,central_armor,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,F03C,central_armor,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,F03R,central_armor,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,S01L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,S02L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,S03L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,S04L,cheek_L,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,M01L,mouth_jaw,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,M02L,mouth_jaw,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,M03L,mouth_jaw,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,J01L,mouth_jaw,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,B01,rear_shell,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,TL1,spike_L1,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,TL2,spike_L2,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,TL3,spike_L3,,,unobserved,none,unresolved,,occluded / indistinct / no demonstrable counterpart; no completed coordinates
+7034,7034:O1,forehead,199,493,observed_manual,medium,not_applicable_view_dependent_sample,5,visible forehead/front silhouette sample; not shared 3D vertex
+7034,7034:O2,forehead,169,530,observed_manual,medium,not_applicable_view_dependent_sample,5,visible forehead/front silhouette sample; not shared 3D vertex
+7034,7034:O3,forehead,150,565,observed_manual,medium,not_applicable_view_dependent_sample,5,visible forehead/front silhouette sample; not shared 3D vertex
