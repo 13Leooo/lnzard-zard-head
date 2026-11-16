@@ -1,0 +1,147 @@
+{
+  "baseline": "36372ec29335385e097b28ab0e548b9c056a6276",
+  "raw_image_remeasured": false,
+  "provisional_observations": "artifacts/phase5b3a-step1b-analysis/white-line-observation.json",
+  "source_c5_sha256": "448e4e2cbfff51be481672eaf451d2dc905bec3168af2ac4cd65aea60c5467e7",
+  "basis": "Gaussian coefficients times smooth quintic zero collars at all side-face edges and full-hardware convex hull. Coefficients frozen across density checks. Whole-triangle .02 safety guard may additionally clip coarse-grid vertices; its effects are measured, not hidden.",
+  "candidates": [
+    {
+      "name": "D1_compact4",
+      "controls": 4,
+      "radius": 0.2,
+      "collar": 0.08,
+      "fairness": 0.12,
+      "coefficients": [
+        0.15328644155912236,
+        0.09251946690021139,
+        0.2109098490644384,
+        0.20466998373286416
+      ],
+      "fit_grid_N": 16,
+      "solver": {
+        "success": true,
+        "status": 2,
+        "function_evaluations": 6,
+        "cost": 0.19718083193664784,
+        "message": "`ftol` termination condition is satisfied."
+      }
+    },
+    {
+      "name": "D2_smooth6",
+      "controls": 6,
+      "radius": 0.26,
+      "collar": 0.12,
+      "fairness": 0.18,
+      "coefficients": [
+        0.49272406290180815,
+        4.924117197227826e-19,
+        0.14924106703662637,
+        0.17597821313111417,
+        0.11246270256388151,
+        0.16547623210344378
+      ],
+      "fit_grid_N": 16,
+      "solver": {
+        "success": true,
+        "status": 2,
+        "function_evaluations": 11,
+        "cost": 0.1217305926172282,
+        "message": "`ftol` termination condition is satisfied."
+      }
+    },
+    {
+      "name": "D3_fair6",
+      "controls": 6,
+      "radius": 0.26,
+      "collar": 0.16,
+      "fairness": 0.5,
+      "coefficients": [
+        0.9327311498509577,
+        4.0058464235190265e-17,
+        0.3530031578994546,
+        0.02092198605108374,
+        0.1501059555793209,
+        0.16380674977627513
+      ],
+      "fit_grid_N": 16,
+      "solver": {
+        "success": true,
+        "status": 2,
+        "function_evaluations": 7,
+        "cost": 0.17771780380362798,
+        "message": "`ftol` termination condition is satisfied."
+      }
+    },
+    {
+      "name": "D4_broad6",
+      "controls": 6,
+      "radius": 0.36,
+      "collar": 0.18,
+      "fairness": 0.25,
+      "coefficients": [
+        0.5546483811399933,
+        1.4734444565592211e-21,
+        0.4433357728398678,
+        2.5980001362646507e-24,
+        5.58852392104683e-14,
+        0.17643230262702964
+      ],
+      "fit_grid_N": 16,
+      "solver": {
+        "success": true,
+        "status": 2,
+        "function_evaluations": 12,
+        "cost": 0.20796145804445829,
+        "message": "`ftol` termination condition is satisfied."
+      }
+    },
+    {
+      "name": "D5_contour_angle6",
+      "controls": 6,
+      "radius": 0.28,
+      "collar": 0.18,
+      "fairness": 0.18,
+      "angle_weight": 0.6,
+      "coefficients": [
+        1.2748196361676225,
+        0.020710564881415542,
+        0.36285903019230026,
+        0.0007283511840547958,
+        0.10104591122160132,
+        0.2772124296494302
+      ],
+      "fit_grid_N": 16,
+      "solver": {
+        "success": true,
+        "status": 4,
+        "function_evaluations": 26,
+        "cost": 1.0425684278465017,
+        "message": "Both `ftol` and `xtol` termination conditions are satisfied."
+      }
+    },
+    {
+      "name": "D6_gentle6",
+      "controls": 6,
+      "radius": 0.3,
+      "collar": 0.22,
+      "fairness": 0.35,
+      "angle_weight": 2.0,
+      "coefficients": [
+        1.9293006953023089,
+        0.00024303295307031252,
+        0.2767350619103412,
+        0.044579897805389526,
+        0.02769009754083939,
+        0.40871686377238603
+      ],
+      "fit_grid_N": 16,
+      "solver": {
+        "success": true,
+        "status": 3,
+        "function_evaluations": 61,
+        "cost": 1.96187239876312,
+        "message": "`xtol` termination condition is satisfied."
+      }
+    }
+  ]
+}
