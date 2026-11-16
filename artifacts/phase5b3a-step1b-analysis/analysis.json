@@ -1,0 +1,474 @@
+{
+  "baseline": "2a2476eda4fc767f2e3fc3bc6fd834a2d5221d0a",
+  "mode": "Pure array calculations from saved STEP1 audit and saved eye proof; Blender not executed",
+  "knee_native_xy": [
+    931.7106681034483,
+    708.3607219827586
+  ],
+  "ridge_fraction": 0.5527656896331616,
+  "ridge_seed_xyz": [
+    1.382632499148959,
+    0.5743187955509098,
+    0.015002967024519087
+  ],
+  "candidates": {
+    "screen_minimum_D": {
+      "new_split_point_xyz": [
+        1.6107533241174528,
+        0.5722945270371489,
+        0.01612653675364167
+      ],
+      "displacement_xyz": [
+        0.22812082496849392,
+        -0.0020242685137609024,
+        0.0011235697291225816
+      ],
+      "displacement_magnitude": 0.2281325729839083,
+      "dot_support_normal": 0.16077857337538717,
+      "bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.16641893651258888,
+          "new_or_worsened_penetration_over_1e-5": 58,
+          "max_absolute_contact_change": 0.18641893651258845
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.14141893651258874,
+          "new_or_worsened_penetration_over_1e-5": 37,
+          "max_absolute_contact_change": 0.1864189365125889
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.23731277299748033,
+          "new_or_worsened_penetration_over_1e-5": 49,
+          "max_absolute_contact_change": 0.25731277299748057
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.21231277299748041,
+          "new_or_worsened_penetration_over_1e-5": 35,
+          "max_absolute_contact_change": 0.25731277299748057
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.17502914806079006,
+          "new_or_worsened_penetration_over_1e-5": 79,
+          "max_absolute_contact_change": 0.17352914806079023
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.1515291480607902,
+          "new_or_worsened_penetration_over_1e-5": 57,
+          "max_absolute_contact_change": 0.17352914806079
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.28201439221071767,
+          "new_or_worsened_penetration_over_1e-5": 73,
+          "max_absolute_contact_change": 0.2805143922107175
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.2585143922107179,
+          "new_or_worsened_penetration_over_1e-5": 46,
+          "max_absolute_contact_change": 0.2805143922107177
+        }
+      },
+      "contact_feet_moved_surface_over_1e-5": 612,
+      "ray_test_only_not_full_collision": true,
+      "view_displacement_px": {
+        "front": 47.60840278037312,
+        "oblique-right": 33.666448547628356,
+        "right": 0.48317144879860546,
+        "red-front": 47.252434144400354,
+        "silver-side": 41.59153138040295,
+        "7030": 17.982549859732313,
+        "7032": 10.032269606511468,
+        "7034": 2.815181527263412
+      }
+    },
+    "front_plane_tangent_T": {
+      "new_split_point_xyz": [
+        1.612677073530702,
+        0.8180868923732733,
+        0.06837290951369968
+      ],
+      "displacement_xyz": [
+        0.2300445743817433,
+        0.24376809682236347,
+        0.05336994248918058
+      ],
+      "displacement_magnitude": 0.33939908955707737,
+      "dot_support_normal": 8.169623898677898e-19,
+      "bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.02435906192353121,
+          "new_or_worsened_penetration_over_1e-5": 9,
+          "max_absolute_contact_change": 0.04435906192353123
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": 0.0006409380764689221,
+          "new_or_worsened_penetration_over_1e-5": 0,
+          "max_absolute_contact_change": 0.04435906192353101
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.08990978518209225,
+          "new_or_worsened_penetration_over_1e-5": 16,
+          "max_absolute_contact_change": 0.10990978518209227
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.06490978518209256,
+          "new_or_worsened_penetration_over_1e-5": 13,
+          "max_absolute_contact_change": 0.10990978518209249
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.033940748603792925,
+          "new_or_worsened_penetration_over_1e-5": 11,
+          "max_absolute_contact_change": 0.032440748603792646
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.010440748603792738,
+          "new_or_worsened_penetration_over_1e-5": 5,
+          "max_absolute_contact_change": 0.03244074860379298
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.13286274915762097,
+          "new_or_worsened_penetration_over_1e-5": 19,
+          "max_absolute_contact_change": 0.13136274915762114
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.10936274915762101,
+          "new_or_worsened_penetration_over_1e-5": 17,
+          "max_absolute_contact_change": 0.13136274915762103
+        }
+      },
+      "contact_feet_moved_surface_over_1e-5": 120,
+      "ray_test_only_not_full_collision": true,
+      "view_displacement_px": {
+        "front": 49.28437774233163,
+        "oblique-right": 70.82965086271564,
+        "right": 52.07834079613305,
+        "red-front": 47.25243414440047,
+        "silver-side": 94.46144937380822,
+        "7030": 40.08735430892386,
+        "7032": 34.724292755680715,
+        "7034": 29.079608850112773
+      }
+    },
+    "previous_naive_B": {
+      "new_split_point_xyz": [
+        1.4056025884012537,
+        0.535901120905218,
+        0.7146059878126276
+      ],
+      "displacement_xyz": [
+        0.2101412699873686,
+        -0.0242545597099173,
+        -0.009567272558342554
+      ],
+      "displacement_magnitude": 0.21175261444154994,
+      "dot_support_normal": 0.16187976412632685,
+      "bands": {
+        "ring_inner_base": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.11726432477977256,
+          "new_or_worsened_penetration_over_1e-5": 65,
+          "max_absolute_contact_change": 0.13726432477977213
+        },
+        "ring_inner_top": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.09226432477977276,
+          "new_or_worsened_penetration_over_1e-5": 43,
+          "max_absolute_contact_change": 0.13726432477977246
+        },
+        "ring_outer_base": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.17984279051393603,
+          "new_or_worsened_penetration_over_1e-5": 56,
+          "max_absolute_contact_change": 0.19984279051393605
+        },
+        "ring_outer_top": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.15484279051393635,
+          "new_or_worsened_penetration_over_1e-5": 37,
+          "max_absolute_contact_change": 0.19984279051393627
+        },
+        "support_inner_base": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.12604634296246608,
+          "new_or_worsened_penetration_over_1e-5": 79,
+          "max_absolute_contact_change": 0.12454634296246625
+        },
+        "support_inner_top": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.10254634296246612,
+          "new_or_worsened_penetration_over_1e-5": 64,
+          "max_absolute_contact_change": 0.12454634296246614
+        },
+        "support_outer_base": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.20913087894042282,
+          "new_or_worsened_penetration_over_1e-5": 73,
+          "max_absolute_contact_change": 0.20763087894042298
+        },
+        "support_outer_top": {
+          "samples": 96,
+          "missing_hits": 0,
+          "minimum": -0.18563087894042318,
+          "new_or_worsened_penetration_over_1e-5": 50,
+          "max_absolute_contact_change": 0.2076308789404232
+        }
+      },
+      "contact_feet_moved_surface_over_1e-5": 612,
+      "ray_test_only_not_full_collision": true,
+      "view_displacement_px": {
+        "front": 43.900998273540615,
+        "oblique-right": 28.259471197279556,
+        "right": 5.441383131380441,
+        "red-front": 43.574613425807236,
+        "silver-side": 33.30533386223467,
+        "7030": 14.454559430814207,
+        "7032": 6.869089193558206,
+        "7034": 1.704516692907154e-07
+      }
+    },
+    "contact_cage_C": {
+      "status": "Constraint sketch only, no completed surface or topology; cannot claim collision-free or white-line matched",
+      "construction": "Freeze the UNION of all ring/support contact footprints (including side facet), with a conservative 3D ball radius max distance to mean contact +0.03 relative units. Zero displacement throughout that ball; smooth falloff width 0.15 outside. Also pin all old anchors and full central/lower seams.",
+      "frozen_foot_samples": 768,
+      "sample_displacement_max": 0.0,
+      "ball_center_xyz": [
+        1.0624617472577635,
+        0.2497350132080859,
+        -0.056718158641541776
+      ],
+      "ball_radius": 0.6138460799823553,
+      "knee_seed_distance_to_center": 0.46152774780434813,
+      "unblended_knee_weight": 0.0,
+      "interpretation": "If knee is inside protected ball, desired movement is forbidden by this conservative construction; refine exact footprint boundaries only in later approved design, never shrink actual contact protection to force fit.",
+      "no_mesh_created": true
+    }
+  },
+  "independent_source_knee_checks": {
+    "screen_minimum_D": {
+      "displacement_xyz": [
+        0.14155147431153256,
+        -0.0012560808184208729,
+        0.0006971873421511443
+      ],
+      "new_or_worsened_penetration_samples": 374,
+      "ring_outer_top_min": -0.158204216362271
+    },
+    "front_plane_tangent_T": {
+      "displacement_xyz": [
+        0.1427451819254209,
+        0.15126077814284417,
+        0.0331166347671616
+      ],
+      "new_or_worsened_penetration_samples": 90,
+      "ring_outer_top_min": -0.0649097809488487
+    }
+  },
+  "tangent_knee_reading_sensitivity": [
+    {
+      "display_offset": [
+        -5,
+        -5
+      ],
+      "new_or_worsened_penetration": 90,
+      "contact_change_max": 0.13136274807256976
+    },
+    {
+      "display_offset": [
+        -5,
+        5
+      ],
+      "new_or_worsened_penetration": 90,
+      "contact_change_max": 0.13136274663240166
+    },
+    {
+      "display_offset": [
+        5,
+        -5
+      ],
+      "new_or_worsened_penetration": 90,
+      "contact_change_max": 0.13136275133313813
+    },
+    {
+      "display_offset": [
+        5,
+        5
+      ],
+      "new_or_worsened_penetration": 90,
+      "contact_change_max": 0.13136274996810193
+    }
+  ],
+  "trace_residuals": [
+    {
+      "panel": "source",
+      "sample": 0,
+      "target_native_xy": [
+        844.587823275862,
+        512.3343211206897
+      ],
+      "current_fold_x_same_y": 832.9012727161843,
+      "horizontal_delta_native_px": 11.686550559677698,
+      "within_anchor_vertical_span": true
+    },
+    {
+      "panel": "source",
+      "sample": 1,
+      "target_native_xy": [
+        877.2588900862067,
+        585.4552801724137
+      ],
+      "current_fold_x_same_y": 852.1328376242366,
+      "horizontal_delta_native_px": 25.126052461970176,
+      "within_anchor_vertical_span": true
+    },
+    {
+      "panel": "source",
+      "sample": 2,
+      "target_native_xy": [
+        902.1511314655172,
+        660.1320043103449
+      ],
+      "current_fold_x_same_y": 871.7735847643751,
+      "horizontal_delta_native_px": 30.377546701142137,
+      "within_anchor_vertical_span": true
+    },
+    {
+      "panel": "source",
+      "sample": 3,
+      "target_native_xy": [
+        914.5972521551724,
+        711.4722521551723
+      ],
+      "current_fold_x_same_y": 885.2765984232203,
+      "horizontal_delta_native_px": 29.32065373195212,
+      "within_anchor_vertical_span": true
+    },
+    {
+      "panel": "source",
+      "sample": 4,
+      "target_native_xy": [
+        919.264547413793,
+        789.2605064655172
+      ],
+      "current_fold_x_same_y": 905.7357100275312,
+      "horizontal_delta_native_px": 13.528837386261785,
+      "within_anchor_vertical_span": true
+    },
+    {
+      "panel": "source",
+      "sample": 5,
+      "target_native_xy": [
+        919.264547413793,
+        863.9372306034483
+      ],
+      "current_fold_x_same_y": 925.3764571676699,
+      "horizontal_delta_native_px": -6.11190975387683,
+      "within_anchor_vertical_span": true
+    },
+    {
+      "panel": "trial",
+      "sample": 0,
+      "target_native_xy": [
+        847.6993534482758,
+        520.1131465517242
+      ],
+      "current_fold_x_same_y": 834.9471838766153,
+      "horizontal_delta_native_px": 12.752169571660488,
+      "within_anchor_vertical_span": true
+    },
+    {
+      "panel": "trial",
+      "sample": 1,
+      "target_native_xy": [
+        878.8146551724137,
+        611.903286637931
+      ],
+      "current_fold_x_same_y": 859.0889355697022,
+      "horizontal_delta_native_px": 19.72571960271148,
+      "within_anchor_vertical_span": true
+    },
+    {
+      "panel": "trial",
+      "sample": 2,
+      "target_native_xy": [
+        908.3741918103448,
+        677.2454202586207
+      ],
+      "current_fold_x_same_y": 876.2745893173235,
+      "horizontal_delta_native_px": 32.09960249302128,
+      "within_anchor_vertical_span": true
+    },
+    {
+      "panel": "trial",
+      "sample": 3,
+      "target_native_xy": [
+        931.7106681034483,
+        708.3607219827586
+      ],
+      "current_fold_x_same_y": 884.4582339590479,
+      "horizontal_delta_native_px": 47.252434144400354,
+      "within_anchor_vertical_span": true
+    },
+    {
+      "panel": "trial",
+      "sample": 4,
+      "target_native_xy": [
+        928.5991379310344,
+        775.2586206896551
+      ],
+      "current_fold_x_same_y": 902.0530699387552,
+      "horizontal_delta_native_px": 26.546067992279177,
+      "within_anchor_vertical_span": true
+    },
+    {
+      "panel": "trial",
+      "sample": 5,
+      "target_native_xy": [
+        927.0433728448276,
+        868.604525862069
+      ],
+      "current_fold_x_same_y": 926.6040038639285,
+      "horizontal_delta_native_px": 0.4393689808990757,
+      "within_anchor_vertical_span": true
+    }
+  ],
+  "uncertainty": "Hand-read image marks, +/-5 display pixels; source/trial strokes do not specify identical exact geometry. 2D orthographic depth nullspace remains. No manufacturing units.",
+  "constraints": "Left/central armor and all existing vertices fixed; only right R:E03 split/ridge neighborhood considered. Full support contacts include R:P01 as well as R:P02/P03. No left mirroring in this task."
+}

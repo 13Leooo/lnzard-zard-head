@@ -1,0 +1,118 @@
+{
+  "authority": "User inline white-line three-panel attachment supplied in this conversation, STEP1B formal shape criterion",
+  "attachment_local_file_available": false,
+  "provenance": "Direct visual manual digitization of the inline image; original attachment bytes are not present on disk, so no original-file hash is claimed. Do not treat archived unmarked image as the submitted original.",
+  "inline_display_width_px": 1536,
+  "estimated_reading_uncertainty_display_px": 5,
+  "registration": "Width scale 1536/1800 against existing red-front-comparison.png; pane image origins (10+600*j,55), native crop [220,450,990,1110], scale 580/770. No camera refit. Height not used to infer scale.",
+  "manual_display_polylines": {
+    "source": [
+      [
+        410,
+        87
+      ],
+      [
+        431,
+        134
+      ],
+      [
+        447,
+        182
+      ],
+      [
+        455,
+        215
+      ],
+      [
+        458,
+        265
+      ],
+      [
+        458,
+        313
+      ]
+    ],
+    "trial": [
+      [
+        924,
+        92
+      ],
+      [
+        944,
+        151
+      ],
+      [
+        963,
+        193
+      ],
+      [
+        978,
+        213
+      ],
+      [
+        976,
+        256
+      ],
+      [
+        975,
+        316
+      ]
+    ]
+  },
+  "native_polylines": {
+    "source": [
+      [
+        844.587823275862,
+        512.3343211206897
+      ],
+      [
+        877.2588900862067,
+        585.4552801724137
+      ],
+      [
+        902.1511314655172,
+        660.1320043103449
+      ],
+      [
+        914.5972521551724,
+        711.4722521551723
+      ],
+      [
+        919.264547413793,
+        789.2605064655172
+      ],
+      [
+        919.264547413793,
+        863.9372306034483
+      ]
+    ],
+    "trial": [
+      [
+        847.6993534482758,
+        520.1131465517242
+      ],
+      [
+        878.8146551724137,
+        611.903286637931
+      ],
+      [
+        908.3741918103448,
+        677.2454202586207
+      ],
+      [
+        931.7106681034483,
+        708.3607219827586
+      ],
+      [
+        928.5991379310344,
+        775.2586206896551
+      ],
+      [
+        927.0433728448276,
+        868.604525862069
+      ]
+    ]
+  },
+  "excluded_marks": "Large arrow and white ring outlines are not armor edges. Right overlay pane has no armor correction trace.",
+  "anchor_policy": "F04, F02R, S04R and full lower edge fixed; white stroke offsets at endpoints are not applied as anchor motion. No new inner corner I inferred."
+}
