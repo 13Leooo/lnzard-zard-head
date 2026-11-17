@@ -1,5 +1,7 @@
 # 左右目リング・支持部の試作 — 右は承認済み、左はレビュー待ち
 
+> 2026-11-17: 左右目リング・支持部にユーザーの正式な完成承認が出た。現在の状態は [統合承認記録](head-front-complete-approved.md) を正とする。以下の「左はレビュー待ち」は制作当時の履歴。形状・原本は変更していない。
+
 基点: `feature/face-armor-prototype-v2` / `affae0d4720c45db0a69b709ac5fc80cdbf423dd`。ユーザーの指示に従い、右の案Cを承認記録へ固定した後、その鏡像となる左目を**別の [左右目試作Blenderファイル](../artifacts/bilateral-eye-fit/zard-bilateral-eye-fit.blend)** に追加した。
 
 **中央V字・左右顔面装甲・中央上端の尖りと、承認済み右目リング/支持部は変更していない。** 新規オブジェクトは `EyeL_OuterRing` と `EyeL_AnnularSupport` の2点のみ。既存の試作03・案C原本・過去の承認記録を上書きしていない。PR #3の変更・マージは行わない。

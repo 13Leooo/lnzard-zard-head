@@ -1,0 +1,100 @@
+{
+  "status": "user-approved completed face armor and bilateral eye design",
+  "approved_date": "2026-11-17",
+  "timezone": "Asia/Tokyo",
+  "approved_model_commit": "8d140e00694efc405356c96f945facb591a6d896",
+  "baseline_blend": "artifacts/bilateral-eye-fit/zard-bilateral-eye-fit.blend",
+  "baseline_sha256": "56854b69460bbf21d1ff97744c3548a5bff305dd8f0ba66c87bff7b4ecc175de",
+  "parts": {
+    "CentralArmor": {
+      "geometry_sha256": "c78bef0383a6c456f4f73312fa0cb1aa98c9e1918b788f9dcae327574e6bf4dd",
+      "vertices": 10,
+      "faces": 8,
+      "evaluated_vertices": 10,
+      "scope": "raw vertices/faces, world matrix, modifiers, evaluated world vertices/faces"
+    },
+    "RightWedgeArmor": {
+      "geometry_sha256": "9b45f54a60157a387449b72b047f9a3789aab6dea9beea555398ab21e288f96b",
+      "vertices": 8,
+      "faces": 5,
+      "evaluated_vertices": 8,
+      "scope": "raw vertices/faces, world matrix, modifiers, evaluated world vertices/faces"
+    },
+    "LeftWedgeArmor": {
+      "geometry_sha256": "c6473aeb5f3b72f9a600202ef6608ff0c2eea4b12804d6adbea95cf802925296",
+      "vertices": 8,
+      "faces": 5,
+      "evaluated_vertices": 8,
+      "scope": "raw vertices/faces, world matrix, modifiers, evaluated world vertices/faces"
+    },
+    "EyeR_OuterRing": {
+      "geometry_sha256": "5ea67d512c746707702eb68e254023e9933883ac03f13863b6214d9fd488e470",
+      "vertices": 1860,
+      "faces": 1860,
+      "evaluated_vertices": 1860,
+      "scope": "raw vertices/faces, world matrix, modifiers, evaluated world vertices/faces"
+    },
+    "EyeR_AnnularSupport": {
+      "geometry_sha256": "4a9d3a94b08df7030e4f028e0a1253618b88a9672186c9448eac7c36efbaa7dd",
+      "vertices": 1890,
+      "faces": 1890,
+      "evaluated_vertices": 1890,
+      "scope": "raw vertices/faces, world matrix, modifiers, evaluated world vertices/faces"
+    },
+    "EyeL_OuterRing": {
+      "geometry_sha256": "9119f66db77a1dd137f68bdb1792fc24497b57d5194a43f51d52d87c172f0934",
+      "vertices": 1860,
+      "faces": 1860,
+      "evaluated_vertices": 1860,
+      "scope": "raw vertices/faces, world matrix, modifiers, evaluated world vertices/faces"
+    },
+    "EyeL_AnnularSupport": {
+      "geometry_sha256": "5417e5042b511430271c6c3c8ac55ab1e01d5a941fafd2c52613694a81d219b1",
+      "vertices": 1890,
+      "faces": 1890,
+      "evaluated_vertices": 1890,
+      "scope": "raw vertices/faces, world matrix, modifiers, evaluated world vertices/faces"
+    }
+  },
+  "immutable_files": [
+    {
+      "path": "artifacts/bilateral-eye-fit/zard-bilateral-eye-fit.blend",
+      "sha256": "56854b69460bbf21d1ff97744c3548a5bff305dd8f0ba66c87bff7b4ecc175de"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v3/zard-face-armor-prototype-03.blend",
+      "sha256": "dcf86fd86029ed487ba38a200a9db0ef677ad2b2370565879ad42bbc23577d5c"
+    },
+    {
+      "path": "artifacts/right-eye-fit-prototype-c/zard-right-eye-fit-prototype-c.blend",
+      "sha256": "6f3c29cac1dc78b1db80c523434a31afea8903a8b8aa8aebb7394c2d97c02a7e"
+    },
+    {
+      "path": "design/approved/face-armor-prototype-03.json",
+      "sha256": "d4d99c09b9f292b8097dcb31579b6666a7bc13a58ebe1bfdb9f4165380e8dcc6"
+    },
+    {
+      "path": "design/approved/right-eye-fit-c.json",
+      "sha256": "f629b36659e09211cb794832cb6d5733fa53738405703cbb1c8d2c2c7cc15263"
+    },
+    {
+      "path": "docs/face-armor-approved-design.md",
+      "sha256": "41393fd65082886289c5fa1a1c93dfd7a49296eccfdfdaca945dae8c24d420ea"
+    },
+    {
+      "path": "docs/right-eye-approved-design.md",
+      "sha256": "a2f03009f4b5ec60e0745a87ca6cb6cdf59d7e3c1c92f286d7879aafa6546fc4"
+    }
+  ],
+  "constraints": [
+    "Freeze all 7 shapes, positions and dimensions; central upper point is intentional.",
+    "Use the retained bilateral master as the production-design baseline; never overwrite any approved master.",
+    "Further work requires explicit user instructions and a new file; no new parts in this approval task."
+  ],
+  "unverified": [
+    "physical fastening method",
+    "strength",
+    "manufacturing tolerances",
+    "absolute dimensions"
+  ]
+}
