@@ -1,0 +1,22 @@
+{
+  "sha256": {
+    "approval-protection.json": "ca97c7d7bc3655929a66071775844867587825c461e0443372718292f5523417",
+    "build-proof.json": "ae7d7890744637286267c48d2da9ea5eac2411303d01f6bcac7db4da2b7e77d0",
+    "existing-mouth-inventory.json": "203b79177739e280a92218105acdc29932bd797a7659fa482e1f5a3191532e9c",
+    "front.png": "5d4c589974dab6119d4407e6d9da00ecf668518c2147f75603179bfc140f3180",
+    "mouth-edges-and-anchors.png": "53d940d72478ca4e12eaef721565dec36c07e1edd188bfd0f9ad9625bf6bea06",
+    "mouth-video-reference.png": "e1980d18829b02f1daa59528200b50b31164c97eb21e31eae8c495eef86c2ffe",
+    "oblique-right.png": "52600ab2c423cf1aa9babed3d0dac8485428f90b4500e844b1d4a9fb7850dc7a",
+    "protected-baseline.json": "b6b9d5cff1dc8f991f94baf83808c1081e7eebf35af95bd36e6c972fef2a6956",
+    "reference-provenance.json": "820ae38c9c5066406fe412c622873fdab3a58ca4a9193bd29afa8d7a5997d3e6",
+    "right.png": "a41bf8399108146695f2b09d4dd5473af93d22dbc2d6d60b0abc257ee03a5bd7",
+    "three-view-review.png": "8d2242151b65bbbae51615c29ab918a8081e2ce2d11a8eb80c91aa1842f8e3d7",
+    "validation.json": "7f0e14cbe4cfebe04564ce6e53c8975b593dd7b185c9bc83b5c8fc8b94d144f9",
+    "zard-mouth-armor-prototype-01.blend": "b94a1bb485bc7beaac0f5d3b530c83206a80045c7d5f5421790e25ecf56ab16c"
+  },
+  "reproduction_mouth_geometry_identical": true,
+  "reproduction_render_pixels_identical": true,
+  "approved_seven_guard": "PASS",
+  "baseline_files_unchanged": 622,
+  "mouth_status": "prototype01 pending user review"
+}

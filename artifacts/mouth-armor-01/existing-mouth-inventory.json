@@ -1,0 +1,619 @@
+{
+  "artifacts/bilateral-eye-fit/zard-bilateral-eye-fit.blend": {
+    "mouth_named_objects": [],
+    "all_mesh_names": [
+      "CentralArmor",
+      "RightWedgeArmor",
+      "LeftWedgeArmor",
+      "EyeR_OuterRing",
+      "EyeR_AnnularSupport",
+      "EyeL_OuterRing",
+      "EyeL_AnnularSupport"
+    ],
+    "sha256_unchanged": true
+  },
+  "artifacts/phase3-face-appearance/zard-face-appearance.blend": {
+    "mouth_named_objects": [
+      {
+        "name": "Preserved_MouthLeftPlaceholder",
+        "vertices": 3,
+        "faces": 1,
+        "bbox": [
+          [
+            -0.3059999942779541,
+            0.0
+          ],
+          [
+            -0.09000000357627869,
+            -0.019999999552965164
+          ],
+          [
+            -0.18700000643730164,
+            -0.0010000000474974513
+          ]
+        ]
+      },
+      {
+        "name": "Preserved_MouthRightPlaceholder",
+        "vertices": 3,
+        "faces": 1,
+        "bbox": [
+          [
+            0.0,
+            0.3059999942779541
+          ],
+          [
+            -0.09000000357627869,
+            -0.019999999552965164
+          ],
+          [
+            -0.18700000643730164,
+            -0.0010000000474974513
+          ]
+        ]
+      },
+      {
+        "name": "Preserved_MouthLeftSeam",
+        "vertices": 3,
+        "faces": 1,
+        "bbox": [
+          [
+            -0.3059999942779541,
+            0.0
+          ],
+          [
+            -0.06499999761581421,
+            0.0
+          ],
+          [
+            -0.027000000700354576,
+            -0.0010000000474974513
+          ]
+        ]
+      },
+      {
+        "name": "Preserved_MouthRightSeam",
+        "vertices": 3,
+        "faces": 1,
+        "bbox": [
+          [
+            0.0,
+            0.3059999942779541
+          ],
+          [
+            -0.06499999761581421,
+            0.0
+          ],
+          [
+            -0.027000000700354576,
+            -0.0010000000474974513
+          ]
+        ]
+      },
+      {
+        "name": "Preserved_JawLeft",
+        "vertices": 4,
+        "faces": 1,
+        "bbox": [
+          [
+            -0.3059999942779541,
+            0.0
+          ],
+          [
+            -0.09000000357627869,
+            0.0
+          ],
+          [
+            -0.21299999952316284,
+            -0.027000000700354576
+          ]
+        ]
+      },
+      {
+        "name": "Preserved_JawRight",
+        "vertices": 4,
+        "faces": 1,
+        "bbox": [
+          [
+            0.0,
+            0.3059999942779541
+          ],
+          [
+            -0.09000000357627869,
+            0.0
+          ],
+          [
+            -0.21299999952316284,
+            -0.027000000700354576
+          ]
+        ]
+      },
+      {
+        "name": "MouthFrame_L",
+        "vertices": 24,
+        "faces": 18,
+        "bbox": [
+          [
+            -0.3059999942779541,
+            0.0
+          ],
+          [
+            -0.10400000214576721,
+            -0.004000000189989805
+          ],
+          [
+            -0.18700000643730164,
+            -0.0010000000474974513
+          ]
+        ]
+      },
+      {
+        "name": "MouthFrame_R",
+        "vertices": 24,
+        "faces": 18,
+        "bbox": [
+          [
+            0.0,
+            0.3059999942779541
+          ],
+          [
+            -0.10400000214576721,
+            -0.004000000189989805
+          ],
+          [
+            -0.18700000643730164,
+            -0.0010000000474974513
+          ]
+        ]
+      },
+      {
+        "name": "MouthDarkBacking_L",
+        "vertices": 6,
+        "faces": 5,
+        "bbox": [
+          [
+            -0.2876400053501129,
+            0.0
+          ],
+          [
+            -0.0921500027179718,
+            -0.02645000070333481
+          ],
+          [
+            -0.1766200065612793,
+            -0.007360000163316727
+          ]
+        ]
+      },
+      {
+        "name": "MouthDarkBacking_R",
+        "vertices": 6,
+        "faces": 5,
+        "bbox": [
+          [
+            0.0,
+            0.2876400053501129
+          ],
+          [
+            -0.0921500027179718,
+            -0.02645000070333481
+          ],
+          [
+            -0.1766200065612793,
+            -0.007360000163316727
+          ]
+        ]
+      },
+      {
+        "name": "MouthLattice_L",
+        "vertices": 464,
+        "faces": 348,
+        "bbox": [
+          [
+            -0.2786020040512085,
+            0.0
+          ],
+          [
+            -0.09594167023897171,
+            -0.033264998346567154
+          ],
+          [
+            -0.17176666855812073,
+            -0.007657952606678009
+          ]
+        ]
+      },
+      {
+        "name": "MouthLattice_R",
+        "vertices": 464,
+        "faces": 348,
+        "bbox": [
+          [
+            0.0,
+            0.2786020040512085
+          ],
+          [
+            -0.09594167023897171,
+            -0.033264998346567154
+          ],
+          [
+            -0.17176666855812073,
+            -0.007657952606678009
+          ]
+        ]
+      },
+      {
+        "name": "FacetedJaw_L",
+        "vertices": 8,
+        "faces": 6,
+        "bbox": [
+          [
+            -0.3059999942779541,
+            0.0
+          ],
+          [
+            -0.09400000423192978,
+            0.02500000037252903
+          ],
+          [
+            -0.21299999952316284,
+            -0.027000000700354576
+          ]
+        ]
+      },
+      {
+        "name": "FacetedJaw_R",
+        "vertices": 8,
+        "faces": 6,
+        "bbox": [
+          [
+            0.0,
+            0.3059999942779541
+          ],
+          [
+            -0.09400000423192978,
+            0.02500000037252903
+          ],
+          [
+            -0.21299999952316284,
+            -0.027000000700354576
+          ]
+        ]
+      }
+    ],
+    "all_mesh_names": [
+      "Preserved_ForeheadLeftUpper",
+      "Preserved_ForeheadRightUpper",
+      "Preserved_ForeheadLeftLower",
+      "Preserved_ForeheadRightLower",
+      "Preserved_NoseLeft",
+      "Preserved_NoseRight",
+      "Preserved_CheekLeft",
+      "Preserved_CheekRight",
+      "Preserved_MouthLeftPlaceholder",
+      "Preserved_MouthRightPlaceholder",
+      "Preserved_MouthLeftSeam",
+      "Preserved_MouthRightSeam",
+      "Preserved_JawLeft",
+      "Preserved_JawRight",
+      "Preserved_EyePlaceholder_image-left",
+      "Preserved_EyePlaceholder_image-right",
+      "Preserved_FullHead_Exterior_Surface",
+      "Preserved_Study_Head_Envelope_UNMEASURED",
+      "EyeOuterRing_L",
+      "EyeOuterRing_R",
+      "EyeDarkDish_L",
+      "EyeDarkDish_R",
+      "EyeInnerSegment_00_L",
+      "EyeInnerSegment_00_R",
+      "EyeInnerSegment_01_L",
+      "EyeInnerSegment_01_R",
+      "EyeInnerSegment_02_L",
+      "EyeInnerSegment_02_R",
+      "EyeInnerSegment_03_L",
+      "EyeInnerSegment_03_R",
+      "EyeInnerSegment_04_L",
+      "EyeInnerSegment_04_R",
+      "EyeInnerSegment_05_L",
+      "EyeInnerSegment_05_R",
+      "EyeInnerSegment_06_L",
+      "EyeInnerSegment_06_R",
+      "EyeInnerSegment_07_L",
+      "EyeInnerSegment_07_R",
+      "EyeInnerSegment_08_L",
+      "EyeInnerSegment_08_R",
+      "EyeInnerSegment_09_L",
+      "EyeInnerSegment_09_R",
+      "EyeInnerSegment_10_L",
+      "EyeInnerSegment_10_R",
+      "EyeInnerSegment_11_L",
+      "EyeInnerSegment_11_R",
+      "EyeHousing_L",
+      "EyeHousing_R",
+      "MouthFrame_L",
+      "MouthFrame_R",
+      "MouthDarkBacking_L",
+      "MouthDarkBacking_R",
+      "MouthLattice_L",
+      "MouthLattice_R",
+      "FacetedCheek_L",
+      "FacetedCheek_R",
+      "FacetedJaw_L",
+      "FacetedJaw_R",
+      "Spike_upper_L",
+      "Spike_upper_R",
+      "Spike_middle_L",
+      "Spike_middle_R",
+      "Spike_lower_L",
+      "Spike_lower_R"
+    ],
+    "sha256_unchanged": true
+  },
+  "artifacts/phase4-concept-a/zard-phase4-concept-a.blend": {
+    "mouth_named_objects": [
+      {
+        "name": "ConceptA_jaw_front_L",
+        "vertices": 4,
+        "faces": 1,
+        "bbox": [
+          [
+            -0.9100000262260437,
+            0.0
+          ],
+          [
+            -1.3799999952316284,
+            -0.4000000059604645
+          ],
+          [
+            -0.949999988079071,
+            -0.23999999463558197
+          ]
+        ]
+      },
+      {
+        "name": "ConceptA_jaw_front_R",
+        "vertices": 4,
+        "faces": 1,
+        "bbox": [
+          [
+            0.0,
+            0.9100000262260437
+          ],
+          [
+            -1.3799999952316284,
+            -0.4000000059604645
+          ],
+          [
+            -0.949999988079071,
+            -0.23999999463558197
+          ]
+        ]
+      },
+      {
+        "name": "ConceptA_jaw_side_L",
+        "vertices": 5,
+        "faces": 1,
+        "bbox": [
+          [
+            -0.9100000262260437,
+            -0.4300000071525574
+          ],
+          [
+            -0.6600000262260437,
+            0.7300000190734863
+          ],
+          [
+            -0.8999999761581421,
+            -0.23999999463558197
+          ]
+        ]
+      },
+      {
+        "name": "ConceptA_jaw_side_R",
+        "vertices": 5,
+        "faces": 1,
+        "bbox": [
+          [
+            0.4300000071525574,
+            0.9100000262260437
+          ],
+          [
+            -0.6600000262260437,
+            0.7300000190734863
+          ],
+          [
+            -0.8999999761581421,
+            -0.23999999463558197
+          ]
+        ]
+      },
+      {
+        "name": "ConceptA_chin_underside_L",
+        "vertices": 3,
+        "faces": 1,
+        "bbox": [
+          [
+            -0.4300000071525574,
+            0.0
+          ],
+          [
+            -1.3799999952316284,
+            -0.9200000166893005
+          ],
+          [
+            -1.0,
+            -0.8500000238418579
+          ]
+        ]
+      },
+      {
+        "name": "ConceptA_chin_underside_R",
+        "vertices": 3,
+        "faces": 1,
+        "bbox": [
+          [
+            0.0,
+            0.4300000071525574
+          ],
+          [
+            -1.3799999952316284,
+            -0.9200000166893005
+          ],
+          [
+            -1.0,
+            -0.8500000238418579
+          ]
+        ]
+      },
+      {
+        "name": "ConceptA_rear_jaw_L",
+        "vertices": 4,
+        "faces": 1,
+        "bbox": [
+          [
+            -0.8199999928474426,
+            -0.4300000071525574
+          ],
+          [
+            0.3199999928474426,
+            1.2200000286102295
+          ],
+          [
+            -0.699999988079071,
+            0.17000000178813934
+          ]
+        ]
+      },
+      {
+        "name": "ConceptA_rear_jaw_R",
+        "vertices": 4,
+        "faces": 1,
+        "bbox": [
+          [
+            0.4300000071525574,
+            0.8199999928474426
+          ],
+          [
+            0.3199999928474426,
+            1.2200000286102295
+          ],
+          [
+            -0.699999988079071,
+            0.17000000178813934
+          ]
+        ]
+      },
+      {
+        "name": "ConceptA_mouth_L",
+        "vertices": 3,
+        "faces": 1,
+        "bbox": [
+          [
+            -0.9100000262260437,
+            0.0
+          ],
+          [
+            -1.559999942779541,
+            -0.6600000262260437
+          ],
+          [
+            -0.8500000238418579,
+            -0.23999999463558197
+          ]
+        ]
+      },
+      {
+        "name": "ConceptA_mouth_R",
+        "vertices": 3,
+        "faces": 1,
+        "bbox": [
+          [
+            0.0,
+            0.9100000262260437
+          ],
+          [
+            -1.559999942779541,
+            -0.6600000262260437
+          ],
+          [
+            -0.8500000238418579,
+            -0.23999999463558197
+          ]
+        ]
+      }
+    ],
+    "all_mesh_names": [
+      "ConceptA_forehead_upper_L",
+      "ConceptA_forehead_upper_R",
+      "ConceptA_forehead_lower_L",
+      "ConceptA_forehead_lower_R",
+      "ConceptA_nose_L",
+      "ConceptA_nose_R",
+      "ConceptA_crown_front_L",
+      "ConceptA_crown_front_R",
+      "ConceptA_crown_rear_L",
+      "ConceptA_crown_rear_R",
+      "ConceptA_temple_upper_L",
+      "ConceptA_temple_upper_R",
+      "ConceptA_cheek_wedge_L",
+      "ConceptA_cheek_wedge_R",
+      "ConceptA_jaw_front_L",
+      "ConceptA_jaw_front_R",
+      "ConceptA_jaw_side_L",
+      "ConceptA_jaw_side_R",
+      "ConceptA_chin_underside_L",
+      "ConceptA_chin_underside_R",
+      "ConceptA_lower_return_L",
+      "ConceptA_lower_return_R",
+      "ConceptA_rear_upper_L",
+      "ConceptA_rear_upper_R",
+      "ConceptA_rear_lower_L",
+      "ConceptA_rear_lower_R",
+      "ConceptA_rear_jaw_L",
+      "ConceptA_rear_jaw_R",
+      "ConceptA_neck_rear_return_L",
+      "ConceptA_neck_rear_return_R",
+      "ConceptA_eye_surround_L",
+      "ConceptA_eye_surround_R",
+      "ConceptA_eye_seat_L",
+      "ConceptA_eye_seat_R",
+      "ConceptA_blue_eye_L",
+      "ConceptA_blue_eye_R",
+      "ConceptA_dark_eye_L",
+      "ConceptA_dark_eye_R",
+      "ConceptA_inner_segment_00_L",
+      "ConceptA_inner_segment_00_R",
+      "ConceptA_inner_segment_01_L",
+      "ConceptA_inner_segment_01_R",
+      "ConceptA_inner_segment_02_L",
+      "ConceptA_inner_segment_02_R",
+      "ConceptA_inner_segment_03_L",
+      "ConceptA_inner_segment_03_R",
+      "ConceptA_inner_segment_04_L",
+      "ConceptA_inner_segment_04_R",
+      "ConceptA_inner_segment_05_L",
+      "ConceptA_inner_segment_05_R",
+      "ConceptA_inner_segment_06_L",
+      "ConceptA_inner_segment_06_R",
+      "ConceptA_inner_segment_07_L",
+      "ConceptA_inner_segment_07_R",
+      "ConceptA_inner_segment_08_L",
+      "ConceptA_inner_segment_08_R",
+      "ConceptA_inner_segment_09_L",
+      "ConceptA_inner_segment_09_R",
+      "ConceptA_inner_segment_10_L",
+      "ConceptA_inner_segment_10_R",
+      "ConceptA_inner_segment_11_L",
+      "ConceptA_inner_segment_11_R",
+      "ConceptA_mouth_L",
+      "ConceptA_mouth_R",
+      "ConceptA_spike_forward_L",
+      "ConceptA_spike_forward_R",
+      "ConceptA_spike_middle_L",
+      "ConceptA_spike_middle_R",
+      "ConceptA_spike_rearward_L",
+      "ConceptA_spike_rearward_R"
+    ],
+    "sha256_unchanged": true
+  }
+}

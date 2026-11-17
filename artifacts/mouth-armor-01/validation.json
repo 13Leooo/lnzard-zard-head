@@ -1,0 +1,377 @@
+{
+  "source_sha256": "56854b69460bbf21d1ff97744c3548a5bff305dd8f0ba66c87bff7b4ecc175de",
+  "prototype_sha256": "b94a1bb485bc7beaac0f5d3b530c83206a80045c7d5f5421790e25ecf56ab16c",
+  "approved_seven_guard": "PASS",
+  "new_mesh_objects": [
+    "MouthArmor01"
+  ],
+  "mouth": {
+    "vertices": 8,
+    "edges": 14,
+    "polygons": 8,
+    "triangles": 12,
+    "Euler": 2,
+    "nonmanifold_edges": 0,
+    "signed_volume": 0.03599990159273142,
+    "mirror_error": 0.0,
+    "front_projection_mirror_error_px": 2.9802322387695312e-05,
+    "bbox": [
+      [
+        -1.600000023841858,
+        1.600000023841858
+      ],
+      [
+        -1.0,
+        0.6157668232917786
+      ],
+      [
+        -1.899999976158142,
+        -0.808577835559845
+      ]
+    ]
+  },
+  "separator": {
+    "description": "z = nose.z + slope*abs(x); upper surfaces above, mouth triangles below in single X half",
+    "slope": 0.11963885099233909,
+    "mouth_max_signed_value": 0.0,
+    "continuous_no_interior_crossing": true
+  },
+  "boundary_contacts_and_clearances": {
+    "CentralArmor": {
+      "raw_surface_contact_pairs": 0,
+      "off_expected_boundary_intersections": 0,
+      "minimum_above_V_separator": 0.0,
+      "global_Z_clearance_lower_bound": null,
+      "classification": "exact shared F04 tip; no interior crossing"
+    },
+    "RightWedgeArmor": {
+      "raw_surface_contact_pairs": 0,
+      "off_expected_boundary_intersections": 0,
+      "minimum_above_V_separator": 0.0,
+      "global_Z_clearance_lower_bound": null,
+      "classification": "exact shared lower edge; no interior crossing"
+    },
+    "LeftWedgeArmor": {
+      "raw_surface_contact_pairs": 0,
+      "off_expected_boundary_intersections": 0,
+      "minimum_above_V_separator": 0.0,
+      "global_Z_clearance_lower_bound": null,
+      "classification": "exact shared lower edge; no interior crossing"
+    },
+    "EyeR_OuterRing": {
+      "raw_surface_contact_pairs": 0,
+      "off_expected_boundary_intersections": 0,
+      "minimum_above_V_separator": 0.26696422599943626,
+      "global_Z_clearance_lower_bound": 0.21402186155319214,
+      "classification": "separated; no surface intersections"
+    },
+    "EyeR_AnnularSupport": {
+      "raw_surface_contact_pairs": 0,
+      "off_expected_boundary_intersections": 0,
+      "minimum_above_V_separator": 0.24731834618858684,
+      "global_Z_clearance_lower_bound": 0.19295179843902588,
+      "classification": "separated; no surface intersections"
+    },
+    "EyeL_OuterRing": {
+      "raw_surface_contact_pairs": 0,
+      "off_expected_boundary_intersections": 0,
+      "minimum_above_V_separator": 0.26696422599943626,
+      "global_Z_clearance_lower_bound": 0.21402186155319214,
+      "classification": "separated; no surface intersections"
+    },
+    "EyeL_AnnularSupport": {
+      "raw_surface_contact_pairs": 0,
+      "off_expected_boundary_intersections": 0,
+      "minimum_above_V_separator": 0.24731834618858684,
+      "global_Z_clearance_lower_bound": 0.19295179843902588,
+      "classification": "separated; no surface intersections"
+    }
+  },
+  "numeric_epsilon_relative_units": 3e-06,
+  "all_baseline_files_byte_identical": 622,
+  "views": {
+    "front": {
+      "mouth_pixels": [
+        [
+          500.0,
+          641.3044333457947
+        ],
+        [
+          152.17390656471252,
+          599.6909439563751
+        ],
+        [
+          500.0,
+          836.9566202163696
+        ],
+        [
+          847.8261232376099,
+          599.6909439563751
+        ],
+        [
+          500.0,
+          641.3044333457947
+        ],
+        [
+          152.17390656471252,
+          599.6909439563751
+        ],
+        [
+          500.0,
+          836.9566202163696
+        ],
+        [
+          847.8261232376099,
+          599.6909439563751
+        ]
+      ],
+      "mouth_edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    "right": {
+      "mouth_pixels": [
+        [
+          130.43487071990967,
+          641.3044631481171
+        ],
+        [
+          476.25377774238586,
+          599.6909439563751
+        ],
+        [
+          217.39138662815094,
+          836.9566202163696
+        ],
+        [
+          476.2537479400635,
+          599.6909141540527
+        ],
+        [
+          135.86965203285217,
+          641.3044631481171
+        ],
+        [
+          481.68855905532837,
+          599.6909439563751
+        ],
+        [
+          222.82616794109344,
+          836.9566202163696
+        ],
+        [
+          481.688529253006,
+          599.6909141540527
+        ]
+      ],
+      "mouth_edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    },
+    "oblique-right": {
+      "mouth_pixels": [
+        [
+          238.67806792259216,
+          676.2981414794922
+        ],
+        [
+          237.25877702236176,
+          566.8278336524963
+        ],
+        [
+          300.1656234264374,
+          861.4887744188309
+        ],
+        [
+          729.1590571403503,
+          635.2871358394623
+        ],
+        [
+          242.5210475921631,
+          675.7633090019226
+        ],
+        [
+          241.10175669193268,
+          566.2930011749268
+        ],
+        [
+          304.0085732936859,
+          860.9539419412613
+        ],
+        [
+          733.0020666122437,
+          634.7523033618927
+        ]
+      ],
+      "mouth_edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ]
+    }
+  },
+  "status": "mouth prototype01, review pending; expected upper-edge contacts preserved; physical fixation and manufacturing not verified"
+}

@@ -1,0 +1,252 @@
+{
+  "base_commit": "090983b9838f897bbf731ec8f7b18a6af4b9d13b",
+  "source": "artifacts/bilateral-eye-fit/zard-bilateral-eye-fit.blend",
+  "source_sha256": "56854b69460bbf21d1ff97744c3548a5bff305dd8f0ba66c87bff7b4ecc175de",
+  "prototype_sha256": "b94a1bb485bc7beaac0f5d3b530c83206a80045c7d5f5421790e25ecf56ab16c",
+  "new_mesh_objects": [
+    "MouthArmor01"
+  ],
+  "approved_parts_unchanged": [
+    "CentralArmor",
+    "RightWedgeArmor",
+    "LeftWedgeArmor",
+    "EyeR_OuterRing",
+    "EyeR_AnnularSupport",
+    "EyeL_OuterRing",
+    "EyeL_AnnularSupport"
+  ],
+  "approved_geometry_hashes": {
+    "CentralArmor": "c78bef0383a6c456f4f73312fa0cb1aa98c9e1918b788f9dcae327574e6bf4dd",
+    "RightWedgeArmor": "9b45f54a60157a387449b72b047f9a3789aab6dea9beea555398ab21e288f96b",
+    "LeftWedgeArmor": "c6473aeb5f3b72f9a600202ef6608ff0c2eea4b12804d6adbea95cf802925296",
+    "EyeR_OuterRing": "5ea67d512c746707702eb68e254023e9933883ac03f13863b6214d9fd488e470",
+    "EyeR_AnnularSupport": "4a9d3a94b08df7030e4f028e0a1253618b88a9672186c9448eac7c36efbaa7dd",
+    "EyeL_OuterRing": "9119f66db77a1dd137f68bdb1792fc24497b57d5194a43f51d52d87c172f0934",
+    "EyeL_AnnularSupport": "5417e5042b511430271c6c3c8ac55ab1e01d5a941fafd2c52613694a81d219b1"
+  },
+  "mouth_vertices": [
+    [
+      0.0,
+      -1.0,
+      -1.0
+    ],
+    [
+      -1.600000023841858,
+      0.5907668471336365,
+      -0.808577835559845
+    ],
+    [
+      0.0,
+      -0.6000000238418579,
+      -1.899999976158142
+    ],
+    [
+      1.600000023841858,
+      0.5907668471336365,
+      -0.808577835559845
+    ],
+    [
+      0.0,
+      -0.9750000238418579,
+      -1.0
+    ],
+    [
+      -1.600000023841858,
+      0.6157668232917786,
+      -0.808577835559845
+    ],
+    [
+      0.0,
+      -0.5750000476837158,
+      -1.899999976158142
+    ],
+    [
+      1.600000023841858,
+      0.6157668232917786,
+      -0.808577835559845
+    ]
+  ],
+  "mouth_faces": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      3
+    ],
+    [
+      6,
+      5,
+      4
+    ],
+    [
+      7,
+      6,
+      4
+    ],
+    [
+      0,
+      4,
+      5,
+      1
+    ],
+    [
+      1,
+      5,
+      6,
+      2
+    ],
+    [
+      2,
+      6,
+      7,
+      3
+    ],
+    [
+      3,
+      7,
+      4,
+      0
+    ]
+  ],
+  "mouth_controls": [
+    "UpperCenter",
+    "UpperL",
+    "ChinTip",
+    "UpperR",
+    "BackUpperCenter",
+    "BackUpperL",
+    "BackChinTip",
+    "BackUpperR"
+  ],
+  "upper_interface_anchors": {
+    "F04": [
+      0.0,
+      -1.0,
+      -1.0
+    ],
+    "S04L": [
+      -1.600000023841858,
+      0.5907668471336365,
+      -0.808577835559845
+    ],
+    "S04R": [
+      1.600000023841858,
+      0.5907668471336365,
+      -0.808577835559845
+    ]
+  },
+  "parameters": {
+    "chin_depth_recession_from_upper_center": 0.4,
+    "chin_drop_from_upper_center": 0.9,
+    "backward_Y_extrusion": 0.025,
+    "framing_Z_shift": -0.35
+  },
+  "views": {
+    "front": {
+      "camera_matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -4.371138828673793e-08,
+          -1.0,
+          -9.300000190734863
+        ],
+        [
+          0.0,
+          1.0,
+          -4.371138828673793e-08,
+          -0.3499999940395355
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ortho_scale": 4.599999904632568,
+      "resolution": [
+        1000,
+        1000
+      ],
+      "png_sha256": "5d4c589974dab6119d4407e6d9da00ecf668518c2147f75603179bfc140f3180"
+    },
+    "right": {
+      "camera_matrix": [
+        [
+          -4.371138828673793e-08,
+          4.371138828673793e-08,
+          1.0,
+          10.0
+        ],
+        [
+          1.0,
+          1.910685676922942e-15,
+          4.371138828673793e-08,
+          0.699999988079071
+        ],
+        [
+          0.0,
+          1.0,
+          -4.371138828673793e-08,
+          -0.3499999940395355
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ortho_scale": 4.599999904632568,
+      "resolution": [
+        1000,
+        1000
+      ],
+      "png_sha256": "a41bf8399108146695f2b09d4dd5473af93d22dbc2d6d60b0abc257ee03a5bd7"
+    },
+    "oblique-right": {
+      "camera_matrix": [
+        [
+          0.7071067690849304,
+          -0.09841024875640869,
+          0.700225293636322,
+          7.00225305557251
+        ],
+        [
+          0.7071067690849304,
+          0.0984102413058281,
+          -0.7002252340316772,
+          -6.302253246307373
+        ],
+        [
+          0.0,
+          0.9902680516242981,
+          0.13917310535907745,
+          1.0417309999465942
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "ortho_scale": 4.599999904632568,
+      "resolution": [
+        1000,
+        1000
+      ],
+      "png_sha256": "52600ab2c423cf1aa9babed3d0dac8485428f90b4500e844b1d4a9fb7850dc7a"
+    }
+  }
+}

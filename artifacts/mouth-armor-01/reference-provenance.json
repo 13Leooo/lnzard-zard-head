@@ -1,0 +1,59 @@
+{
+  "videos": [
+    {
+      "file": "7210.mp4",
+      "sha256": "1bf75d514904c72dacf93b61adf973d1bbf90bafa809a46833d3c8e139a460a6",
+      "bytes": 6589438
+    },
+    {
+      "file": "7209.mp4",
+      "sha256": "c555dd7e0b90179a68fc1a3cb791b5bf2d7adbb1570f384531fa490d8db90de6",
+      "bytes": 8592545
+    }
+  ],
+  "frames": [
+    {
+      "file": "7210.mp4",
+      "seconds": 0.6,
+      "crop_pixels": [
+        195,
+        530,
+        565,
+        750
+      ],
+      "view": "front"
+    },
+    {
+      "file": "7209.mp4",
+      "seconds": 0,
+      "crop_pixels": [
+        220,
+        440,
+        490,
+        610
+      ],
+      "view": "oblique"
+    },
+    {
+      "file": "7209.mp4",
+      "seconds": 2,
+      "crop_pixels": [
+        245,
+        490,
+        435,
+        660
+      ],
+      "view": "near side"
+    }
+  ],
+  "basis": "Previously user-supplied Gemini videos in this conversation; lower-mouth V and faceted triangular surfaces. No new reference attachment used.",
+  "interpretation": "Static symmetric armor, fitted to current frozen lower edges. Existing older mouth meshes inspected but not transplanted.",
+  "not_implemented": [
+    "LED line geometry",
+    "lattice or grille",
+    "mouth articulation",
+    "extra decorations",
+    "mounting fixtures"
+  ],
+  "limits": "AI image geometry varies with time. Camera/scale are not calibrated. Chin depth, drop and shell thickness are provisional design choices, not recovered physical measurements."
+}
