@@ -68,7 +68,7 @@ for sector in range(96):
  rows.append({'sector':sector,'angle_deg':angle,'ring_base_min_gap':min(r),'support_base_min_gap':min(s),'C_ring_max_local_lift':max(.020-x for x in r),'C_support_base_max_local_lift':max(.002-x for x in s)})
 rows.sort(key=lambda r:r['angle_deg'])
 with (OUT/'sector-clearance.csv').open('w') as f:
- w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+ w=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator='\n');w.writeheader();w.writerows(rows)
 fig,axs=plt.subplots(2,1,figsize=(11,7),sharex=True,constrained_layout=True)
 x=[r['angle_deg'] for r in rows]
 for key,label,color in [('ring_base_min_gap','Current ring base','#d52f50'),('support_base_min_gap','Current support base','#bb7900')]:
