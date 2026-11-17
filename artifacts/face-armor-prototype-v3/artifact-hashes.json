@@ -1,0 +1,24 @@
+{
+  "sha256": {
+    "front-outline-overlay.png": "d6c045c503e91fbec3dde13ee745f59b3eb5e444d7d921fbb31dbf1c82a64647",
+    "front.png": "c9564237a1874dd0be6175835a64e334f0bd21681227b857fd44bb966929241f",
+    "mesh-edges-review.png": "5e891232cc1f4ea60c9101869ad0aba459c5bbfcf95cdadfc5d3c6e095f90824",
+    "oblique-right.png": "4c46a947a07443ea8e78c8f499f7b9323940ae0188367266662baa1b9ba194d7",
+    "protected-baseline.json": "4f75705ae545bb62d7726a6666b6459711e277618b1d5ac1a3e344a58e8fd7da",
+    "prototype02-vs03.png": "03a38fb9ac9cdb50a7ace6731217b83d9c2718df8eff9dd30246058496903ebd",
+    "reference-and-decisions.json": "fadd2abd5e577a2ac5d0a031d30be5952a78fc9cdb654e049ecd57289db4561f",
+    "review-validation.json": "bdb4b915f4047c7c2f98c196f44f84f4b9d9a47ff1d82adcebb476fd1c65de03",
+    "right.png": "051a606f2438c876488821edaf2a068b847478e00667dc9f7d6ea16d7cbd5962",
+    "three-view-review.png": "65a9544460dd9fdfd49ee0dfd00f2e45ea219bebb14c1acb4377360adbccbdc2",
+    "validation.json": "bf355b80e0eac795076c21c7ca640a6eefd67b03b54981d42788f56aa3e2e213",
+    "zard-face-armor-prototype-03.blend": "dcf86fd86029ed487ba38a200a9db0ef677ad2b2370565879ad42bbc23577d5c"
+  },
+  "reproduction_geometry_and_mounting_identical": true,
+  "reproduction_render_pixels_identical": true,
+  "tests": {
+    "passed": 36,
+    "failed": 0,
+    "skipped": 0
+  },
+  "mounting": "prototype02 interference retained unchanged; not manufacturing approved"
+}

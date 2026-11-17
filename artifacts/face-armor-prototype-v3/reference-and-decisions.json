@@ -1,0 +1,20 @@
+{
+  "priority_reference": "User-supplied inline annotated prototype02 board, 1800x700; front and true side take priority over oblique. Local original bytes unavailable; no fabricated hash.",
+  "interpretation": "Blue X marks old forward-projecting crown center. Red marks request flat upper/middle/lower facets, a central sagittal ridge and the existing frontal V outline.",
+  "fixed": "All CentralArmor X,Z coordinates, all seven blue attachment anchors, all noncentral objects, all materials and cameras.",
+  "chosen": "Move only F01 in Y from -0.02 to the fixed blue crown Y=0.553989589; split the upper quads into mirrored planar triangles. Mid/lower depths retained.",
+  "rejected_independent_depth_candidate": {
+    "candidate_depths": {
+      "F01": 0.553989589,
+      "BandC": -0.1,
+      "F03C": -0.6
+    },
+    "reason": "Changed original support footprint. Rejected before saving a candidate .blend.",
+    "support_changed_ray_samples": 245,
+    "maximum_sampled_gap_change": 0.006385326385498047,
+    "central_support_triangle_pairs_before": 15,
+    "central_support_triangle_pairs_candidate": 17,
+    "ring_samples_changed": 0
+  },
+  "limits": "Retained frontal crown height necessarily remains 0.10708046 above blue corners. New explicit upper diagonals alter facet shading without changing the frontal silhouette. No claim of exact pixel fitting to hand-drawn red lines. Existing prototype02 ring interference is retained."
+}
