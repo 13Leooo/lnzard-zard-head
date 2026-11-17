@@ -1,5 +1,7 @@
 # 顔面装甲 試作03 — CentralArmor上部の前方張出しを修正
 
+> 2026-11-17: ユーザーが試作03を顔面装甲の完成デザインとして承認。現在の固定条件は [承認記録](face-armor-approved-design.md) を参照。以下の「レビュー待ち」は制作時点の履歴。中央上端の尖りは意図したデザインとして維持する。
+
 基点: `feature/face-armor-prototype-v2` / `796edd7a1ec4468a56e5edc907c060554f1beed4`。試作02を入力として別の [試作03 Blenderファイル](../artifacts/face-armor-prototype-v3/zard-face-armor-prototype-03.blend)へ保存した。PR #3のブランチは更新せず、マージしない。制作後はユーザーレビューで停止する。
 
 ## 変更と正面の保護
