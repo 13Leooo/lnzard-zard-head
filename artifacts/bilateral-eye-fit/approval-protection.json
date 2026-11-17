@@ -1,0 +1,11 @@
+{
+  "candidate": "56854b69460bbf21d1ff97744c3548a5bff305dd8f0ba66c87bff7b4ecc175de",
+  "approved_face_armor_guard": "PASS",
+  "approved_right_eye_guard": "PASS",
+  "nonapproved_old_right_shape_rejected": true,
+  "approved_master_file_hashes_unchanged": true,
+  "face_armor_manifest_sha256": "d4d99c09b9f292b8097dcb31579b6666a7bc13a58ebe1bfdb9f4165380e8dcc6",
+  "right_eye_manifest_sha256": "f629b36659e09211cb794832cb6d5733fa53738405703cbb1c8d2c2c7cc15263",
+  "reproduction_geometry_identical": true,
+  "reproduction_five_render_pixels_identical": true
+}

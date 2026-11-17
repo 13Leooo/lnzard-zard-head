@@ -1,0 +1,21 @@
+{
+  "sha256": {
+    "approval-protection.json": "6d8dbe638495f0b3cdd1b8057d5de665a10f289e45b321d161d6f357d5e72c8d",
+    "build-proof.json": "93701ea920a4ce1bf4416b61f7c2ee2977a07ff3ffdc9c30025f089f7ed69f70",
+    "five-view-review.png": "69549954c7f5e73a1dd7a135e1030e5788caf95028bfc507d3a989e9c722dfee",
+    "front-balance.png": "fa4f91d868bfc9484fe4c4628e15cbcab8a7d7d1a3b082b318c49d5a1fbe0ef7",
+    "front-before-after.png": "75acfa41a711ad4968d81e02a3dfbd8565cbaa83ca60dcd947fda31b5155252d",
+    "front.png": "450c25e2e0d74cea3317d5cdbaf774ce997437dc40793aae1f5e2342638efcf0",
+    "left.png": "424c5e29be360e04e8b3de855fb4518a9622a1a75b8d8a89983f395db55e59da",
+    "oblique-left.png": "1bb78cbe87d93721112367ba5da8168246095d94c6153031bb0dc5908817555f",
+    "oblique-right.png": "22d8537f721d558d4c664148e436184cf5cd11fdd6bd1a7afc055c9932a5637f",
+    "protected-baseline.json": "cc2e9696ec053a2553ca5b4e92d20761ffbd178cb8f0486d5b65108b66cccc0e",
+    "right.png": "278b0b5bbc1e6abf212e55ccc53f42a9a8f49194d5dcd7ad5a94479c869d9dd5",
+    "validation.json": "fc2bfb3fbb4290fbfb171312781cd1737c7f7f7b64c66c0f47cffc4f5cdb42f6",
+    "zard-bilateral-eye-fit.blend": "56854b69460bbf21d1ff97744c3548a5bff305dd8f0ba66c87bff7b4ecc175de"
+  },
+  "reproduction_geometry_identical": true,
+  "reproduction_render_pixels_identical": true,
+  "approved_face_and_right_guards": "PASS",
+  "left_status": "trial pending user review"
+}

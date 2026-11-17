@@ -1,0 +1,381 @@
+{
+  "base_commit": "affae0d4720c45db0a69b709ac5fc80cdbf423dd",
+  "source_sha256": "6f3c29cac1dc78b1db80c523434a31afea8903a8b8aa8aebb7394c2d97c02a7e",
+  "prototype_sha256": "56854b69460bbf21d1ff97744c3548a5bff305dd8f0ba66c87bff7b4ecc175de",
+  "mirror_plane": "world X=0",
+  "symmetry": {
+    "RightWedgeArmor/LeftWedgeArmor": {
+      "vertices": 8,
+      "maximum_mirror_error": 0.0,
+      "faces_reversed_exactly": true,
+      "computed_normal_max_vector_error": 0.0,
+      "right_bbox_dimensions": [
+        1.7407419681549072,
+        3.426931142807007,
+        2.0329195261001587
+      ],
+      "left_bbox_dimensions": [
+        1.7407419681549072,
+        3.426931142807007,
+        2.0329195261001587
+      ],
+      "right_vertex_centroid": [
+        1.0821313112974167,
+        0.6446495242416859,
+        -0.11694263992831111
+      ],
+      "left_vertex_centroid": [
+        -1.0821313112974167,
+        0.6446495242416859,
+        -0.11694263992831111
+      ]
+    },
+    "EyeR_OuterRing/EyeL_OuterRing": {
+      "vertices": 1860,
+      "maximum_mirror_error": 0.0,
+      "faces_reversed_exactly": true,
+      "computed_normal_max_vector_error": 1.30876059798488e-05,
+      "right_bbox_dimensions": [
+        0.8037766814231873,
+        0.8106371611356735,
+        1.0896125435829163
+      ],
+      "left_bbox_dimensions": [
+        0.8037766814231873,
+        0.8106371611356735,
+        1.0896125435829163
+      ],
+      "right_vertex_centroid": [
+        1.1016200266538128,
+        0.22969282642808012,
+        -0.05364705408292432
+      ],
+      "left_vertex_centroid": [
+        -1.1016200266538128,
+        0.22969282642808012,
+        -0.05364705408292432
+      ]
+    },
+    "EyeR_AnnularSupport/EyeL_AnnularSupport": {
+      "vertices": 1890,
+      "maximum_mirror_error": 0.0,
+      "faces_reversed_exactly": true,
+      "computed_normal_max_vector_error": 1.2959736155103568e-05,
+      "right_bbox_dimensions": [
+        0.8257482051849365,
+        0.8328421264886856,
+        1.1239895224571228
+      ],
+      "left_bbox_dimensions": [
+        0.8257482051849365,
+        0.8328421264886856,
+        1.1239895224571228
+      ],
+      "right_vertex_centroid": [
+        1.0828634274068965,
+        0.24337840887604567,
+        -0.053274063085989344
+      ],
+      "left_vertex_centroid": [
+        -1.0828634274068965,
+        0.24337840887604567,
+        -0.053274063085989344
+      ]
+    }
+  },
+  "central_surface_reflection_invariant": true,
+  "front_balance": {
+    "EyeR_OuterRing/EyeL_OuterRing": {
+      "front_mirror_error_px": 2.9802322387695312e-05,
+      "right_bbox_pixels": [
+        650.0169634819031,
+        392.37910509109497,
+        824.7510194778442,
+        629.2513906955719
+      ],
+      "left_bbox_pixels": [
+        175.24896562099457,
+        392.37910509109497,
+        349.9830365180969,
+        629.2513906955719
+      ]
+    },
+    "EyeR_AnnularSupport/EyeL_AnnularSupport": {
+      "front_mirror_error_px": 2.9802322387695312e-05,
+      "right_bbox_pixels": [
+        644.2157030105591,
+        389.48631286621094,
+        823.7261772155762,
+        633.8318288326263
+      ],
+      "left_bbox_pixels": [
+        176.27379298210144,
+        389.48631286621094,
+        355.78426718711853,
+        633.8318288326263
+      ]
+    }
+  },
+  "bilateral_contact": {
+    "R": {
+      "epsilon_relative_units": 3e-06,
+      "parts": {
+        "EyeR_OuterRing": {
+          "vertices": 1860,
+          "polygons": 1860,
+          "triangles": 3720,
+          "boundary_or_nonmanifold_edges": 0,
+          "Euler": 0,
+          "signed_volume": 0.004475845921167389,
+          "minimum_triangle_area": 2.608962240777916e-07,
+          "control_ids_unique_and_complete": true,
+          "paired_column_offset_error": 9.387551383825645e-08,
+          "normal_thickness": 0.024999999999999998,
+          "continuous_affine_height_error_bound": 2.263971338178905e-07,
+          "UV_vertices_outside_owner_patch": 0,
+          "armor_ray_metrics": {
+            "sample_count": 26040,
+            "missing_rays": 0,
+            "min_signed_gap": 0.019999027252197266,
+            "max_signed_gap": 0.04500079154968262,
+            "over_penetration_epsilon": 0,
+            "over_positive_gap_epsilon": 26040
+          },
+          "raw_armor_triangle_contacts_or_intersections": 0,
+          "raw_pairs_by_hardware_region": {}
+        },
+        "EyeR_AnnularSupport": {
+          "vertices": 1890,
+          "polygons": 1890,
+          "triangles": 3780,
+          "boundary_or_nonmanifold_edges": 0,
+          "Euler": 0,
+          "signed_volume": 0.005444471234961493,
+          "minimum_triangle_area": 9.046770644346323e-09,
+          "control_ids_unique_and_complete": true,
+          "paired_column_offset_error": 9.08889839458566e-08,
+          "normal_thickness": 0.02,
+          "continuous_affine_height_error_bound": 2.0001327882823716e-07,
+          "UV_vertices_outside_owner_patch": 0,
+          "armor_ray_metrics": {
+            "sample_count": 26460,
+            "missing_rays": 0,
+            "min_signed_gap": -7.152557373046875e-07,
+            "max_signed_gap": 0.020000457763671875,
+            "over_penetration_epsilon": 0,
+            "over_positive_gap_epsilon": 13848
+          },
+          "raw_armor_triangle_contacts_or_intersections": 1046,
+          "raw_pairs_by_hardware_region": {
+            "wall": 193,
+            "base": 853
+          }
+        }
+      },
+      "contact": {
+        "support_base_to_armor": {
+          "sample_count": 11788,
+          "missing_rays": 0,
+          "min_signed_gap": -7.152557373046875e-07,
+          "max_signed_gap": 7.152557373046875e-07,
+          "over_penetration_epsilon": 0,
+          "over_positive_gap_epsilon": 0
+        },
+        "ring_base_to_support_top": {
+          "sample_count": 11592,
+          "missing_rays": 0,
+          "min_signed_gap": -9.5367431640625e-07,
+          "max_signed_gap": 4.76837158203125e-07,
+          "over_penetration_epsilon": 0,
+          "over_positive_gap_epsilon": 0
+        },
+        "continuous_ring_support": {
+          "projected_ring_base_area": 0.17903392742516436,
+          "covered_area": 0.1790339274164443,
+          "coverage_fraction": 0.9999999999512938,
+          "overlap_cells": 7548,
+          "max_triangle_area_coverage_error": 1.3993112224497395e-12,
+          "continuous_signed_gap_min": -1.59226916540689e-07,
+          "continuous_signed_gap_max": 1.7151182252206354e-07,
+          "method": "actual saved loop triangles; convex overlap coverage; affine plane-gap extrema at all intersection vertices"
+        },
+        "raw_ring_support_surface_contact_pairs": 2848,
+        "raw_ring_support_pairs_by_region": {
+          "wall/top": 401,
+          "base/top": 2447
+        }
+      },
+      "reference_frame_dimensions": {
+        "normal": [
+          0.6977829337120056,
+          -0.6957780122756958,
+          0.17027007043361664
+        ],
+        "u": [
+          0.7060887813568115,
+          0.7081233859062195,
+          0.0
+        ],
+        "v": [
+          -0.12057221680879593,
+          0.12022578716278076,
+          0.985397458076477
+        ],
+        "reference_yaw_degrees": 45.08243159915538,
+        "reference_elevation_degrees": 9.80352188816812,
+        "dimensions": {
+          "EyeR_OuterRing": {
+            "in_plane_u_span": 1.1015164852142334,
+            "in_plane_v_span": 1.1009705774486065,
+            "normal_thickness_min": 0.024999917950481176,
+            "normal_thickness_max": 0.02500005380716175
+          },
+          "EyeR_AnnularSupport": {
+            "in_plane_u_span": 1.137181930243969,
+            "in_plane_v_span": 1.1366183385252953,
+            "normal_thickness_min": 0.019999932614155114,
+            "normal_thickness_max": 0.020000071672257036
+          }
+        }
+      }
+    },
+    "L": {
+      "epsilon_relative_units": 3e-06,
+      "parts": {
+        "EyeL_OuterRing": {
+          "vertices": 1860,
+          "polygons": 1860,
+          "triangles": 3720,
+          "boundary_or_nonmanifold_edges": 0,
+          "Euler": 0,
+          "signed_volume": 0.004475845900793977,
+          "minimum_triangle_area": 2.608962240777916e-07,
+          "control_ids_unique_and_complete": true,
+          "paired_column_offset_error": 9.387551383825645e-08,
+          "normal_thickness": 0.024999999999999998,
+          "continuous_affine_height_error_bound": 2.263971338178905e-07,
+          "UV_vertices_outside_owner_patch": 0,
+          "armor_ray_metrics": {
+            "sample_count": 26040,
+            "missing_rays": 0,
+            "min_signed_gap": 0.019999265670776367,
+            "max_signed_gap": 0.045000553131103516,
+            "over_penetration_epsilon": 0,
+            "over_positive_gap_epsilon": 26040
+          },
+          "raw_armor_triangle_contacts_or_intersections": 0,
+          "raw_pairs_by_hardware_region": {}
+        },
+        "EyeL_AnnularSupport": {
+          "vertices": 1890,
+          "polygons": 1890,
+          "triangles": 3780,
+          "boundary_or_nonmanifold_edges": 0,
+          "Euler": 0,
+          "signed_volume": 0.00544447122596629,
+          "minimum_triangle_area": 9.046770644346323e-09,
+          "control_ids_unique_and_complete": true,
+          "paired_column_offset_error": 9.08889839458566e-08,
+          "normal_thickness": 0.02,
+          "continuous_affine_height_error_bound": 2.0001327882823716e-07,
+          "UV_vertices_outside_owner_patch": 0,
+          "armor_ray_metrics": {
+            "sample_count": 26460,
+            "missing_rays": 0,
+            "min_signed_gap": -9.5367431640625e-07,
+            "max_signed_gap": 0.020000457763671875,
+            "over_penetration_epsilon": 0,
+            "over_positive_gap_epsilon": 13848
+          },
+          "raw_armor_triangle_contacts_or_intersections": 904,
+          "raw_pairs_by_hardware_region": {
+            "wall": 162,
+            "base": 742
+          }
+        }
+      },
+      "contact": {
+        "support_base_to_armor": {
+          "sample_count": 11788,
+          "missing_rays": 0,
+          "min_signed_gap": -9.5367431640625e-07,
+          "max_signed_gap": 7.152557373046875e-07,
+          "over_penetration_epsilon": 0,
+          "over_positive_gap_epsilon": 0
+        },
+        "ring_base_to_support_top": {
+          "sample_count": 11592,
+          "missing_rays": 0,
+          "min_signed_gap": -9.5367431640625e-07,
+          "max_signed_gap": 4.76837158203125e-07,
+          "over_penetration_epsilon": 0,
+          "over_positive_gap_epsilon": 0
+        },
+        "continuous_ring_support": {
+          "projected_ring_base_area": 0.1790339274251644,
+          "covered_area": 0.1790339274191009,
+          "coverage_fraction": 0.9999999999661321,
+          "overlap_cells": 7584,
+          "max_triangle_area_coverage_error": 5.8519855627992e-13,
+          "continuous_signed_gap_min": -1.5922572382809363e-07,
+          "continuous_signed_gap_max": 1.7268965668559844e-07,
+          "method": "actual saved loop triangles; convex overlap coverage; affine plane-gap extrema at all intersection vertices"
+        },
+        "raw_ring_support_surface_contact_pairs": 2873,
+        "raw_ring_support_pairs_by_region": {
+          "wall/top": 410,
+          "base/top": 2463
+        }
+      },
+      "reference_frame_dimensions": {
+        "normal": [
+          -0.6977829337120056,
+          -0.6957780122756958,
+          0.17027007043361664
+        ],
+        "u": [
+          -0.7060887813568115,
+          0.7081233859062195,
+          0.0
+        ],
+        "v": [
+          0.12057221680879593,
+          0.12022578716278076,
+          0.985397458076477
+        ],
+        "reference_yaw_degrees": -45.08243159915538,
+        "reference_elevation_degrees": 9.80352188816812,
+        "dimensions": {
+          "EyeL_OuterRing": {
+            "in_plane_u_span": 1.1015164852142334,
+            "in_plane_v_span": 1.1009705774486065,
+            "normal_thickness_min": 0.024999917950481176,
+            "normal_thickness_max": 0.02500005380716175
+          },
+          "EyeL_AnnularSupport": {
+            "in_plane_u_span": 1.137181930243969,
+            "in_plane_v_span": 1.1366183385252953,
+            "normal_thickness_min": 0.019999932614155114,
+            "normal_thickness_max": 0.020000071672257036
+          }
+        }
+      }
+    }
+  },
+  "cross_side_contact_pairs": {
+    "EyeR_OuterRing/EyeL_OuterRing": 0,
+    "EyeR_OuterRing/EyeL_AnnularSupport": 0,
+    "EyeR_AnnularSupport/EyeL_OuterRing": 0,
+    "EyeR_AnnularSupport/EyeL_AnnularSupport": 0
+  },
+  "right_approval_guard": "PASS",
+  "unchanged_baseline_files": 593,
+  "intentional_document_updates": {
+    "AGENTS.md": {
+      "old_sha256": "b1ed9241c7b15a1c9251e1f1744b3505987bfb9ff75c441c775ac76d490d4005",
+      "new_sha256": "3ffd76148fb9cd84687963c630c74788754e9b4cc5f9e766856e5f7e36b5a877",
+      "reason": "Add current right-eye approval and preserve left-trial review status"
+    }
+  },
+  "status": "left mirror trial; approved right and armor fixed; geometric contact verified within 3e-6 relative units; fastening/strength/tolerances unverified"
+}
