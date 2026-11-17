@@ -1,0 +1,25 @@
+{
+  "sha256": {
+    "approval-protection.json": "3d966cc7a7de8f1479e045bcef729fa264b1e3392205540c89905a35181102c6",
+    "build-proof.json": "2dc22ac81093509bac32e1f55e3b080ed92ff9273ea7f1dd4c2025e117899fb8",
+    "chin-real-edges.png": "0e3a0cf70e687ab4ebcdf1dc494f151c9d99df3cc418fa73b556801f27562d2f",
+    "front.png": "b16da120f5a0675b9a419b0cb713f7abfeb0518f9dd4139746d75efd30171b2f",
+    "mouth-detail.png": "e0eb26d48b5806030588c3929eb1f2d6c845c52a59e566e02ac295abb60bfd41",
+    "oblique-right.png": "4d074959ce6f135dc42487375f106d86d2b3247b48270d13fb4b425ab1734d83",
+    "part-ChinArmor02.png": "b3ccdccc62284cd62c0b687ed7a7d8d28d863f5362aa0b08bb15f598334fcbfd",
+    "part-MouthFrame02.png": "0459b35749b69746c3cc419bd4b493b8a926c8d67b40a14498f2865b665e58b8",
+    "part-MouthMesh02.png": "58f922b3ad38568be20a80c316299cb4eca08b59c8e9dcd9083b5e7bd8da5515",
+    "part-composition.png": "d1123f22f6c5cbaa6c8f08e0ab8b45edf1aee44f327bc1b12cbaa99351172cbf",
+    "protected-baseline.json": "b33921c96b5891bf8f78d95aa4c2d5ac4a1ac6e890794272abe0cde32af3d039",
+    "reference-interpretation.json": "49f73ade3121d26facc544b0391a521c21d961ccb4af8a0f859b7ea3fbecd31a",
+    "right.png": "f9b22e1b9614126684ed3c4ec87925ac7b410bf03d4706860d2bfc242b1472d5",
+    "three-view-review.png": "bf7221246785e52a03156608f1b56d76a206995cee3c689826e129bbc213f65e",
+    "validation.json": "989122cb0f1b67ab3ab79f7f670147dffe804810fdf9b94b88967c5363231a0e",
+    "zard-mouth-jaw-prototype-02.blend": "09c87d08577db7f90f173aa64d9728bb6567ffd8f5ceffb7cdd071978a922b51"
+  },
+  "reproduction_geometry_identical": true,
+  "reproduction_six_render_pixels_identical": true,
+  "approved_seven_guard": "PASS",
+  "baseline_files_unchanged": 640,
+  "status": "mouth/frame/chin prototype02 pending user review"
+}

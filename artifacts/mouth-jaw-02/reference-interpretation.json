@@ -1,0 +1,63 @@
+{
+  "priority": "Four user-supplied inline redline images in the current request; all red lines mean physical contour/creases, not decoration or LEDs.",
+  "local_reference_bytes": "Not supplied as local file pointers; no fabricated source-image hashes or pixel-fit measurements.",
+  "images": [
+    {
+      "ordinal": 1,
+      "role": "true/near-side",
+      "interpreted_features": [
+        "deep lower jaw from mouth V to posterior underside",
+        "large M-U-K side facet",
+        "small U-R-K rear triangle",
+        "M-J-K lower fold"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "role": "oblique",
+      "interpreted_features": [
+        "junction U-K between large side and small rear facet",
+        "low fold M-K and a separate lower-center point"
+      ]
+    },
+    {
+      "ordinal": 3,
+      "role": "front",
+      "interpreted_features": [
+        "symmetric mesh V with perimeter frame",
+        "M-J central vertical ridge",
+        "left/right M-K-J lower triangles",
+        "K-J outer lower contour"
+      ]
+    },
+    {
+      "ordinal": 4,
+      "role": "oblique",
+      "interpreted_features": [
+        "depth separation of M,K,U,R",
+        "main side and smaller rear triangular facet"
+      ]
+    }
+  ],
+  "actual_mesh_mapping": {
+    "M": "ChinArmor02 vertex0: mouth lower V on the BACK edge of the frame",
+    "U_R": "vertex5: underside-side corner",
+    "K_R": "vertex6: lower side fold",
+    "R_R": "vertex7: rear connection near the frozen S04-S03 lower edge",
+    "J": "vertex4: central lower tip",
+    "back_closure": "vertex8: hidden simple closure, not a decorative part or a reconstruction of an unseen physical interior"
+  },
+  "adaptation_to_frozen_geometry": {
+    "rear_connection_fraction": 0.45,
+    "boundary_clearance_design_offset": 0.02,
+    "frame_back_edge_joint_offset_Y": 0.018
+  },
+  "resolved_initial_interference": {
+    "initial_issue": "Frame back near both rear corners crossed the jaw",
+    "correction": "Move jaw upper M/U join to the actual frame back edge (+0.018 Y), no alteration of the approved seven",
+    "final_unexpected_interference": 0,
+    "initial_unexpected_point_records_count": 40,
+    "records_may_repeat_the_same_spatial_contact": true
+  },
+  "limits": "Uncalibrated images; interpret common structure and redline topology rather than claim exact multi-image pixel fitting. Side/front differences in the references are not corrected by changing frozen upper parts."
+}

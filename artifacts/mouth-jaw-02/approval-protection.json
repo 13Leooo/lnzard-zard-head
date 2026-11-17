@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "candidate": "/workspace/lnzard-zard-head/artifacts/mouth-jaw-02/zard-mouth-jaw-prototype-02.blend",
+  "candidate_sha256": "09c87d08577db7f90f173aa64d9728bb6567ffd8f5ceffb7cdd071978a922b51",
+  "parts": {
+    "CentralArmor": {
+      "status": "PASS",
+      "geometry_sha256": "c78bef0383a6c456f4f73312fa0cb1aa98c9e1918b788f9dcae327574e6bf4dd",
+      "vertices": 10,
+      "faces": 8
+    },
+    "RightWedgeArmor": {
+      "status": "PASS",
+      "geometry_sha256": "9b45f54a60157a387449b72b047f9a3789aab6dea9beea555398ab21e288f96b",
+      "vertices": 8,
+      "faces": 5
+    },
+    "LeftWedgeArmor": {
+      "status": "PASS",
+      "geometry_sha256": "c6473aeb5f3b72f9a600202ef6608ff0c2eea4b12804d6adbea95cf802925296",
+      "vertices": 8,
+      "faces": 5
+    },
+    "EyeR_OuterRing": {
+      "status": "PASS",
+      "geometry_sha256": "5ea67d512c746707702eb68e254023e9933883ac03f13863b6214d9fd488e470",
+      "vertices": 1860,
+      "faces": 1860
+    },
+    "EyeR_AnnularSupport": {
+      "status": "PASS",
+      "geometry_sha256": "4a9d3a94b08df7030e4f028e0a1253618b88a9672186c9448eac7c36efbaa7dd",
+      "vertices": 1890,
+      "faces": 1890
+    },
+    "EyeL_OuterRing": {
+      "status": "PASS",
+      "geometry_sha256": "9119f66db77a1dd137f68bdb1792fc24497b57d5194a43f51d52d87c172f0934",
+      "vertices": 1860,
+      "faces": 1860
+    },
+    "EyeL_AnnularSupport": {
+      "status": "PASS",
+      "geometry_sha256": "5417e5042b511430271c6c3c8ac55ab1e01d5a941fafd2c52613694a81d219b1",
+      "vertices": 1890,
+      "faces": 1890
+    }
+  },
+  "immutable_files_verified": [
+    "artifacts/bilateral-eye-fit/zard-bilateral-eye-fit.blend",
+    "artifacts/face-armor-prototype-v3/zard-face-armor-prototype-03.blend",
+    "artifacts/right-eye-fit-prototype-c/zard-right-eye-fit-prototype-c.blend",
+    "design/approved/face-armor-prototype-03.json",
+    "design/approved/right-eye-fit-c.json",
+    "docs/face-armor-approved-design.md",
+    "docs/right-eye-approved-design.md"
+  ],
+  "legacy_face_and_right_hashes_match": true,
+  "mode": "read-only; no blend save or geometry edits",
+  "unverified": [
+    "physical fastening",
+    "strength",
+    "manufacturing tolerances",
+    "absolute dimensions"
+  ]
+}
