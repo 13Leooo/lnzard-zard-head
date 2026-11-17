@@ -1,0 +1,14 @@
+{
+  "sha256": {
+    "analysis.json": "fdc7bc268872f050799531255104b7e5b42c02f2d23e367db6fe8c13486e518e",
+    "interference-three-view.png": "9a50070f3d135ad6ed4724804a8ada56230eb53cd82a1d7c330f5174e2e475fe",
+    "penetrating-vertices.json": "0366bfc4ebf9428354d1680a802a19a3e5fe62356dba2900009442bacbe75307",
+    "proposal-comparison-three-view.png": "307057cd029272a851d95a215c16160aa98cda956b9d472f83b7e13040f6886e",
+    "protected-baseline.json": "855303f0561b4319f9447709aefec7519a423b447d55855fe126ef0f43e74ee8",
+    "ring-detail-three-view.png": "e1acc80b57b9f585e0d2cfb3c7a91ccf05c5e75b7c555a4ca36aec2db3e44672",
+    "sector-clearance.csv": "07cb7065572a896dc59143d5d70153b44529c00b98efaad2257770617366a196",
+    "sector-clearance.png": "961311793da9f2b728b44cb9d3aa1f290d994b2c39054bae6eff90c41f190fe9"
+  },
+  "verification": "baseline matches approved prototype03 measurements; C numerical armor intersections zero; C0 seating fails; no blend output; images decoded",
+  "mode": "analysis only"
+}
