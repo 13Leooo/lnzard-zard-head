@@ -1,0 +1,51 @@
+{
+  "videos": [
+    {
+      "filename": "7210.mp4",
+      "sha256": "1bf75d514904c72dacf93b61adf973d1bbf90bafa809a46833d3c8e139a460a6",
+      "bytes": 6589438,
+      "duration_seconds": 10.026667
+    },
+    {
+      "filename": "7209.mp4",
+      "sha256": "c555dd7e0b90179a68fc1a3cb791b5bf2d7adbb1570f384531fa490d8db90de6",
+      "bytes": 8592545,
+      "duration_seconds": 10.026667
+    }
+  ],
+  "frame_display": [
+    {
+      "filename": "7210-frame.png",
+      "crop_pixels": [
+        170,
+        300,
+        570,
+        650
+      ],
+      "label": "7210.mp4 / 0.6 s / front"
+    },
+    {
+      "filename": "7209-frame.png",
+      "crop_pixels": [
+        210,
+        300,
+        500,
+        570
+      ],
+      "label": "7209.mp4 / 0.0 s / oblique"
+    },
+    {
+      "filename": "7209-side-frame.png",
+      "crop_pixels": [
+        210,
+        300,
+        500,
+        610
+      ],
+      "label": "7209.mp4 / 2.0 s / side"
+    }
+  ],
+  "redline_image": "Inline user-supplied 1368x1824 composite: red lines interpreted as geometric silhouette/crease constraints. Original bytes not available as a local file; no invented hash or pixel-fit claim. Text within image is context, not task instructions.",
+  "interpretation": "Forehead upper panel, central V fold and tip, bent temple ridge linking crown to cheek, near-horizontal rear side fold. Bilateral symmetry imposed. AI frames vary and handedness is uncertain.",
+  "scope": "Visual relative-unit prototype; no added spikes, eyes, mouth, rear-head, fasteners, LEDs, thickness or manufacturing joints."
+}
