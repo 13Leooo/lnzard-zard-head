@@ -1,0 +1,42 @@
+{
+  "source": "current user inline annotated side image",
+  "original_bitmap_available_locally": false,
+  "manual_pixel_coordinates_approximate": {
+    "M": [
+      191,
+      477
+    ],
+    "U": [
+      355,
+      330
+    ],
+    "K": [
+      317,
+      462
+    ],
+    "R": [
+      512,
+      311
+    ],
+    "D": [
+      342,
+      461
+    ]
+  },
+  "red_paths": [
+    [
+      "M",
+      "U",
+      "R",
+      "D",
+      "K",
+      "M"
+    ],
+    [
+      "U",
+      "K"
+    ]
+  ],
+  "comparison": "independent schematic; no calibrated registration",
+  "fixed_front_priority": true
+}

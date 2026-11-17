@@ -1,0 +1,18 @@
+{
+  "sha256": {
+    "approval-protection.json": "e0c5b904092a7e5a7c2101f7d5cbceae4d55a861d88c449f313aea199021e07e",
+    "before-after.png": "0c93fda5e10a0edacb925c93458511066ecb6f0f5784b2a52f895b060fa4fc80",
+    "build-proof.json": "cc36534c88c90506a227afdd213ee6e6a562b19347b672a013a9f014c1029fe3",
+    "front.png": "619670507068afee7e8240f21e3b963e3af0092087ecc755acd477356def442a",
+    "mesh-edges.png": "bb1e8f0c5d155b18a4bac4f57a4c4990ffa8982884923845d6cf68ca725110f8",
+    "oblique-right.png": "05310f410976c8967a2317f03f3a6ca32a0f0a1544a306b003ddd747509dd3ea",
+    "protected-baseline.json": "7c9d9ba28b3a344c44bf411813d653ab5923c4391039dd796797b3b4bcfcec87",
+    "reference-interpretation.json": "7f2497c0e1b195f305820156c10fd93f69d211952f20ecc133ef1673444733f6",
+    "right.png": "b0083f2b90ec998d85c78476be3f0c11da68e3a58011223693b9dedc4d24321b",
+    "side-reference-comparison.png": "199fd2c2a065442f51f925765b6da95ee96728a7705ca750d4191a32166c85b8",
+    "three-view.png": "a212fa06bb714d190e53c6e247671c7aa2763c21c18cfb2c8285692ac36b1c7e",
+    "validation.json": "64ada668058049de1aebcfd8f693b6bd9f3903c81a81a340bc231e08d3da8bf7",
+    "zard-mouth-jaw-prototype-03.blend": "85bf3ee023d3e389348158ea3beb18fc6fb401a1b977811ce0322f70fc018e2f"
+  },
+  "repeat_render_pixels_identical": true
+}
