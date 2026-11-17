@@ -1,0 +1,21 @@
+{
+  "sha256": {
+    "before-after-three-view.png": "60928ad26dfc9dfad0532edfc28ec53937f4f09004c577cfab4b276257d98092",
+    "build-proof.json": "58f0e157de2aa46913006dc732135ded06516e286743aaaa2ac1c3121d47c8a2",
+    "contact-footprint.png": "ada9abd1c6d21c7cc32cb766302548f4d616c8e6da4eb5a725dda5508063fbd9",
+    "contact-layer-schematic.png": "2af1db28bd2c84c5fecf8cf1d6a1212f7abe7f8ed970cb8f73f1c6822471c114",
+    "front.png": "b38b06c0e0fa4fc8353bb1f4534b16e7a2db864fe0b79ce59d2aa315bff74b71",
+    "oblique-right.png": "302c5840f405b074a208053ae8decf807387292bea820d174c795db669c9eb1e",
+    "protected-baseline.json": "b4eeee108ce57f3caacd4e8f295455a04349746693fbf83a1d308a532408bcd2",
+    "right.png": "92be181dc14f017e7d9dfaaeffb7f407b506ed63757454d7e0dccf548be2b73b",
+    "ring-detail-before-after.png": "9677173c455abe78da6574def362703c75cd03582282dbc9d09c3ab3a61023d7",
+    "three-view-review.png": "f2f57bf7f1f067bcf457e7fa3ae0bf0e59a9978f045443bb1807c777b6ed5ebd",
+    "validation.json": "f8712a9b74b9ed22a8b9551e3b6a9b267dec380e8925fbe2efad9877b5d69cec",
+    "zard-right-eye-fit-prototype-c.blend": "6f3c29cac1dc78b1db80c523434a31afea8903a8b8aa8aebb7394c2d97c02a7e"
+  },
+  "reproduction_geometry_identical": true,
+  "reproduction_render_pixels_identical": true,
+  "approved_armor_guard": "PASS",
+  "baseline_files_byte_identical": 576,
+  "verification": "saved mesh closure, affine contact coverage, seat and mating rays, existing armor protection; numeric epsilon 3e-6 relative units"
+}

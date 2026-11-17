@@ -1,0 +1,2311 @@
+{
+  "base_commit": "4ec71aa402906dcec73342103ae6c6055fd25719",
+  "count": 576,
+  "all_bytes_unchanged": true,
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "cccf4ae5eb50451e18d6e5777f490c8b5b2e0c4859cc494b68fabb748d30a0be"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "b1ed9241c7b15a1c9251e1f1744b3505987bfb9ff75c441c775ac76d490d4005"
+    },
+    {
+      "path": "README.md",
+      "sha256": "39c3670f03a68f1287d8c5ac48e0ab5e6634a9f8c3ac84507f62996f89f55aba"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v2/artifact-hashes.json",
+      "sha256": "612e90c5751fb818b751bedf241a5aec58133af6fa6a2b0425a59a96b475e7ca"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v2/before-after-review.png",
+      "sha256": "9c0470199ca1eb1847e36b372fd098fe7825acca5f2f5d1db64bc94f358601af"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v2/front.png",
+      "sha256": "1a0f7beeb424589b5f4ecbdd9dc8d1e5a7efa90067d87f1f18a504d4fa6aac0e"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v2/mesh-edges-review.png",
+      "sha256": "fb18e386e50a592d6b7ab09b37452d85311697d733345265cdc156acdada4c9a"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v2/oblique-right.png",
+      "sha256": "b2da357331f2480289512b4113dd96d537ca66d8762669610801255893ec956b"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v2/protected-baseline.json",
+      "sha256": "f69bba688a47528bcf7358e9a25804a03b7de041da80a2bf4971b99aa08c5efb"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v2/reference-provenance.json",
+      "sha256": "b572ede10653fa3aca9305816c780b0f9e6053eb6a9608efe4471580e4c45898"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v2/review-validation.json",
+      "sha256": "ce78860e667aa340b09858000b5e382fa2e3ebcc77d36cb050f5ac8357fede94"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v2/right.png",
+      "sha256": "03273773002669d34042bf4232304ad18ee76ba05b8a492537f048814f110483"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v2/three-view-review.png",
+      "sha256": "080714f3c83c0430fe2147995ec05f9f41415d481d11da6a9b52b1f199fec0fd"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v2/validation.json",
+      "sha256": "ae81708a4fa61dc02a3b78c0b6d98745840dc406be27b7a43b4f19ceae16f080"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v2/video-reference-frames.png",
+      "sha256": "ebb2ff595b0e3a4be71cecf0f0482ab163b0766b36aa3a5a2a730b1172f431c7"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v2/zard-face-armor-prototype-02.blend",
+      "sha256": "dfbad06e3f3f704c6b16f1b1b0f23a7f0bc178632e5f8ed0396f4127f6e871e9"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v3/artifact-hashes.json",
+      "sha256": "e51f112a29591ab37c6d3f6eb06526b130744e9bc01b1cb0d67076281b209390"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v3/front-outline-overlay.png",
+      "sha256": "d6c045c503e91fbec3dde13ee745f59b3eb5e444d7d921fbb31dbf1c82a64647"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v3/front.png",
+      "sha256": "c9564237a1874dd0be6175835a64e334f0bd21681227b857fd44bb966929241f"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v3/mesh-edges-review.png",
+      "sha256": "5e891232cc1f4ea60c9101869ad0aba459c5bbfcf95cdadfc5d3c6e095f90824"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v3/oblique-right.png",
+      "sha256": "4c46a947a07443ea8e78c8f499f7b9323940ae0188367266662baa1b9ba194d7"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v3/protected-baseline.json",
+      "sha256": "4f75705ae545bb62d7726a6666b6459711e277618b1d5ac1a3e344a58e8fd7da"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v3/prototype02-vs03.png",
+      "sha256": "03a38fb9ac9cdb50a7ace6731217b83d9c2718df8eff9dd30246058496903ebd"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v3/reference-and-decisions.json",
+      "sha256": "fadd2abd5e577a2ac5d0a031d30be5952a78fc9cdb654e049ecd57289db4561f"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v3/review-validation.json",
+      "sha256": "bdb4b915f4047c7c2f98c196f44f84f4b9d9a47ff1d82adcebb476fd1c65de03"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v3/right.png",
+      "sha256": "051a606f2438c876488821edaf2a068b847478e00667dc9f7d6ea16d7cbd5962"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v3/three-view-review.png",
+      "sha256": "65a9544460dd9fdfd49ee0dfd00f2e45ea219bebb14c1acb4377360adbccbdc2"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v3/validation.json",
+      "sha256": "bf355b80e0eac795076c21c7ca640a6eefd67b03b54981d42788f56aa3e2e213"
+    },
+    {
+      "path": "artifacts/face-armor-prototype-v3/zard-face-armor-prototype-03.blend",
+      "sha256": "dcf86fd86029ed487ba38a200a9db0ef677ad2b2370565879ad42bbc23577d5c"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/artifact-hashes.json",
+      "sha256": "a48d32054cd8b82dbe6200e2b1fa4eab42980fecee56e064d0d0bc4b7b942526"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/before-front.png",
+      "sha256": "07f87adb88dd9ecbbd5355946239099853f47fc2f7b2622dfe4dd860e6e9e39e"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/before-left.png",
+      "sha256": "a828eea62dd670479d868d09d96b62ba064a20587ae828d8376295cde0e1261a"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/before-oblique-left.png",
+      "sha256": "aa53dcc06c03b8055ad0303b2f95fe8227030f9caaf6ad45d6e034a954ddd6ce"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/before-oblique.png",
+      "sha256": "3d46a1f3053519d03ebaf2dc8db960d25f2f05e9f9456f1447f69d091b8c5d4c"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/before-rear.png",
+      "sha256": "588855c6607eb7959cd8eb602c2cf69698d8aee180886f6c1c7f4b2a9249a4cf"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/before-right.png",
+      "sha256": "545b1cf448fbf4da6cc444092e5bc5203cfc6be8fd580b793a4839d4152d82dd"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/before-top.png",
+      "sha256": "c6001e9742d17195375c0d4bc7fe5e02357cdcb2f4120e0c4a84659c1f695e0b"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/before-trial-front.png",
+      "sha256": "b9d6e5cc8bd9ee8e6c83e1692a964bcf363983a31a3ecc54580ae2dea79c6918"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/before-trial-oblique.png",
+      "sha256": "f50999855b0df3de424838d72225e8928c72e49870d3fcaf5daf008622dbb4d1"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/before-trial-overview.png",
+      "sha256": "691ce7eace40efa7b1c19c5511e027b3169279c88e7305f921b2d91c935458fb"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/before-trial-side.png",
+      "sha256": "73f437111db04939f4498913fc519670558ba3148cbf851d7ecd9488aecf7702"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/boundary-detail.png",
+      "sha256": "d466022d7cfc1547e0ec6d71fe885c168fc440a5d70163813f9d5e827fac8d60"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/build-report.json",
+      "sha256": "45a47b7b3d38f32022c128f3bdfde0c5ddaa52c6fce312a3f98dedadd37a5ef4"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/parameters.json",
+      "sha256": "6befccdb11c0b3399d3844f3f9e5bb31bdd40a3489f4cb95897b2b8ee71d904e"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/trial-front.png",
+      "sha256": "dcdf492c6d1dfc5468bb87f3c569fa8cd96c6b4c9a9e134cf6e8d12fa0b0e038"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/trial-left.png",
+      "sha256": "7b551301043a956bef06603431412bdd65145002ac7ed616bad4028fc6054586"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/trial-oblique-left.png",
+      "sha256": "9023a234074f4e8cfe9520e794f5e4bce69682198b8188e3e8d43c19374f71fe"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/trial-oblique.png",
+      "sha256": "07e1318f4a84cb2d61c91f9738b7e72780db5817e3893f212474906e527ba242"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/trial-overview.png",
+      "sha256": "d6387447919a579b9bfeb142dc826765e081cdc110a17b3e4736d03f47a1c1c6"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/trial-rear.png",
+      "sha256": "6edbf39b9b6e7ae017d9088ba0d4a662c3713c46fe1c676c3f4aef3edb815eca"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/trial-right.png",
+      "sha256": "173fa2b986dbbd16f8be8fde411ac7a55963e719fe40a83be4e715489077dd00"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/trial-top.png",
+      "sha256": "e84bfb2d599af756d6867325af18dc013ddf7f196e0a3845318eed99cd0707d8"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/validation.json",
+      "sha256": "98ffa920f0a5c6bea633f90689d7ceddac9add38cb0eef563c96034aba10de0a"
+    },
+    {
+      "path": "artifacts/integrated-helmet-trial/zard-integrated-helmet-trial.blend",
+      "sha256": "130a4fba22f42f462e7b98621c8ababbab726d7b39aedf23df33aa47867fa167"
+    },
+    {
+      "path": "artifacts/phase2/artifact-hashes.json",
+      "sha256": "6910d84f9666a43cd170556d09a73d5ba7be4d06338d4e92e20f9b1f2c0e3db6"
+    },
+    {
+      "path": "artifacts/phase2/comparison.png",
+      "sha256": "e17dfdeae958272573412ee66fde7764399818207398688d5711460d35455dc7"
+    },
+    {
+      "path": "artifacts/phase2/front-render.png",
+      "sha256": "3bb6ca14b76d29cf96501adf93a3da415dde50e54f10310fb65ea18c9701883d"
+    },
+    {
+      "path": "artifacts/phase2/overlay.png",
+      "sha256": "08f59e658ca5bc9ef15314fe702e81693275acf4ba0c9b6b9833501dbc0c8018"
+    },
+    {
+      "path": "artifacts/phase2/projection-check.json",
+      "sha256": "e633ce3fd466ef5fc1a913efca079392075b7c26fe591305e80a7f5d94dfb6c8"
+    },
+    {
+      "path": "artifacts/phase2/source-annotations.png",
+      "sha256": "b87c84d23587487732566ab34ece649a396300ed7546dd5b37d0375044809b3f"
+    },
+    {
+      "path": "artifacts/phase2/symmetry-check.json",
+      "sha256": "95c6cbb30ce8b853f27e6ec149b89f10f65cc12b74b63860b3de8f733b1da1eb"
+    },
+    {
+      "path": "artifacts/phase2/zard-front-initial.blend",
+      "sha256": "1c2f73179cecf41df10879821fdd0ab14791b6509aeb4a7864aa706051b32d70"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/after-front.png",
+      "sha256": "e8ffd43e0c13acb0399aa4932ba438d9312362fef07272fdd0f3079f33fb0f43"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/after-left.png",
+      "sha256": "bfbc5cafdf072f8157e50ebe44d04952dcdff56524ab80f8c5c0cb014556bc11"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/after-oblique.png",
+      "sha256": "762a039111275a79dd2fc7cc11fd9920213cfd44249ee3e8e6f659c48311725e"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/after-rear.png",
+      "sha256": "82bdcbfd913a53e9dc490457ec3f81e5781c200c5a22572543768579d03d351d"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/after-right.png",
+      "sha256": "aa88a28b3344cd895ddb32d3b48c9f0a1c24185289a2367562fbfcaf02c0b288"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/after-views.png",
+      "sha256": "c710e04b4c8afd34f339df4efb826235997c8622692847925a94bf7cd331adea"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/artifact-hashes.json",
+      "sha256": "fe1259e3b2cd645ab2a52c33e41dd7041b674f1a24304d8f177824bb8f4277d5"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/before-after-front.png",
+      "sha256": "b74e693206d2ac748ce27c6b62131fc007943ac0a502060492d90eba72e7a58f"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/before-after-views.png",
+      "sha256": "b91d4ed0639cd14173b81ffcc7620b751897eeacee7ca0eaaf4e12f0890dab92"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/before-front.png",
+      "sha256": "a4ca4d8f064c3e72526e7359383cb5a70862e5a3b2715e6c874de1a5dcd5152e"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/before-left.png",
+      "sha256": "f16f9354f80563803ec99c7d557d4bb9e059a94460ecb4c2656ea96338487925"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/before-oblique.png",
+      "sha256": "7db0e7abd12abdfd5a681281f26ed68255dde90ac273ab85fac8a1463ddf0ff9"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/before-rear.png",
+      "sha256": "fd28e62613dbf7829faf84a0218535b299d99084b7bef5d46f7f5844fc7bc79c"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/before-right.png",
+      "sha256": "ce585e57d039453b16cbdff6a9a39dee9b8d52692b172e0f71bd2d5e8e1d83d9"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/build-report.json",
+      "sha256": "69f9a1a6dce8daf07e79643b074a8eb694b4d46af77d170c7bec89ac8ba2b59c"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/eye-closeup.png",
+      "sha256": "8b98ce14fd4531383abe2d8365deeda5c60a93f2e7680c3a1d49679868f4a496"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/mouth-closeup.png",
+      "sha256": "771336bb7b50cc5753a8c643faaaab62ebe28b2e259759355e53a8a33b1c8bad"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/parameters.json",
+      "sha256": "2a5201b6cdb0b6ba26c50d9a43cef40568df9196dd6af49608a6e1cae8dd0a0e"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/spike-closeup.png",
+      "sha256": "0fd1aa68558cdc625fd7431a25600312d33426d45760fa632de03ade45868e0f"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/validation.json",
+      "sha256": "58a6d5da1b54c2a1a2462d2e0c23fea6cc786c2e6386a8a623af9f4567664238"
+    },
+    {
+      "path": "artifacts/phase3-face-appearance/zard-face-appearance.blend",
+      "sha256": "768ce61eeb0f08f039c58cfe82507884510e7752f963cfee7cd0adb5d1e0d721"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/after-front.png",
+      "sha256": "000bac077e5c6996ce638f7282d6d491e8c4872550e90d6a5f0d9d1cec763067"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/after-left.png",
+      "sha256": "8968cd6c8c40852cec068f2a21a1451fb12209c0797093719ec698d554896842"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/after-oblique-left.png",
+      "sha256": "f3efbff5f235f01c700ea620709879bedbdd17a6e54ab72727587709cf7111da"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/after-oblique.png",
+      "sha256": "162068d38f2650d9a41c53cdaf20ee11ab57e31614a82517f3f6155631cc006f"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/after-overview.png",
+      "sha256": "fd2fb0fe5bbcabd0c77080fafa0da91176413b4aa1ba935985b41a549b3de1ac"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/after-rear.png",
+      "sha256": "960bda4da991c0cabc43e32c22655fed5efc65345814ff63570e567062fb5863"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/after-right.png",
+      "sha256": "32078fb69f7294306800915cad2939d87670099f08a6d5b1eb6bdff816e5bf2b"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/after-top.png",
+      "sha256": "831bcda1f6d3de0de46f90da90346832f52e10f0296c994a5605cd03300af7e2"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/artifact-hashes.json",
+      "sha256": "ab46be56e5ff079931858d18a43add33e740497fcb83fb6a6f996234c5a49c9f"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/before-after-front.png",
+      "sha256": "c9de0c35aa905bc7c88799c7fb6ae83e8cb7f59bd80e2664555fdcff15976fdf"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/before-after-oblique.png",
+      "sha256": "8bb1af36aa9b377a9819edc210722328d4aee9743073881922bae60df7b6166d"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/before-after-overview.png",
+      "sha256": "5ec2c3beded2e9c949a386384c30fea830ed85d79b360e78b0a4cc308aefdbe1"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/before-after-side.png",
+      "sha256": "34526db0ce35849794040d5764fac6b153dd7d226ef797af1fc5d096b2dc3604"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/before-front.png",
+      "sha256": "d7c588f7acce197758ccc389699a0e07de41b64c7ad588ce067297e6486afd35"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/before-left.png",
+      "sha256": "d1742046ec6e834f8adb43727efb76e437486d1e40da8afa158c6c7ebc0064f7"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/before-oblique-left.png",
+      "sha256": "10ff42766006f74851a93da0fb4dfb080d273f381d44b8988001d49953fa9ed7"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/before-oblique.png",
+      "sha256": "cefcd3ac2e27d88a5cba4986dacf51a01acf1b6457a787612006d4341b68e034"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/before-rear.png",
+      "sha256": "b120b516a9bc3504cb24e54e800230beccd7dd843d196f735e2d0a4d47cc758f"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/before-right.png",
+      "sha256": "a99ea3d81114c0086b7bd1f8438695b865c132062a87019bd7f5b234e74b65c4"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/before-top.png",
+      "sha256": "1dd554534bdf3899f6a2f8db0b4783bb70be545de7d7ba7f98ef69c14ebae4a0"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/build-report.json",
+      "sha256": "6721c7cfc3401572f283a955d624bd1a01369c34cbbe7d60f87c6d9edf41ae72"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/cheek-closeup.png",
+      "sha256": "d49eef25f5d54337d5e26b8990042d7a050dfe7671879364e6cff4ae3d38ce43"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/detail-bounds.json",
+      "sha256": "02c65e97ef5e4d012c863289bb59449f244830ef54e7b6a851ab6964dd6f736b"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/eye-closeup.png",
+      "sha256": "c1777e46878d898ff7118c6295c712a25006472d3f0f7229b9fa334b582c643b"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/geometry-diff.json",
+      "sha256": "64062647571dd346c2bb95cb07d0b87e8cf9b2dd577f8372f87aefbf24a562ae"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/jaw-closeup.png",
+      "sha256": "6b72e4560e801c4848e9bc352e0a4dfb6de6fed4d3ed14e3dcfd6aac6d99b680"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/nose-closeup.png",
+      "sha256": "23e87120b3e3adf784213495d9ac3d9e07a1ddd906785a77923a47214d06908a"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/parameters.json",
+      "sha256": "26ae9a617ebfc4a5575ea08c7cc8578c7f8089f6f523b06b63c4c95b2a16af02"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/reference-evidence.png",
+      "sha256": "f2859c3e8498a67dff7b85018a8461bc86580f540ec15811673a04057939d41d"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/render-validation.json",
+      "sha256": "c7707306287265bd3b4171f6cb5b9474c1de1d84902879db3e52b45920116a89"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/review-layout.json",
+      "sha256": "ea42ffb00fc8cc716f719bbcfdc66ad8121e4b30514f078ded27693a62cf7e50"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/spike-closeup.png",
+      "sha256": "59ffc24e5a5d4d9cfbde542e61debbdc39b2a0560b2c4755d0c0d8926f83f24b"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/validation.json",
+      "sha256": "c182e3c214fb080049b8b46eb7ccc501797544564896c838ed97c7c341ec813d"
+    },
+    {
+      "path": "artifacts/phase3-multireference-face/zard-multireference-face-trial.blend",
+      "sha256": "0736da9fb1fa2a3d1366e1d52b719b0dee35d01a21b48fb12fd76e3affb45420"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/after-front.png",
+      "sha256": "4bc189119475f8a5b6ff0a2e12dc2319b6e550badc43765a1057c91d60bc6b7b"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/after-left.png",
+      "sha256": "f4ca838f877f82c052663bd9a220e9941a052f969022df2f6df18de3be1bdaa0"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/after-oblique-left.png",
+      "sha256": "b420f163d2580e2a3b56e750ff317bde31acc6d3fcadaa59844c96d945ff7d32"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/after-oblique.png",
+      "sha256": "8e7ff3bbe1ddeb3efecb74b36d77cdf78960ed460a1c419a862f12d9fc7198cd"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/after-overview.png",
+      "sha256": "cd5ec4f402f03f59735315fb5582e9899c4b74f926c4281520b786f2e393663d"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/after-rear.png",
+      "sha256": "503d9be4a2263dd1359352018145a55e7046480fe935e83b92169709dd045261"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/after-reference-ai-red-7030.png",
+      "sha256": "d10343872c0a4cffb5185a896c7c80d645ba79d428358a990819280c6eeaf114"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/after-reference-ai-red-7032.png",
+      "sha256": "c2a4646d2c9d683c3d544d491eff9422a33b9e34d71c67af52998946f29676cc"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/after-reference-ai-red-7034.png",
+      "sha256": "52824e8c53e8babafe09bf739a5319f3cd1e22388f397906748c37d0170140b3"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/after-reference-silver-side.png",
+      "sha256": "b014513577565dcd96b4841a4bc8009e1e65039e7b98216aca6dcaeb448c5445"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/after-right.png",
+      "sha256": "e10a6b8ef26a9ded1f6ab53baa74fdb198b3228cef63e11f78450ab50b2a7650"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/after-top.png",
+      "sha256": "c69a532835b86054d50e2c1d780b2bf58adf97099cf10b129676eff642fda0db"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/artifact-hashes.json",
+      "sha256": "c4343d2319d3dfc41c5742b6fa3f48e9e04d95c9795a82a03085a04b99231bfa"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/before-after-front.png",
+      "sha256": "ea7c2ed6a58b88c20b7430dc3b2a72ab5ce0990d26faec0dc1b93b0e79fb98ac"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/before-after-oblique.png",
+      "sha256": "5e3e2aed6f234b668867b98c3ad62909e28bbdada5ebbfedad299df6519eb6ce"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/before-after-overview.png",
+      "sha256": "9ee65ac418b7475c5d1d6b71c7fa325369fee636db9eaed1daa993a2af71cfa3"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/before-after-side.png",
+      "sha256": "23a66abac0cb8ce3e007793c18015c3de7dd1b5646a097114f4bc25e490945ae"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/before-front.png",
+      "sha256": "000bac077e5c6996ce638f7282d6d491e8c4872550e90d6a5f0d9d1cec763067"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/before-left.png",
+      "sha256": "8968cd6c8c40852cec068f2a21a1451fb12209c0797093719ec698d554896842"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/before-oblique-left.png",
+      "sha256": "f3efbff5f235f01c700ea620709879bedbdd17a6e54ab72727587709cf7111da"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/before-oblique.png",
+      "sha256": "162068d38f2650d9a41c53cdaf20ee11ab57e31614a82517f3f6155631cc006f"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/before-rear.png",
+      "sha256": "960bda4da991c0cabc43e32c22655fed5efc65345814ff63570e567062fb5863"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/before-reference-ai-red-7030.png",
+      "sha256": "9d350a4bd36fd415a33dc66bfb1ad2278fde26586d11474c3d17d465f639d33c"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/before-reference-ai-red-7032.png",
+      "sha256": "2fb1689b16eb4a0ddf6d4386414ef8e2c8a228301bcad9251119d903b22d2268"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/before-reference-ai-red-7034.png",
+      "sha256": "ab656d464880ae1c6d0e3125cfdd94432a64301fb1823c4304d636d6af4de98d"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/before-reference-silver-side.png",
+      "sha256": "c21ff3e5e96918880bd6e838b9c6633eddccfbe6d24c9ff1dffd7d58680fd913"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/before-right.png",
+      "sha256": "32078fb69f7294306800915cad2939d87670099f08a6d5b1eb6bdff816e5bf2b"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/before-top.png",
+      "sha256": "831bcda1f6d3de0de46f90da90346832f52e10f0296c994a5605cd03300af7e2"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/build-report.json",
+      "sha256": "1a71c25901854717ea35cfcb223525b08b2c3d91b1120b872f56558a25d78d62"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/camera-validation.json",
+      "sha256": "e8edf19972e7bb57f790c0dd889d0368b30beeca6385382f776e132816e886e1"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/detail-bounds.json",
+      "sha256": "21f8ef02f5eeed1c6935204f957567fae22f02332c5286c07ca7b8f5a1e77d41"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/eye-temple-detail.png",
+      "sha256": "ccf70e94a837426f39b60477923675099663aaa7f2cd59f22c2602bf4f405ebe"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/forehead-temple-detail.png",
+      "sha256": "63945654aeffc24928a9d488cae10b5559eb2d29cbc748fab3a9c2b83a9538a8"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/geometry-changes.json",
+      "sha256": "3950dbda62038527d97caab5212c53373e09a430b19965f6f1ad8a9594df0abf"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/jaw-return-detail.png",
+      "sha256": "9e76dba7f4d9238489b19f747e80a31872a7c7e095f9de7c928b6012eb5cd5d9"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/parameters.json",
+      "sha256": "65823c23c559b25bdc17005c65a907dba09042674bf5ac959412a0195cca594e"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/reference-ai-red-7030.png",
+      "sha256": "1119e054ec6f713755effaf12b0c1801adb26dae3cc036a4a4b499feaa2b092a"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/reference-ai-red-7032.png",
+      "sha256": "8a081d2d88c362ada468574b5e7aeaa1318d5af21a7541595fb6013a98f9f642"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/reference-ai-red-7034.png",
+      "sha256": "02a19a599768d78c1592cf859798ffa0598789dcf2c3e3b860ea1e032e3507bf"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/reference-comparisons.png",
+      "sha256": "c35a6f2367eba2355fd9987e99d311ab41e3ceece5752eb0bc531ae79d2f1f71"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/reference-red-front.png",
+      "sha256": "db2d722531c5e25064a8f4e84f10be7097025022f011152d1d40a443ac41a607"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/reference-silver-side.png",
+      "sha256": "a8e19574b1006b266002d1098e342a4cb9a99fa6c7f8b5e17d8ddc95f41857e6"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/render-validation.json",
+      "sha256": "7c8995b23ef921b5961ce28fa8217c908a42e7810b625eba6202b506a04659de"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/review-layout.json",
+      "sha256": "b970e287433612effa920cc42787897b87374b0c2673980c2c58239ef05f3768"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/spike-roots-detail.png",
+      "sha256": "5827e8ceeb8093fa98ae828b51e11ec7403705cd9029cab4622699319b0947f1"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/validation.json",
+      "sha256": "641240cbb2d91b363167ae4bee001ca0501b9751ab07e3ac4a00d6cf8a4cd3c0"
+    },
+    {
+      "path": "artifacts/phase3-side-oblique-reconstruction/zard-side-oblique-trial.blend",
+      "sha256": "5d1d43eaa1053949fb3f80a0127b6f65243fd51b13ab70a395e96f6cb07686d0"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/after-front.png",
+      "sha256": "d7c588f7acce197758ccc389699a0e07de41b64c7ad588ce067297e6486afd35"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/after-left.png",
+      "sha256": "d1742046ec6e834f8adb43727efb76e437486d1e40da8afa158c6c7ebc0064f7"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/after-oblique-left.png",
+      "sha256": "10ff42766006f74851a93da0fb4dfb080d273f381d44b8988001d49953fa9ed7"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/after-oblique.png",
+      "sha256": "cefcd3ac2e27d88a5cba4986dacf51a01acf1b6457a787612006d4341b68e034"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/after-overview.png",
+      "sha256": "90c4c67742115850b27ac496e19ddf285438507e2476af5b80aef200c544cf9b"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/after-rear.png",
+      "sha256": "b120b516a9bc3504cb24e54e800230beccd7dd843d196f735e2d0a4d47cc758f"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/after-right.png",
+      "sha256": "a99ea3d81114c0086b7bd1f8438695b865c132062a87019bd7f5b234e74b65c4"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/after-top.png",
+      "sha256": "1dd554534bdf3899f6a2f8db0b4783bb70be545de7d7ba7f98ef69c14ebae4a0"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/artifact-hashes.json",
+      "sha256": "50b960fd1e2b0d2405dde29828e8938445aa698c626584811eb0e02dba72cb17"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/before-after-front.png",
+      "sha256": "c871e849dd2ea9465d33fe8267ec731830020008a0e261654462d2894176b0b9"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/before-after-overview.png",
+      "sha256": "0518c5b6c8a4c0305f8285c592c2c8c04274865b1bdea741efafcf9b77fb4ffd"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/before-front.png",
+      "sha256": "fdc3bc3167a686012d5295699f530e30e6be4663ba6d9b67b89966eba8f1b90b"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/before-left.png",
+      "sha256": "edab84d421b382213ae721fad8eb21ac5dfe148f407672e2978461f3042a30c8"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/before-oblique-left.png",
+      "sha256": "b7d2a635f6bef78b0576612c61b68e567ea79b026af84b71e28bd5e4f6b1af44"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/before-oblique.png",
+      "sha256": "bd58df8e3932497cf72c8cfc2093717edcaa213141831dc5ec008b34828bb8fd"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/before-rear.png",
+      "sha256": "1c6a2bb1f17a2a0eda6abffb98e9d10ab312b9330aee3b13994ac5e1621ad96a"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/before-right.png",
+      "sha256": "662b42b65935f197db4bb55eb6b45d65940422de92ce1d9bb4a1d749d73bd2b4"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/before-top.png",
+      "sha256": "722a09c46d118075c11c539ca0edd1711725fd985203f1ad71526f1913b93621"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/boundary-closeup.png",
+      "sha256": "5bc1f36167b24752b0a544561a5ca535dacc70bd5adb0144dbe9c5653be6c991"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/build-report.json",
+      "sha256": "f5fa604ff876777336cd67f8df2a9d7647f1ef69a62fdd2131b59f66298a8190"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/cheek-closeup.png",
+      "sha256": "0955db8b80ce11dffd19a002a89efede8922daac8b51c8af736c233344b63a87"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/parameters.json",
+      "sha256": "a476ed4866a5b7dae42c7fad8925dc95ff738f43e93e45f6f95144c52d166f89"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/render-validation.json",
+      "sha256": "1755317d7dd0c0a3ec906e3c219df7ff2306ea57f8625fd0b41a40697bc82c19"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/review-layout.json",
+      "sha256": "144af35df66bf229504046b4957f03df84d73b7a9d71a208017513b00ba2a949"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/spike-closeup.png",
+      "sha256": "f4acc255cc8748b0a2e3a5d8d32905aadcede81d5c5658ed510dc430ce9add6c"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/validation.json",
+      "sha256": "d31c80a060a12fecaf93afbbdd7f44dd8196d1bd9628e7ffa3a8a7c55a4ed7ff"
+    },
+    {
+      "path": "artifacts/phase3-surface-refinement/zard-surface-refined.blend",
+      "sha256": "4d79801abfab8b9ce4734a147ce70f08e25cb82bd4f030feea1ee2784f4fcfd8"
+    },
+    {
+      "path": "artifacts/phase3/artifact-hashes.json",
+      "sha256": "a4713598acee0204d3204ad92984a3ce6857f62762fcd63928037e5258721784"
+    },
+    {
+      "path": "artifacts/phase3/front.png",
+      "sha256": "c9d0d58ffec58e4be83225ff87b3ce91a7e5ca217e2f45547e7f16b065df0cc3"
+    },
+    {
+      "path": "artifacts/phase3/oblique.png",
+      "sha256": "8fe886e65372bc83b7e791cbcbb26814aad740aabe088e11d953e67225c0a112"
+    },
+    {
+      "path": "artifacts/phase3/parameters.json",
+      "sha256": "849865a5fbe9b61bcd22e97756097a10280bae07adf1152bb277fbff02a73825"
+    },
+    {
+      "path": "artifacts/phase3/rear.png",
+      "sha256": "5c010c9cdbd912131867c7f1549bc945dd2fdf5c78e4e42893aa2e25ebbc9edc"
+    },
+    {
+      "path": "artifacts/phase3/side.png",
+      "sha256": "f6edb94a3cecbc05897dfd2394b5e10e4a6209457a24b307396826be81b6b89c"
+    },
+    {
+      "path": "artifacts/phase3/source-video-contact.png",
+      "sha256": "7fc475e85401c7cf25ccbe6c64aa34b02c45980911484a2b164b54257aa36e0b"
+    },
+    {
+      "path": "artifacts/phase3/space-study.png",
+      "sha256": "4a19ab2ae96bc4190b6ae9a9dca6f67de856ca3fa21777fc1465c940e344771f"
+    },
+    {
+      "path": "artifacts/phase3/validation.json",
+      "sha256": "44f7f001a81963344a86733a2c23f5d2655eeaed5ea6ebce184a06ece5bf7823"
+    },
+    {
+      "path": "artifacts/phase3/views.png",
+      "sha256": "4e84ab792b09c43a72662530c5119e0fe4605fca176581a5b97680f83aff38d7"
+    },
+    {
+      "path": "artifacts/phase3/zard-full-head-initial.blend",
+      "sha256": "df505976405a2e387ccbf6ba8f04b77512c586d80454cca4d283f1092e40ae84"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/artifact-hashes.json",
+      "sha256": "73448292239759026145f866f70ad9de17866c35682959469a94d2ba6a6f687c"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/build-report.json",
+      "sha256": "f9bcb49ef9940c9e06681a49baaf3671cefc790d1552825666f788af91c5e2b8"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/compare-ai-red-7030.png",
+      "sha256": "de39fd5d3a12e7070d40ba45a850e4217b381c154ba8b41b841e5f4988023f94"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/compare-ai-red-7032.png",
+      "sha256": "f53d4dacfc88014299117a34b03e37a8082dde6e3b8d1ae4e634fc85153f5dc1"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/compare-ai-red-7034.png",
+      "sha256": "2d2d8c6e401a2fd14a6d148ee722e6343aba5918f2092d52b892861330678b19"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/compare-red-front.png",
+      "sha256": "cd041461071bf9b0a0b4241137bec4d135c5f4bdcb799b10f9417df141f017a5"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/compare-silver-side.png",
+      "sha256": "9592fc55980dd023da10f696603c1460e9ce2b1839d89cae50ea53ea5eee4eec"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/concept-front.png",
+      "sha256": "39d0aa958a9ad7032937638a1df0078b81879bb3a45a967343642974d15c9a86"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/concept-left.png",
+      "sha256": "4ef2187b42017156e10a91699f879c6d1f82d758f2849e2bfa840dabe13c1e90"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/concept-oblique-left.png",
+      "sha256": "90d39aeeada5d1606cfccc21e5288bb98a78c945708a7df4d2158ce5fcc371fb"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/concept-oblique.png",
+      "sha256": "7d5734b6a5b2169a40171d429d3e754743e329a1308fb7bb1c8172eaf465d532"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/concept-overview.png",
+      "sha256": "86ba6273c9792d510349b88601be59e4deb2250404429feaaef40841c1542422"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/concept-rear.png",
+      "sha256": "e5ff36ab55ef8762a99b156ce6f4e4d00c41b8f9f5ffcb756079ce0abc34d677"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/concept-reference-ai-red-7030.png",
+      "sha256": "71a0335c672cca0633770366f08bd62288ae9d21169b3d0f08f89f5fa31acdba"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/concept-reference-ai-red-7032.png",
+      "sha256": "fbcc111b3cfdae5f623a45260a7350296a367347c3ae07f3c56e1e41451f5edd"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/concept-reference-ai-red-7034.png",
+      "sha256": "bbc1d055f11155ca0d3cb03aaf5676890761680de23250af0aa774082d99a98d"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/concept-reference-silver-side.png",
+      "sha256": "889d0d32b4e9c89989cbcd083950846e492be2543f0eceec8bf08c9fb7f3ad33"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/concept-right.png",
+      "sha256": "4bf48704445fbc55e822c1fdb37d97e835c04b991a7d913fcb868e967a697be7"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/concept-top.png",
+      "sha256": "3faad87844962e5d4ace526d53b5ec09d09f9e05a63c012768691461cd22fdad"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/old-comparison-proof.json",
+      "sha256": "01491fbb949b06cf7cb53614936ec66ae82c7c6c179ebc6a70d2e300bd81e88f"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/old-front.png",
+      "sha256": "538a444f9f40d8e5d0f6f2be58606e0b0cd79a125f2b836971b996dcf3ec270b"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/old-reference-ai-red-7030.png",
+      "sha256": "628824cd6cfbd3e9b66a1c513c2d0a39cd8f3f6abc499d10fda1ded2d3050e21"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/old-reference-ai-red-7032.png",
+      "sha256": "d2ef8b43c0428c7749a1e767357dcc0901f0637ccd24ca0da47b8592329574e1"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/old-reference-ai-red-7034.png",
+      "sha256": "85a350a8afcacd07876bb8a7c8671922a505cbc9d760d1bce87b8bb5b2e2d4f1"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/old-reference-silver-side.png",
+      "sha256": "8fa9297bd6cbc2e11e5231c593fa2495bcbd629f04d70b5bcb05d312031ed4b1"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/parameters.json",
+      "sha256": "3ed0384aed5dae1089f6133ad9a27c7489c499249b355602866e15a420a56629"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/reference-comparisons.png",
+      "sha256": "3fd0f984fc5c057a0ed045689465d2fb7aa419314240884bad5b62dd2b994e3c"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/reference-policy.json",
+      "sha256": "c647ee1579e025882069ddb642a56c6a403e8a96e8278074712c919d98847c75"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/render-proof.json",
+      "sha256": "2e2b54c0569ab08ed11db21f6fb85887f10a8cfb644a57800f2baef2a94b7bea"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/review-layout.json",
+      "sha256": "0c5c21d77b9dc46f73da5375fe9c9ef13c12d65a6fe80dda1223a0f03a0576c1"
+    },
+    {
+      "path": "artifacts/phase4-concept-a/zard-phase4-concept-a.blend",
+      "sha256": "35268525ca8af98e035a99e0246a0d8034702024cb89c9515c56da3bdd63ef68"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/7030-detail.png",
+      "sha256": "7c74181625f85e61db3b387354cd8676f82a1178a87360b851897e7dd03d487c"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/7030-evidence.png",
+      "sha256": "ff5b38368e7bb5bb483c0be453caf42cdcb7197a557210044b75eeaa84d625f8"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/7030-overlay.png",
+      "sha256": "4f979078e53d66d2c74abec53c49340193d7d5870229fcb04ac217c99760e2cd"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/7032-detail.png",
+      "sha256": "411aa9063650d585bebd2fce960019eccd0c6927b8013f11f440a7fe1fc4c40e"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/7032-evidence.png",
+      "sha256": "ab562ea8ae1ce8f0aca6d58d864d07fb72b5f1f82ce44053d355d0f7d443377e"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/7032-overlay.png",
+      "sha256": "dff302d80e65c7e21f4a39e302871ccbbb9a0788c2c28ea35bda11da44e748d5"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/7034-detail.png",
+      "sha256": "a48a3432f99c6f44fc17803c2a748a920b910635e68c1b5cdf4277c6d77105d5"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/7034-evidence.png",
+      "sha256": "3d07932d68931d06dbd2fc16be90eec720c995da6f1e66fb6458ff97f9da52e0"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/7034-overlay.png",
+      "sha256": "e3eb6573acd0e4a67f34a42cd39d04291d85e9d3ad78d98ac138758167e2d201"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/correspondence.csv",
+      "sha256": "05b6752d8ae3a03307ac82f212274aed7b31267be6d7594363e28d3b67cb8332"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/correspondence.md",
+      "sha256": "ed0a73365450c7d1e7853491e7513debbaee8743392c2989421db88a9a88d089"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/observations.csv",
+      "sha256": "a958e61299fd560e2d48477e2281e1e37faaa6c87d475b17f42cd7325bc12f57"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/overview.png",
+      "sha256": "59c9b565b7b6ffe562a03f2a94f87b64f3af45b6e5ad6766fc06506ff9a87677"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/part-correspondence.csv",
+      "sha256": "b94c5dd16ac183db9311ca64913f9b288367f8936d2a94949754b06c716b0567"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/red-front-7034-part-map.png",
+      "sha256": "11a3d4d094499854f812850ddc2def5c797bdf1bd6841395459ed232a9a9b5c7"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/red-front-detail.png",
+      "sha256": "3dc5102f8a09dbd4ae8f9ca9d853bea86a0d8022d0f9eaa30f7b5e3362ae2f03"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/red-front-evidence.png",
+      "sha256": "155b26a224624c54bc0d73a9237bf3d8b88813c75f98d7344ae3ee49816594e0"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/red-front-overlay.png",
+      "sha256": "bf0aad539e9eb010eb34770dd562e05c8d911bd73c5b0d7588093067007ec40c"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/silver-side-detail.png",
+      "sha256": "f405a955a3f0032fe1e1923b96a2b93d715d7e54031d9bcb76ece4c61312c5a0"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/silver-side-evidence.png",
+      "sha256": "2bfe45d9103a3e3e903eab76c6905a36d2943d334c8838e080fa734bdc634535"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/silver-side-overlay.png",
+      "sha256": "fb7e380030998b67b492cc7e367bccfc2f598bc1adc56913b21ec9270787a072"
+    },
+    {
+      "path": "artifacts/phase5a-reference-annotations/validation.json",
+      "sha256": "1a2116d23b93a327225d7f1a87a5d7689a3af71c6f0c592bb1327e94575cedca"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/7030-camera-sensitivity.png",
+      "sha256": "c45d5ade4e20ee019bd0de52760717508e79a729dcc3bcdd21ee45bb5e327014"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/7030-comparison.png",
+      "sha256": "7f21ad3ca43b34dd25f07daf4cdc6c7a26d13df60fa5eabcd3b67c4396346061"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/7030-projection-overlay.png",
+      "sha256": "5fc37ac021a1b33504c33f0c2f6d4dbdd931e54c58b8c25ce926dc4ae096e2fd"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/7030-reference-points.png",
+      "sha256": "bfc2c429c029a40b6e9c56ca0d9e70a4fe5afbd71f2fc2368380ee48eed40803"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/7030-render.png",
+      "sha256": "5f3094dd4be92d87764655f732ed2efc2e9725b3c7dfae4b772d0ec35d479d09"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/7032-camera-sensitivity.png",
+      "sha256": "eb7fb870e286a00f7b6042dba48347dd74f7127b48b7f23f9ee59dc4240c4fcc"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/7032-comparison.png",
+      "sha256": "636cb2043a49a3cc9d27c96ba3bb9e18d445710d906d6ca09000d2792fcb616d"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/7032-projection-overlay.png",
+      "sha256": "4e3b66bcc21a08c3b6701ea0605473a0686fd5a10be3fc7f97af0ee5d216abb6"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/7032-reference-points.png",
+      "sha256": "f2d0519e5c202db3fe5faf75ad086afac11c31150b93bd877617153f04c8db29"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/7032-render.png",
+      "sha256": "87a44cf2b415c1c8d247bca9b424c837e38daaaf58576144647a55c04615c4b1"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/7034-camera-sensitivity.png",
+      "sha256": "2a14b76431ab02c61f24b570e81eb666c0428227aba8a4454b53d817d1d403d8"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/7034-comparison.png",
+      "sha256": "d1004d05872be97ecde329a0f2f23ebad2ec6c814252c68ccbb98a2be86f43e7"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/7034-projection-overlay.png",
+      "sha256": "d6a4ee92ea6616fa24f7445db51292268e0e7c1a8c2e79f888787ed9f225ca6a"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/7034-reference-points.png",
+      "sha256": "f9b15e4187b370dad8e4b3cd5d0f91f71c681772abeae1137453baf0d807bdec"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/7034-render.png",
+      "sha256": "056be73eed7885609dda84ec6b0f1661ac3e847397f6b6b658666317ad4a1147"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/build-proof.json",
+      "sha256": "fff9e2837a1f0a4705450b401e47b3a8b4a64b3dcdb039176b4cceaff5aac512"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/comparison-overview.png",
+      "sha256": "467e1a2e2b198530e13cab26ab3b3ac37fedce2d83924f4dd6d9c55828dc1192"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/control-point-correspondence.csv",
+      "sha256": "110d991d41eb26d2adc1b8be8f3eea3deed2bba0e8f88f2f37e1bba4872e36f8"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/control-point-correspondence.md",
+      "sha256": "ae7bddaa0cabf7405c27992c1beb98ec7e902cb3756189249ef82736aeae77aa"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/mesh-vertex-map.json",
+      "sha256": "c94cac5cc3fdb07233fef7e0d76a51648944412dc41f9c562e1ef1daef3b06b2"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/red-front-camera-sensitivity.png",
+      "sha256": "ffae8b15442a8ea475f058f353e8ac4eb81dc86ff2316c4bf8ed5dd8c8893508"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/red-front-comparison.png",
+      "sha256": "336e3742767074946c445462237edfd94c9df45fc4b01188992a994d60968518"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/red-front-projection-overlay.png",
+      "sha256": "7de3860d36ecbba74a2ec4b82525e0e82b41ff1d41f4b4b0bc5b8fdcc8d13c20"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/red-front-reference-points.png",
+      "sha256": "5292c8a99f15dc5a94222944d07f7bc6490109388091bf47197a905269a4acbe"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/red-front-render.png",
+      "sha256": "1a4cee4c5c8281ad1a86017f18ab68a70758eaf8217e840733c98308fdf43d8e"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/render-proof.json",
+      "sha256": "6d494d72dc690f30cb67ee65e36b7e78afc9b91339cfcb18703e768c8dc82310"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/reprojection-residuals.csv",
+      "sha256": "f3a2f85dbb7f1a5706e282cb7d37f0727aeffdb2c4015adef50db1034908f5e3"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/silver-side-camera-sensitivity.png",
+      "sha256": "6c6448346e19da4d413ee5d5122caf823686c5b6ba88228f136f9a5f31e3dcaa"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/silver-side-comparison.png",
+      "sha256": "309be9b43687ddee6240d9b8126f9e635ea6a9be72cf6a0dbfb3806e22c651ed"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/silver-side-projection-overlay.png",
+      "sha256": "626d6a7728d75d97e03af6f7763f6b1adaefb4f9a3f99fe6beb614c8ae223989"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/silver-side-reference-points.png",
+      "sha256": "fc8100b4c98bb59977d4cd79fc160ff7cd1ea244c6976ac7b3d8f1590205f1da"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/silver-side-render.png",
+      "sha256": "551b96cf2611122eaf34fea2a2a85949e7796daee7d25c07979d860f27ed8cdf"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/validation.json",
+      "sha256": "25ad0064a05d2d87227da577eed6451493a4d3bed899b15c3e91d55b06570217"
+    },
+    {
+      "path": "artifacts/phase5b1-armor-reconstruction/zard-phase5b1-two-armor-trial.blend",
+      "sha256": "d4e2d288aa1b87e140c35ff0a0cfab0f2afa86c8b7d7ad17e030f2537ed3e0df"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/7034-comparison.png",
+      "sha256": "5b99a2188f8c565f709a52b2832b0c75976be029b7df7a24e1f7354334f2f3af"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/7034-render.png",
+      "sha256": "f08567cf3f775796adadb449e1d0d09ec2aeb2e3613ad7ee82983cef6e928d24"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/7034-right-projection-overlay.png",
+      "sha256": "db2cc5e6b47707b298d8c6101d2d620648293dc0099aaaf4dd157458b1f4db50"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/build-proof.json",
+      "sha256": "a022d6b32144296d21db524325cc066751ace304bdeefbf435c91db99cd91ff2"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/control-point-map.csv",
+      "sha256": "db973ba2e1ae0a8fdead2029f09ca8d933edd206d3d20af5962c87ccdb2efd41"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/evaluated-triangles.json",
+      "sha256": "f6a52a282141f404adbd07937999ce4b4bceb967bebce1a9a1cc92c62d85a0e5"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/five-view-overview.png",
+      "sha256": "4b30eac719f5b27e53d13b16df04f4aedc5029fe142b5a5d1d352a36576aec5b"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/front-render.png",
+      "sha256": "83c632aab4f40e19212258329a37359ecea3d64c99d95044a7a06e2bdebfdeb1"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/front-symmetry-overlay.png",
+      "sha256": "b0d62c5d46ab6ea681aa21b6ca55af81a811177db9708aa8c0ab17424c96a1fe"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/left-render.png",
+      "sha256": "c29aac7b5c1d4e313fbcda56ca55802cd6c2bc0dca1aabae1b4c5f528a3c0676"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/oblique-left-render.png",
+      "sha256": "b0278f983681724bf83c4a2c176f6b116b86d4dcb0399c718a78a0c365a33803"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/oblique-right-render.png",
+      "sha256": "90a40df80ef278416b6e1fe26e7110e5bde4793ab4a9bc8ddaad0de6c7b91e01"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/protected-baseline.json",
+      "sha256": "5d642c18282d3bdd8eab5efd47cc1e04d6d70de4ed78d6c76b73e67b3c7e4deb"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/render-proof.json",
+      "sha256": "d672215d0aba61b540dcd48e89ef36ae6cbcbe4263a39a809758a0452317baf0"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/right-render.png",
+      "sha256": "2d93139cabc378292f1b38ad7dfb67647c402995a4aef2418685c6c3742c07a8"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/symmetry-provenance.json",
+      "sha256": "510a5a81966264e9548553699acb442d9e1567907589beea5f93655906fc58d9"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/validation.json",
+      "sha256": "c67777d35f5bc42e270deae3160ffd2b4c4573e1f39383491a2053eead9a6e14"
+    },
+    {
+      "path": "artifacts/phase5b2-symmetric-armor/zard-phase5b2-symmetric-armor.blend",
+      "sha256": "22ca6509c1725ab548c6e30a23eab02c4850161e17e49fea08d6a83dc3a63d03"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/7030-comparison.png",
+      "sha256": "5542e14a67f2b3cd2839b0bb3bfb24e3e9cef79e3fcab91cb6d7b0b585005a7c"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/7030-contour-overlay.png",
+      "sha256": "c6b4e767898bd28e337fdeff233070fa83f446c8ebcacff5ebaf8e574791477b"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/7030-eye-detail.png",
+      "sha256": "6754f5f191133651526f776ffeb7edd676ed4d2310faa4136b46d2bdf211f56c"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/7030-reference-rim.png",
+      "sha256": "82e07f6888bc884aa85bfe6b71ddcafe872ca835739d5a593e67397d6dd10db4"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/7030-render.png",
+      "sha256": "1921652560b70f3df98584df22254de025c91a690672b846a587e3e676c1a900"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/7032-comparison.png",
+      "sha256": "16bd459c14fbc7ff729e2b17066fe95aafa4b9241b35314f257bb9b6a5179de2"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/7032-contour-overlay.png",
+      "sha256": "73a8d5d2f35542687ffe4c48b13fdeb2c2075e9a57853a0fa98c008ef8bd680a"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/7032-eye-detail.png",
+      "sha256": "a469fcb9042e4510f191c87cfb58d92a96bed83410a21358d366b5a1f479d9b5"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/7032-reference-rim.png",
+      "sha256": "d5f3a91126a6522ddb649aa6b55249d2b60b4471767c4c7c064b36e77c6cf1ed"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/7032-render.png",
+      "sha256": "3a091c0ec38580ce67e3790ba2a012bc6ccecfe6be6213c9600ec98a658f565a"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/7034-comparison.png",
+      "sha256": "d28d41de4fc24a512379e6063d472ee5b7c76a5515382fc3cf7e10363ad9ad81"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/7034-contour-overlay.png",
+      "sha256": "6881ae9044727816f59afaf0a82104b877a4cc302ffe710a2d4644fd8f1c2f6e"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/7034-eye-detail.png",
+      "sha256": "6e882c01c00304cf39b8111f304347aedf0bb0821eb06365e5fb4617461476e1"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/7034-reference-rim.png",
+      "sha256": "17886ee18c2504dae562dc5477e68e352e5e1ab3721f464bd66d8308a96cba16"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/7034-render.png",
+      "sha256": "08d47b31b6940cf488e20249b211d94e689dec03bbac4e8fc368ea29ada45025"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/build-proof.json",
+      "sha256": "faabc7429d4ae4e6c9baed6273189496939190b9886b2b2627915cc5bf780478"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/comparison-layout.json",
+      "sha256": "4cf5f0c5d0d242b50f793bc328e946867ba128734d3df9551c922ca6e1c0fa42"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/front-render.png",
+      "sha256": "ae47c27d4e4f42d0d600e91575dbb7eb9cffef97b94b99711d4f5295470d6df7"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/oblique-right-render.png",
+      "sha256": "570a35050e24d034a71f6e3ed2ee1bcb5b4c4547f99c6263c32ba3897720994d"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/outer-rim-controls.csv",
+      "sha256": "ec4d186477f24c391a8844ab151c388bf9f4afc704c4a3a74f2da485e10220f9"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/protected-baseline.json",
+      "sha256": "fcb8ddd5fdcb93c5ba59c99f5c3ae661f8a57e44a3901575cef89315dcd04948"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/red-front-comparison.png",
+      "sha256": "710b2b084300f41ca7b5fbf60c43f90275d1e0f3b8a28cdd82d8f318bf923af8"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/red-front-contour-overlay.png",
+      "sha256": "369da9f73b64af5c5f9c7c51db871a9803a560c92fc9d092ac29327d90a0e82c"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/red-front-eye-detail.png",
+      "sha256": "a7b18ead7c51368fd818b15241d5106315482f473610c52a3e0f83b837bf6712"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/red-front-reference-rim.png",
+      "sha256": "238f40aaa7d4de3087849c4854b00a9f2785891a9ead18262c4dbee917d65b7a"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/red-front-render.png",
+      "sha256": "097479014015581a317fed7d99de12484a71456aacc29a8ceb1e5fccb6a53d5c"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/reference-comparisons.png",
+      "sha256": "7b1f7bbf2159b6f28c6898eb4453fb98d74d799c0c73b84e4d4672d6841eddcc"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/render-proof.json",
+      "sha256": "77218b1a5a0ebb87e097fa4e415cb08339a39fcc8f97f8aede2ed2e3fe35e762"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/right-render.png",
+      "sha256": "253899263d136ecacb96e95c65a50c3d819ad142aea47f2984c469b1c13a7332"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/rim-correspondence.md",
+      "sha256": "e977cac44dfbb5d392a644f71f9b8accf35b133381ae336232a5643c2909cfaa"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/rim-observation-correspondence.csv",
+      "sha256": "e0df5dcbfe44cb55ba650b7d6fe1d0636b67cf1bf3501801dbd2d99a80b4fd48"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/silver-side-comparison.png",
+      "sha256": "6cdae4ba0336df0239f1b8dd173c236fc82e76c66bbfac4f21471fb8588a7348"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/silver-side-contour-overlay.png",
+      "sha256": "2dd45bf308c026708cbe88b25296ea2b3f3e55f1ea0a12a52117194063d84690"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/silver-side-eye-detail.png",
+      "sha256": "9e93eaa21268859ad98cea312a6985fcfc04112694268219e377a5fc4013b29c"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/silver-side-reference-rim.png",
+      "sha256": "7584a55908743dd77705ba65593681ff44179299c5544692871f0be1fb14ca7d"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/silver-side-render.png",
+      "sha256": "42d729daa445e44d2a9f1d5ff08108316ffdaf7c50b9c00bfb39ee6b10359d5f"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/support-contact.json",
+      "sha256": "b16449fbd5c48a399f976b598adc14403cf8a46cfa9312c296e28d23116611ac"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/three-view-overview.png",
+      "sha256": "a03391baa3e7ecd8a17eef6ec8f94f9c7fbbecf70724e01cd8ea3b0c34d7a3c0"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/validation.json",
+      "sha256": "35060dc2df680523af6807bd6894a2513235b3210a2fdb1a847040fd65b102e4"
+    },
+    {
+      "path": "artifacts/phase5b3-right-eye/zard-phase5b3-right-eye-trial.blend",
+      "sha256": "e5ab0cea4fe1db837d01269a06bbb0652e5eb9369d2b0443898cba1f058bc5cc"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/analysis-validation.json",
+      "sha256": "ea8b697f1a1b9b05344bc380c136a08c5acf308b6dcb4347dd07df50fb32d87a"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/change-protection-map.png",
+      "sha256": "50cfab2c85487b77a79428f2a36ed19de9c2319acdb982e5a0edd1ba731fdbdd"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/current-front.png",
+      "sha256": "ae47c27d4e4f42d0d600e91575dbb7eb9cffef97b94b99711d4f5295470d6df7"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/current-oblique-right.png",
+      "sha256": "570a35050e24d034a71f6e3ed2ee1bcb5b4c4547f99c6263c32ba3897720994d"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/current-right.png",
+      "sha256": "253899263d136ecacb96e95c65a50c3d819ad142aea47f2984c469b1c13a7332"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/current-three-view.png",
+      "sha256": "a03391baa3e7ecd8a17eef6ec8f94f9c7fbbecf70724e01cd8ea3b0c34d7a3c0"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/design-proposals.json",
+      "sha256": "fcd2491af28b930e8b17964e786422276cf7185a291b26dd9940cda4d6a5403b"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/front-boundary-proposals.png",
+      "sha256": "731399f055f06097f595caa6270b8b968d1ed16a69f2f861ba5d7bb267eee547"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/geometry-analysis.md",
+      "sha256": "1d141bc0d8cd4a67022ad3c0e4f8d434127cd7cd841af559b54d68c588b43ed5"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/impact-assessment.md",
+      "sha256": "92b43ebf3a5ecd63b638bd2eea05f320c8b9094ff3b30f4ec8cd3f5119b94447"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/mesh-audit.json",
+      "sha256": "d9510772990adff01a5188b132718e93c23c80357480fdd348f6eef7f201ab2e"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/mesh-id-map.csv",
+      "sha256": "c84be7a9b8d619f2f2ff1dbc6433f9db70113ae5a4c1b4b1f7660408d9ae51f9"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/option-a-b-comparison.png",
+      "sha256": "7eb422e42dad289c88d7656f7a70412f112842c5d9eb46ef4fde25ac13b5a8ef"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/protected-baseline.json",
+      "sha256": "acfee4be8d83ffe0c9507ec66c8643a99818f602b6cb0955dce3516f72594cac"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/reference-evidence.png",
+      "sha256": "a7f67c39580dcf81d7438ef45460d2ac2d7ece0dd73a4dcc342450621685b634"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/right-side-proposal-annotation.png",
+      "sha256": "b8b3090a5fb875ec631819ac8cf95f7842af9364a8f35d8c46b23d9a4759456e"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/validation.json",
+      "sha256": "98ea270fdf61912b32a7cc821bba1f5f05ea095a522888e767d08d469512b504"
+    },
+    {
+      "path": "artifacts/phase5b3a-geometry-analysis/vertex-edge-face-map.png",
+      "sha256": "0431628bfa06a5add0d6ec1119413f3380d15037e5888928b1a7ab2bceccd0cc"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1b-analysis/analysis.json",
+      "sha256": "20d23a2b247a8c19864d5eb275b3a827a31c910779606725f3dcb4ce938760f5"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1b-analysis/analyze.py",
+      "sha256": "a177bbf2a544d4ccdcbd64cfd8866edf930ae61e90336061e0023be1657d6b57"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1b-analysis/contact-risk.png",
+      "sha256": "172e0aadff89f98ae732661a63a34b7fe649f18198427250ee0948882a4f5667"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1b-analysis/protected-baseline.json",
+      "sha256": "21b14c213f414802e1fbdb01825d2a425b34432d4b321b92f368f25bc401b79b"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1b-analysis/three-view-candidate-overlay.png",
+      "sha256": "75f44e11baf3dcd8be65f1bf8dc5976bfb1b90ab3ad99e1eb71425448f005014"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1b-analysis/validation.json",
+      "sha256": "fd9144286fde1e0de1aa8ce429367bee5842952e36e93704c2c910efbd1a071a"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1b-analysis/white-line-mesh-overlay.png",
+      "sha256": "6707c5c5f7f1624491dc1715856251c0caf5556ea99bc84b98884048f9d57f5d"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1b-analysis/white-line-observation.json",
+      "sha256": "be6735f53fe7f7bbb83e9bffeacae64dd43a800f960a07c6637b13983845d47a"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/C0_ball-numeric.json",
+      "sha256": "cdf32e34c384eae4dc74f475773467da94fdfabd5da75fe6f150853bb425ec5e"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/C1_single-numeric.json",
+      "sha256": "61ad8912e74a941cd311b01c7b82b7631360999ca49670f776a6976e14125ee0"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/C2_refine_24-numeric.json",
+      "sha256": "6654964975a07f2745126be281650892f460f320b9756de2facf0d610bdabf9e"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/C2_refine_32-numeric.json",
+      "sha256": "dd7e6425b4d7f916d1d97ed57ee8a69938cfc347c823981c6ea1099c3259c08e"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/C2_source-numeric.json",
+      "sha256": "e30b33b6e6e17ed849c0a3154e30dee8b55b45db96cf81aa304db3e4d225d216"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/C2_strip-numeric.json",
+      "sha256": "cdf32e34c384eae4dc74f475773467da94fdfabd5da75fe6f150853bb425ec5e"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/C3_wide_margin-numeric.json",
+      "sha256": "a0748e9083db66d8c4780d468117623e929e24bec5629fe326c65512b28e9ccb"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/C4_harmonic-numeric.json",
+      "sha256": "b5f221f74e878d3f56694a4f661c0789bbbea27feef6391295a9615a990e69a7"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/C5_biharmonic-numeric.json",
+      "sha256": "448e4e2cbfff51be481672eaf451d2dc905bec3168af2ac4cd65aea60c5467e7"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/C5_source_24-numeric.json",
+      "sha256": "f12922d5f38228aff0a60f6a3ff7f54e570dc32ee5e6fbc667b9c3cdcdf28ea4"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/C5_trial_32-numeric.json",
+      "sha256": "127b61829fdc08089f026eb303968f206e3574efd0d2226d7181a239306fc906"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/C6_full_trace-numeric.json",
+      "sha256": "4718f90dc7578b1400cc325b77ea9fdd086f100d272d338afc7eb061adc4e061"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/analysis.json",
+      "sha256": "fb736e214495ff30ae761734b90bf2a34fade9ed398d63c35ecd00c86395e045"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/analyze.py",
+      "sha256": "e4ae1bbe488e839e1b854f2a128f8e259b4360e0e217dfac9742f6ac302c5935"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/candidate-controls.json",
+      "sha256": "e7da6d7f1038d6c31bd0d3037853717fb7176604b5fcf277b38524d111c35d36"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/candidate-three-views.png",
+      "sha256": "10dcd76eafcf238402895723190e77ecbc0ac2dc57836cbdaeab5da671753bf9"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/contact-regions.json",
+      "sha256": "8d6e482807588d9199341b6ef98d49880acee9ac097be323774f16c27f5501e7"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/contact-regions.png",
+      "sha256": "c30bd65aae29e1cc05f74c4f1da66d71d997d1b205773fe03f13f4fb20c64558"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/contact-samples.csv",
+      "sha256": "10bf9353addd0229386efdd27461249c8cec3e0f1f39935b99c6de60c865cdef"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/protected-baseline.json",
+      "sha256": "184c70f5f1fe588b4869ff763f2fb1737492d6332ddbaad4131e9618003bd9a7"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/raw-white-line-error.png",
+      "sha256": "b583d507b2e668f711724cae41e6e85c3bb2b22184b5aba7c67cdf3ecc566d5f"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/validation.json",
+      "sha256": "4f5399fa0eae8fd251c1ff87736a6cad476b4c38bd0c20eec16b4ad82775b27e"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/white-line-fit.png",
+      "sha256": "2aa37a292492b85546b3f3fd688d197f818e2e2a33adbad1dd3ed38db4d4536d"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1c-analysis/white-line-surface-comparison.png",
+      "sha256": "df2559f7b614cae59609145f5623af58071237c2732aa5cb26d20ff6ef19f40c"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D1_compact4_N12-numeric.json",
+      "sha256": "9e3eca7beba1eafdbd740bfa48bfbe6ce843064dd2ba2b1696476f147711505d"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D1_compact4_N16-numeric.json",
+      "sha256": "cd3c318e266be71a7a792cfc34b47a0e72c0d54aea93408864a3c4e082fd6ece"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D1_compact4_N24-numeric.json",
+      "sha256": "94e717a5dbac8869d773ad3df277735844baa78bae1785138b3aef0dfd19436b"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D1_compact4_N32-numeric.json",
+      "sha256": "02364450bc4b7c000b8b32340e88f07e81d848ac1c97ed0327fa703d6061ee54"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D2_smooth6_N12-numeric.json",
+      "sha256": "d3c1cbe2326e6deb0b77962cc07562d2376a949eb90ee925d7caa36816c07074"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D2_smooth6_N16-numeric.json",
+      "sha256": "5229d3656f6a9071ccd73e50e3fdd0e76c4ec327612fa87e5f210ea8a75d7c70"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D2_smooth6_N24-numeric.json",
+      "sha256": "0251601ec627342e0781fa01b0f3c4591952ffedd2d603ded7167a541147e247"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D2_smooth6_N32-numeric.json",
+      "sha256": "59dbb345ae0e341486da21190b9486b54e9db475c3cc4dbbf08264ffd52f5ae8"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D3_fair6_N12-numeric.json",
+      "sha256": "136c0db6c40ec11edf17e884c1442cbf6765180644729604f407a9229f3adcc7"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D3_fair6_N16-numeric.json",
+      "sha256": "a93cc2de476bd82eae3cef30b556cac76baf94f77466ae513e45efd4afdfe32b"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D3_fair6_N24-numeric.json",
+      "sha256": "307efdafbeaccaff9e009222a124b8356935698f28459d2e2ef0b877841a3cd2"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D3_fair6_N32-numeric.json",
+      "sha256": "3e7bf9932f06dab95e20e00fe7471461d49100fe95313d1306305b8039bd945e"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D3_fair6_N8-numeric.json",
+      "sha256": "b8d7834686b81cf40166e2c77ac55c377f01a9037cd408a4a9b81155db7786e2"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D4_broad6_N12-numeric.json",
+      "sha256": "2addcb921ad8cd63e1f8dfdee9ffee8da5a2f863f06645f1cd926cb448b7685b"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D4_broad6_N16-numeric.json",
+      "sha256": "9233a8b216bdf428d8fd2e560b34745f2e496a6dbbfd3b3304ca2a6f6246e5f2"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D4_broad6_N24-numeric.json",
+      "sha256": "018ee32f7cc9d6f3b05f304f99d546910027f292dfeadf729f846c1256f17aad"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D4_broad6_N32-numeric.json",
+      "sha256": "deca79d774a0066d843c1be878a3da5bab206fb78f9672db0214a154197957ab"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D5_contour_angle6_N12-numeric.json",
+      "sha256": "35428e1ab60c695342646a3af8b4772ac602fabc14a6e8af38d0bc250fe27c8c"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D5_contour_angle6_N16-numeric.json",
+      "sha256": "94fa165a04bca4c5fa3e4eb4fa185d950ce9a26d76c05dad7a21946389ca01d3"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D5_contour_angle6_N24-numeric.json",
+      "sha256": "b9c9d7fcb49aab80f7820ad17b821b43b3b12cb07a7fcf87fbff01090af138a8"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D5_contour_angle6_N32-numeric.json",
+      "sha256": "3691aa6906c9e5e039fce4734263e5cc8d7b91f65f0093976f65b09f6afa2def"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D6_gentle6_N12-numeric.json",
+      "sha256": "403a3305fc1fc4f3123be6e39b3501aa22b209719881972d4ab361df0015f023"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D6_gentle6_N16-numeric.json",
+      "sha256": "32f2a37090663c8879b93454a10f65143dd0c41fe780d52ad7d98e30d39aa21f"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D6_gentle6_N24-numeric.json",
+      "sha256": "bbe3aeb138db7ed8b54b4d2b5cc3b2ec99ec105c883bf8e1335f18b71abb2f0d"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/D6_gentle6_N32-numeric.json",
+      "sha256": "03551d2b5d4e76f08993dcb29f8e0e38b1484429b0bdd87de52ffa205170f319"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/analysis.json",
+      "sha256": "89c2df6b858d33f62161833b767556507c44d0f42051edaf336a9f2567eea03c"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/analyze.py",
+      "sha256": "c45af975fea6ff76dbf603fba2532bbdf3c938e5da0176ca7afd39c58989ef3f"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/c5-diagnosis.json",
+      "sha256": "2fbca52ab0bb2ea8cae303aee5277375e7ba706c57989c53222a590f01d9248a"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/candidate-three-views.png",
+      "sha256": "d53149a4f7cb87dea51b2cc59fceb0b9b75c822a89885c518519b969768e69f1"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/contact-protection.png",
+      "sha256": "ae8fa374c5b6d34a7d92739bddc2a7f7d4b85039c3309293dbc14bcdc1fd0dc3"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/continuous-contour-audit.json",
+      "sha256": "b002f0dedfdd666d7fcdc4063b327701fd57759dedf55477bd15d411fe3ea63d"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/density-comparison.json",
+      "sha256": "c822c0c60333c9415b81de681597c37d8b3ec2edfaf88200f2aef4e3f222352a"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/density-stability.png",
+      "sha256": "617de5de917dac75547bad42920735ae63cccde97466a8b9961cd6391adef2ca"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/field-parameters.json",
+      "sha256": "785c60851a525a7b1edd1ef820aa530553d39aa3fe347b178c71292d154d0b3a"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/finalize.py",
+      "sha256": "b19f294786571f68128295f78aa4de29f82cf16408f77373a60cdd228d7160d0"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/metrics.csv",
+      "sha256": "b9a4e5357eafc46fd7d96cda0e89241b5b0fa9906af4b38af51bdac5a84186d7"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/normal-angle-map.png",
+      "sha256": "b795c0cefee0b02a0b0da6afea6c53afa99bb8a9fd2fcf37271bd457d51c2ef3"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/protected-baseline.json",
+      "sha256": "5e66fa0aacfb7519634834a071bb4f258ca055677f2067960803648f33d64a25"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/validation.json",
+      "sha256": "b1e466b79ac301b4c2b794213616c4acdcfaa2a0b395f4e015228ff70cd2b2f1"
+    },
+    {
+      "path": "artifacts/phase5b3a-step1d-analysis/white-line-comparison.png",
+      "sha256": "ab5452313b65618654ec7ef1d6e4460bb3d96ee253126a9dcd25db6128ed4ec0"
+    },
+    {
+      "path": "artifacts/right-eye-fit-study/analysis.json",
+      "sha256": "fdc7bc268872f050799531255104b7e5b42c02f2d23e367db6fe8c13486e518e"
+    },
+    {
+      "path": "artifacts/right-eye-fit-study/artifact-hashes.json",
+      "sha256": "7475d1c080a8ceaecd16d25dad293bf453259ae3cb86fa5484fc5056af98a1a5"
+    },
+    {
+      "path": "artifacts/right-eye-fit-study/interference-three-view.png",
+      "sha256": "9a50070f3d135ad6ed4724804a8ada56230eb53cd82a1d7c330f5174e2e475fe"
+    },
+    {
+      "path": "artifacts/right-eye-fit-study/penetrating-vertices.json",
+      "sha256": "0366bfc4ebf9428354d1680a802a19a3e5fe62356dba2900009442bacbe75307"
+    },
+    {
+      "path": "artifacts/right-eye-fit-study/proposal-comparison-three-view.png",
+      "sha256": "307057cd029272a851d95a215c16160aa98cda956b9d472f83b7e13040f6886e"
+    },
+    {
+      "path": "artifacts/right-eye-fit-study/protected-baseline.json",
+      "sha256": "855303f0561b4319f9447709aefec7519a423b447d55855fe126ef0f43e74ee8"
+    },
+    {
+      "path": "artifacts/right-eye-fit-study/ring-detail-three-view.png",
+      "sha256": "e1acc80b57b9f585e0d2cfb3c7a91ccf05c5e75b7c555a4ca36aec2db3e44672"
+    },
+    {
+      "path": "artifacts/right-eye-fit-study/sector-clearance.csv",
+      "sha256": "9774677e19658050c243769abf7cb9859ecca0bf5985c382493dc3f70abb7a1f"
+    },
+    {
+      "path": "artifacts/right-eye-fit-study/sector-clearance.png",
+      "sha256": "961311793da9f2b728b44cb9d3aa1f290d994b2c39054bae6eff90c41f190fe9"
+    },
+    {
+      "path": "design/approved/face-armor-prototype-03.json",
+      "sha256": "d4d99c09b9f292b8097dcb31579b6666a7bc13a58ebe1bfdb9f4165380e8dcc6"
+    },
+    {
+      "path": "design/face-appearance.json",
+      "sha256": "2a5201b6cdb0b6ba26c50d9a43cef40568df9196dd6af49608a6e1cae8dd0a0e"
+    },
+    {
+      "path": "design/front-landmarks.json",
+      "sha256": "8e2b4ff95d30ec4f3f7a677dda7c4780618d85aa5446f2a23e1e723a953ecf68"
+    },
+    {
+      "path": "design/full-head.json",
+      "sha256": "849865a5fbe9b61bcd22e97756097a10280bae07adf1152bb277fbff02a73825"
+    },
+    {
+      "path": "design/integrated-helmet.json",
+      "sha256": "6befccdb11c0b3399d3844f3f9e5bb31bdd40a3489f4cb95897b2b8ee71d904e"
+    },
+    {
+      "path": "design/multireference-face.json",
+      "sha256": "26ae9a617ebfc4a5575ea08c7cc8578c7f8089f6f523b06b63c4c95b2a16af02"
+    },
+    {
+      "path": "design/phase4-concept-a.json",
+      "sha256": "3ed0384aed5dae1089f6133ad9a27c7489c499249b355602866e15a420a56629"
+    },
+    {
+      "path": "design/phase4-reference-policy.json",
+      "sha256": "f20e335fa93bdd2bcb6956e7d44f018e3f70b919e7c817b6a3e6fa6a4351e8ff"
+    },
+    {
+      "path": "design/phase5a/annotations.json",
+      "sha256": "3bc23a213b8fbca66ee2563cbf6776ac9104f03088b012bece31a2996c532eef"
+    },
+    {
+      "path": "design/phase5a/protected-inputs.json",
+      "sha256": "d6f61785a626a8ab1e90f1523a18832d1a62d8bb4069d69defc76fb3ff299c49"
+    },
+    {
+      "path": "design/phase5a/review-findings.json",
+      "sha256": "dbe94d221a828ac67bb0eeeab40763c9a0da65da4b29d36efc59a7c0f4204230"
+    },
+    {
+      "path": "design/phase5b1/protected-baseline.json",
+      "sha256": "6a52b93a1bf1c9a7481ff46a9f8549aa406866c2f48dfd9fc2a50b5a83974210"
+    },
+    {
+      "path": "design/phase5b1/reconstruction.json",
+      "sha256": "bff61bfb4ccd86750bf7a50dc142f5fd7e5d27a7a9ffdfb8c9e423b982ff8146"
+    },
+    {
+      "path": "design/phase5b2/symmetry-provenance.json",
+      "sha256": "510a5a81966264e9548553699acb442d9e1567907589beea5f93655906fc58d9"
+    },
+    {
+      "path": "design/phase5b3/eye-placement.json",
+      "sha256": "4816a0fff3a6c14a01e5d6117b102c9956e6fb26e2886f0e891d094d84c88b53"
+    },
+    {
+      "path": "design/side-oblique-geometry.json",
+      "sha256": "65823c23c559b25bdc17005c65a907dba09042674bf5ac959412a0195cca594e"
+    },
+    {
+      "path": "design/side-oblique-references.json",
+      "sha256": "6cf8bf62dfa18939b365305842a58bc59efb2e98591ba2263af020882c00be04"
+    },
+    {
+      "path": "design/surface-refinement.json",
+      "sha256": "a476ed4866a5b7dae42c7fad8925dc95ff738f43e93e45f6f95144c52d166f89"
+    },
+    {
+      "path": "docs/additional-reference-703x-review.md",
+      "sha256": "ee1e809474aa8f8f026d9730c205cb41900ab7b884cc65359bbca6ce45b1048b"
+    },
+    {
+      "path": "docs/design-spec.md",
+      "sha256": "e2c535ccabce2840e142af9e6da5bd90bc86e082a8e8ea8dd54bfaa39b40c922"
+    },
+    {
+      "path": "docs/electronics.md",
+      "sha256": "ee76f17aa37af30adb16241f86a1cc0bbb39a5c1f031bb5d9e267c0136747964"
+    },
+    {
+      "path": "docs/face-armor-approved-design.md",
+      "sha256": "41393fd65082886289c5fa1a1c93dfd7a49296eccfdfdaca945dae8c24d420ea"
+    },
+    {
+      "path": "docs/face-armor-prototype-v2-review.md",
+      "sha256": "3d7863f48dff64c0bf9863718bef8229b6a294d57cee893b98a77e4e850811d7"
+    },
+    {
+      "path": "docs/face-armor-prototype-v3-review.md",
+      "sha256": "812aefa53c5d2b6aaaa80226d86c76e9db5dc9dabc8f21aba954dc1b558eeef7"
+    },
+    {
+      "path": "docs/integrated-helmet-trial-review.md",
+      "sha256": "2b3145671b94fb473de595417f3e14667a71cfb3ee5f941979074cf6ea4fb302"
+    },
+    {
+      "path": "docs/manufacturing.md",
+      "sha256": "b9946e03290c131303e8a9335da3e005665cd9937748757f9ec881b82df8bc76"
+    },
+    {
+      "path": "docs/measurements.md",
+      "sha256": "77cba6892a1c90024caf8e77cfbee487c98aac9f74ec71b38380410a0f1c7c93"
+    },
+    {
+      "path": "docs/phase2-front-review.md",
+      "sha256": "e138db480354b9d6acdc587d458d30bfc42f2c55781ff54469c4eff81524356a"
+    },
+    {
+      "path": "docs/phase3-face-appearance-review.md",
+      "sha256": "8dfb5786580b0fbbc6cb1c5cb58b61e0b092e3c54b546d2300a59892b3427bbb"
+    },
+    {
+      "path": "docs/phase3-full-head-review.md",
+      "sha256": "f5f422d4583d15cf568844330394db05c30e498dbbf01261504169b07a565f6b"
+    },
+    {
+      "path": "docs/phase3-multireference-analysis.md",
+      "sha256": "183810664b60c662f04dd0f805ab1116669079faaa76f4c516fc68a21223cfac"
+    },
+    {
+      "path": "docs/phase3-multireference-face-review.md",
+      "sha256": "22cfe551fdd3c2cd2d0216fccf7bdced1697d7e22d69115c48d62e52afdc7f88"
+    },
+    {
+      "path": "docs/phase3-pr-draft.md",
+      "sha256": "1bb3a511c53351108de871acb876085829baf4fe43fbbea7368a41e4bbeb0674"
+    },
+    {
+      "path": "docs/phase3-side-oblique-analysis.md",
+      "sha256": "06de941bf371d44c2a97015529cb746f99da02e83c0feaba9e175c298bdfde49"
+    },
+    {
+      "path": "docs/phase3-side-oblique-review.md",
+      "sha256": "af8e366484e94bc83dc8ea68f7884f8638e8ded8b3a7376eda860e03ef7cde95"
+    },
+    {
+      "path": "docs/phase3-surface-refinement-review.md",
+      "sha256": "c49f11df7a71bfdbd2c6ee0102739420d6e7a3c746a80ad98c5d973b3e6f681c"
+    },
+    {
+      "path": "docs/phase4-concept-review.md",
+      "sha256": "9f590b16330bbee521d515ceed0f7b3f546bde119e871216bc70b837cd9cd095"
+    },
+    {
+      "path": "docs/phase4-design-policy.md",
+      "sha256": "981f01c0957be3dcab0c77e3e8b41d194092650e75289c5556bdfcdc6576d32f"
+    },
+    {
+      "path": "docs/phase5a-reference-review.md",
+      "sha256": "f2025cc082b5367fdee9ddb57a04b6c2c3c9558280153c22c3c9788ce51f8da1"
+    },
+    {
+      "path": "docs/phase5b1-armor-review.md",
+      "sha256": "773a87ec7141f17aba319135ffc164fd914720e95021901a81172cca8b104c9c"
+    },
+    {
+      "path": "docs/phase5b2-symmetric-armor-review.md",
+      "sha256": "ed2b13e05a9c4d31f22952025313a233a21170dd78b1291c679470e28a38bec1"
+    },
+    {
+      "path": "docs/phase5b3-right-eye-review.md",
+      "sha256": "8ac66e74f2980ad6c69e9c9739139f8756287dff9239f99d3184bac431078160"
+    },
+    {
+      "path": "docs/phase5b3a-step1-review.md",
+      "sha256": "fc9693d75bcb077f9bc0ab397ef097146d236a017729ffacdaac03e6ec6f09c3"
+    },
+    {
+      "path": "docs/phase5b3a-step1b-review.md",
+      "sha256": "2a0359628fc4090c838508cf90b536d3564b374b11019687ef7ec4170463f144"
+    },
+    {
+      "path": "docs/phase5b3a-step1c-review.md",
+      "sha256": "768dfca0ce7d36e0b6a105a8a64ab430d9abc6997204094dae05ce76833ccea6"
+    },
+    {
+      "path": "docs/phase5b3a-step1d-review.md",
+      "sha256": "7144035fd068c00cf23268364dfdad9942cd8f1ea03bb980824ad6b796cf8618"
+    },
+    {
+      "path": "docs/reference-analysis.md",
+      "sha256": "87a38a91ff2ea30f9974756e0f86bae1c87191e828081d867d318ebd64e85a0a"
+    },
+    {
+      "path": "docs/right-eye-fit-study.md",
+      "sha256": "0f89db8d4135db3d31ad2d65ea37c327e16cd9d0410cede8e738f28083b8cf1d"
+    },
+    {
+      "path": "docs/validation.md",
+      "sha256": "efe21fc1439f47f75f354dac2660aeaea6c167d63a9db3edd574c5a9f78cd326"
+    },
+    {
+      "path": "references/README.md",
+      "sha256": "871638f32f77b63a7fc91a95da45e88180ff82808fb2c8efd1e85dea80fa6352"
+    },
+    {
+      "path": "references/derived/additional-703x/7030-mask-only.png",
+      "sha256": "7b0ae9028b1a6819a045997cca344ac5713360ecb0203edf6fc41d6afc95ab41"
+    },
+    {
+      "path": "references/derived/additional-703x/7032-mask-only.png",
+      "sha256": "698bb31c8b69e264b1569e97f05899d08b4aa82739743ae7a5c94bf063711573"
+    },
+    {
+      "path": "references/derived/additional-703x/7034-mask-only.png",
+      "sha256": "e866eb20bcb8491f432f9ec889f169fba5a83f6b216f85812f29f38a4077d654"
+    },
+    {
+      "path": "references/derived/additional-703x/provenance.json",
+      "sha256": "b74d55e7aa20cacbaae0f9222164f8ab9ebd728ef2ae4946aa5851ce01f5d3b6"
+    },
+    {
+      "path": "references/manifest.json",
+      "sha256": "d777be9b48fd617b2fa547fe19ec9337b04f6a3228d32ce708badb676a0dd010"
+    },
+    {
+      "path": "references/originals/7030.jpg",
+      "sha256": "f4f28664d741414283cad052d7ad57e145e8fb861817cc4c6f93ce81526998b3"
+    },
+    {
+      "path": "references/originals/7032.jpg",
+      "sha256": "8910e2dbfa74c737fd915344d27a69641b645bd5116d41b17fa8d32eaae6268e"
+    },
+    {
+      "path": "references/originals/7034.jpg",
+      "sha256": "73425f5baddbf449b7a99ad0cec6b10fee2da685f44121162fcc840ad13e7352"
+    },
+    {
+      "path": "references/zard-front-red.jpg",
+      "sha256": "12e80648c8d10c64a4f81a4bcd8b336e9af27584db4d8eb576a543ecfd3a076b"
+    },
+    {
+      "path": "references/zard-reference-motion.mp4",
+      "sha256": "cad5aae14a5fdccb637f64e2b0b712a64ae0d523cba6812c1415ede9a2f028bd"
+    },
+    {
+      "path": "references/zard-side-silver.jpg",
+      "sha256": "f623ecc8ca32917ff6b4291ece4a9dc6ea80e94a528cb60f8cfbad6408df95e9"
+    },
+    {
+      "path": "scripts/blender/README.md",
+      "sha256": "3df2c2ffd5ff666463d9656cb0772069b6b1c59aef0fa3016eb0ac9e346ad52a"
+    },
+    {
+      "path": "scripts/blender/analyze_phase5b3a_readonly.py",
+      "sha256": "eb18ced7d9fe8650db0abbada9471c1ed5f268212c89db94ed631ba0d6841b91"
+    },
+    {
+      "path": "scripts/blender/analyze_right_eye_fit.py",
+      "sha256": "1c994f30e16ff8344bba4e9b668a594a9331c2c87c58a00eb1d02a112cea8bb6"
+    },
+    {
+      "path": "scripts/blender/build_face_appearance.py",
+      "sha256": "2d19ce8c8f9d751c22949ac21217be1d1a16268a50d8aadf42bf13ff79b3a6ab"
+    },
+    {
+      "path": "scripts/blender/build_face_armor_prototype_v2.py",
+      "sha256": "663d5c1bf0bc3453730cb9ab137e9f806d97ad248fc8d2b54551171633f18a21"
+    },
+    {
+      "path": "scripts/blender/build_face_armor_prototype_v3.py",
+      "sha256": "ec1ed6127d5cc15ec0be9cfa7e012cdc07f548af15adf22a907a041f80be1f17"
+    },
+    {
+      "path": "scripts/blender/build_front.py",
+      "sha256": "9f0e79be8478e0b4ba7890367c609c83777f2c920f57af9de0ec64d248569554"
+    },
+    {
+      "path": "scripts/blender/build_full_head.py",
+      "sha256": "acc7961dcda45f7afccf5be6e46d242e31137908e7ef3f461f8fa2519f5c2c43"
+    },
+    {
+      "path": "scripts/blender/build_integrated_helmet.py",
+      "sha256": "09b7e877f4a3359b72703a5ca8f2dfda0d3244fed9d0ee59357b16b6299eb9e4"
+    },
+    {
+      "path": "scripts/blender/build_multireference_face.py",
+      "sha256": "ca5ad7d9b499177f3f22fc5937820bf781418ccb96503f9b2dad2f07669e4e0f"
+    },
+    {
+      "path": "scripts/blender/build_phase4_concept.py",
+      "sha256": "dc6dc4c999e66ef66ab45d9701e26b442c3d64e00d8b0a2fea8965ed1088cfc5"
+    },
+    {
+      "path": "scripts/blender/build_side_oblique.py",
+      "sha256": "26a53a14f8c495ca4be5403845af7d9f8c8ea10559891fe54b169f913e96ebc0"
+    },
+    {
+      "path": "scripts/blender/build_surface_refinement.py",
+      "sha256": "e9e8fee9b33bf8b9e76ed2cd55c12a321cf15ee2267190819fb71236acd773bc"
+    },
+    {
+      "path": "scripts/blender/check_face_appearance.py",
+      "sha256": "14d55bdaaa418ab67e0516f19b43c5fe4e59bd1a48deaa20d341d8563dcb979f"
+    },
+    {
+      "path": "scripts/blender/check_front_scene.py",
+      "sha256": "a7091b8487fcce3948b598aa5ee4752a5d1fa961fa181d63c27502956a247422"
+    },
+    {
+      "path": "scripts/blender/check_full_head.py",
+      "sha256": "e24c2e6a651ba2f9769f3286deb9de29585df46b2fb2aca153bbff5e8cdaa4e3"
+    },
+    {
+      "path": "scripts/blender/check_integrated_helmet.py",
+      "sha256": "c6eadb34fdc469c25ad8167a24cc77cac84e3dba7763b13ec55f1d5ce9231367"
+    },
+    {
+      "path": "scripts/blender/check_multireference_face.py",
+      "sha256": "2680bdc2fea8d2fad68fc7802544792118c1bda3f4562636ba858d61ad315aaf"
+    },
+    {
+      "path": "scripts/blender/check_side_oblique.py",
+      "sha256": "2598f71667097bc1f33eced7bd242e9d09ef108f5545f2b84e33d82b83901eb5"
+    },
+    {
+      "path": "scripts/blender/check_surface_refinement.py",
+      "sha256": "1e83af8c115a90d281a2969868692bf6828ba49691265a88d2ffa2ad17ce1272"
+    },
+    {
+      "path": "scripts/blender/compare.py",
+      "sha256": "abd97f919400d03c897db7711bbf036bd0a78861142d98c2577d8459d0042ad4"
+    },
+    {
+      "path": "scripts/blender/face_appearance_geometry.py",
+      "sha256": "77ba65f909c4eec4939eef61707df52762a85494c750d37429a615f321bb545a"
+    },
+    {
+      "path": "scripts/blender/front_geometry.py",
+      "sha256": "c863698cb875964e0500dfe069498b47d73f5c78efbac41bac7c58a475d42f6a"
+    },
+    {
+      "path": "scripts/blender/full_head_geometry.py",
+      "sha256": "437ac01760bdd3af6c1488cff9a726ea651bcf7a2503421a581cdaef3a20b1e8"
+    },
+    {
+      "path": "scripts/blender/integrated_helmet_geometry.py",
+      "sha256": "c3d408bbfda3762cf094a670aba27fac76e7632e7b16af202771134eb477934d"
+    },
+    {
+      "path": "scripts/blender/multireference_face_geometry.py",
+      "sha256": "4f4aeaea45c407c6c7ceda6bd39c21197f52ef5400e8a4dec0d0ef9bee42716f"
+    },
+    {
+      "path": "scripts/blender/phase4_concept_tools.py",
+      "sha256": "857a6319776f60ecab7d9fc964b8b18aa1caec32d540c4b0ceab6066b916afa5"
+    },
+    {
+      "path": "scripts/blender/phase5b1_armor.py",
+      "sha256": "b87733b28c861e3758fefbf3ad05404f6d92501ad6931b98116b4699f62e4e64"
+    },
+    {
+      "path": "scripts/blender/phase5b2_symmetry.py",
+      "sha256": "95d31567cf8bf576599df157ca570616c7c57178f5cd012a351610bee5ee7420"
+    },
+    {
+      "path": "scripts/blender/phase5b3_right_eye.py",
+      "sha256": "26e24458f2d81c354adf476e39bd60d84fea0161d0c4428c403583abf5632878"
+    },
+    {
+      "path": "scripts/blender/references.py",
+      "sha256": "3dc586e341c3383824d85578ca97662436b2ec78c09dfa3a088509e4c12c95e0"
+    },
+    {
+      "path": "scripts/blender/render.py",
+      "sha256": "24fc3c030ce1c5b13836f6fc6700afd6b3470ce9c26c1ac9c37aa419c4b5ee12"
+    },
+    {
+      "path": "scripts/blender/render_phase4_concept.py",
+      "sha256": "32bcd781c32c96227cfce79b9fb71066879dd068195b43cfcf7688ee29b0591f"
+    },
+    {
+      "path": "scripts/blender/render_phase4_old_comparison.py",
+      "sha256": "6c6972f5cf40d17f9386fcf2117fa8618060d54374da65816350d72557f2aa6d"
+    },
+    {
+      "path": "scripts/blender/requirements.txt",
+      "sha256": "ae3337e5ae362bf1fad83355272ff595b58aae13d7a7ac67617f6f3161fa0c07"
+    },
+    {
+      "path": "scripts/blender/review_face_appearance.py",
+      "sha256": "d3693f862ae00c956aa09f75a2ece7456c49c3fbb3584b218210c5e6501ec3e7"
+    },
+    {
+      "path": "scripts/blender/review_front.py",
+      "sha256": "5af978041c018909f31efbca0b1938516f95121fe2f312f802d0872827152f1d"
+    },
+    {
+      "path": "scripts/blender/review_full_head.py",
+      "sha256": "861481cfca90a5527d0c25456fb9e4a2797956a2923eefc10c12330132ec328a"
+    },
+    {
+      "path": "scripts/blender/review_integrated_helmet.py",
+      "sha256": "8ed272d2bada978b28fdc2a7a7d7af309ca390b65871aff2a82ba95b3fcb8624"
+    },
+    {
+      "path": "scripts/blender/review_multireference_face.py",
+      "sha256": "db292dbc3ad585760ba0620ab55868f47c4b9e61a2cf428fed3512ff426b3433"
+    },
+    {
+      "path": "scripts/blender/review_phase4_concept.py",
+      "sha256": "45552987fffb3268d2f2185746e82d98d644cae66fe4c4916761f5526a3a334b"
+    },
+    {
+      "path": "scripts/blender/review_side_oblique.py",
+      "sha256": "a30017c4b0476d983d9d73065a3895f086ce60c174ea9f40adb5ec02184a404a"
+    },
+    {
+      "path": "scripts/blender/review_surface_refinement.py",
+      "sha256": "c9899d1efc08ff29c852edc87b89c608335dd31d559007b864d231a68ab2ee42"
+    },
+    {
+      "path": "scripts/blender/side_oblique_geometry.py",
+      "sha256": "6e4260ec7463d8ab6a195397d0f11b21cccc145371a9955887bc223fd113c29d"
+    },
+    {
+      "path": "scripts/blender/side_reference_views.py",
+      "sha256": "c544365d26c8a580a170e2ab49e59f1362bdf3264456430257a4eccbf8ce3661"
+    },
+    {
+      "path": "scripts/blender/surface_refinement_geometry.py",
+      "sha256": "ec838d9e5f8fee79a23ed50a671f5f585e102da4bbd32368375778787ec04198"
+    },
+    {
+      "path": "scripts/blender/verify_approved_face_armor.py",
+      "sha256": "99b12bba05040fcfcb8ce504fde6efbf2badea756050f2cd99b6aac025265b2c"
+    },
+    {
+      "path": "scripts/blender/verify_face_armor_prototype_v2.py",
+      "sha256": "291174c6b938ccd4c48872dc36df8dd535a6c522fd5754e63d8ab6183cd09709"
+    },
+    {
+      "path": "scripts/blender/verify_face_armor_prototype_v3.py",
+      "sha256": "988e92a1c1e09da72e8db6621ff3f2d8920012de7fe09ae61603aad7520d75ed"
+    },
+    {
+      "path": "scripts/references/analyze_phase5b3a.py",
+      "sha256": "89345a2a4f382c3c4d10c3331e60c3ea3818ea90cac0d96a09617a9d006f7eda"
+    },
+    {
+      "path": "scripts/references/crop_additional.py",
+      "sha256": "a7e9ffcee29167009ee8fd3929f1929a45533e09cf5017810e7918ca48214d24"
+    },
+    {
+      "path": "scripts/references/fit_phase5b1.py",
+      "sha256": "aa16599797003d93e9d367382e89a3fb36e5aec5a1141822a8067cf8fee5ffd8"
+    },
+    {
+      "path": "scripts/references/fit_phase5b3_eye.py",
+      "sha256": "931ca56adefcf89c6ab5022017daf917f956ec7e3e70929ea077cc11e9025160"
+    },
+    {
+      "path": "scripts/references/review_face_armor_prototype_v2.py",
+      "sha256": "5cbe8ed9b1921ac5cba5dde9234e837feab56fd56479fe28f5300efb11c15a81"
+    },
+    {
+      "path": "scripts/references/review_face_armor_prototype_v3.py",
+      "sha256": "6d66558256ba88a07de1ebfceeee396650cc2f5ce15e30eb963ef6c0941dce7c"
+    },
+    {
+      "path": "scripts/references/review_phase5a.py",
+      "sha256": "8509370af94a14de4c8e4bfe3d2bcd8ea4651d4781566d37357b2d25217e6b17"
+    },
+    {
+      "path": "scripts/references/review_phase5b1.py",
+      "sha256": "3640492fa106e9c2d8b1cae5241a7ad501128aeac300a5ebb7caf06755a36c7f"
+    },
+    {
+      "path": "scripts/references/review_phase5b2.py",
+      "sha256": "f51aa01e0d0b01d2c9c3384b29b3fa85f74530f995341625ddb5a1514f8648ff"
+    },
+    {
+      "path": "scripts/references/review_phase5b3_eye.py",
+      "sha256": "ba93fea7accd12836eef30be89c660acc8daa4d9f5b94ca48765fbdee2220649"
+    },
+    {
+      "path": "scripts/references/review_right_eye_fit.py",
+      "sha256": "cf3f0c1331426912f17b982024a0c745010280d6fd915c5f66753d57b38a856e"
+    },
+    {
+      "path": "tests/test_compare.py",
+      "sha256": "9c9fc83fa5b54dba5bc63e82424c92f47ef9522d1422b0efb036828c2fe65404"
+    },
+    {
+      "path": "tests/test_face_appearance.py",
+      "sha256": "5bf53de08fb3086e5238b2ba6eeb32bf4cc66fb08cdb6dfc1712fc2d9b5f1094"
+    },
+    {
+      "path": "tests/test_front_geometry.py",
+      "sha256": "7db4b7c9110441e4b9fbb56a2fcaa97ec5fa6ce007dcfc5b1f96bc676b9fcd4a"
+    },
+    {
+      "path": "tests/test_full_head.py",
+      "sha256": "af640a2200a4464cec89f753a77777a530c10ade5e7b87b85fdb4f61f618fe7f"
+    },
+    {
+      "path": "tests/test_integrated_helmet.py",
+      "sha256": "3ed95d361baf74e2c491d92bdc83eaaadda76c867c2092cd6f06c95c54879c91"
+    },
+    {
+      "path": "tests/test_multireference_face.py",
+      "sha256": "1406db091afae5f639a7d96446f63a8fa2fc1cc07c2893306928bb2f0034f18a"
+    },
+    {
+      "path": "tests/test_references.py",
+      "sha256": "ff8c90939aeb14890935cb89da8b197e19d20ea367713e90e4fed74c48d9656c"
+    },
+    {
+      "path": "tests/test_side_oblique.py",
+      "sha256": "0628cc99a8524e92b63accce03f598df13663dce03f7c57d82ab6a0a81265a78"
+    },
+    {
+      "path": "tests/test_surface_refinement.py",
+      "sha256": "7fab1539a658b6a21f28da7c804a30c1adfa4d08ffdddea699ecf0eac0ba3e1a"
+    }
+  ]
+}
