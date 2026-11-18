@@ -1,0 +1,21 @@
+{
+  "sha256": {
+    "connection.png": "bc92fb0ec09518be4f8b150d748eeae7b1b57e115f0dfe3c79dbc03e0ccbd221",
+    "fin-detail.png": "0279341eee2e421ea6438f93d9e55959c12edcc67fce4a6f2e9a0319ece7ce02",
+    "front.png": "1b778d7a99d089ab01171ae73c484d7398eafad90ba19ab080c584b90f7a006f",
+    "left.png": "f1d478034b08eb7072ad173102b44678dd3963e64d6a479c2360246390e28d72",
+    "oblique.png": "cd8c9868125f611953fa3e5d2d1a9561d0bc2664638c48ea1664717bde5a1a9d",
+    "rear.png": "c97680f9e5f2251c3445578142db4af36a59b09b2544dde5e6956382d13a5544",
+    "reference-comparison.png": "3ac4e1e1636ed855fd58085ea1568532781ed007f1b3685d6a3312586767813c",
+    "review-views.png": "75dd9dd9d7003632bece5814eabf834464ad06095e69999b0353858db9673efd",
+    "right.png": "d121590300a09ad3ab54d6870e9169d24cb5476265a96b33a20f5a8f7ee4a3c4",
+    "segment-detail.png": "c4127c6cd363c4a1c8552fb500d2549abf419521fb58266f1b462c34b31adc3d",
+    "tail-details.png": "2962ccb59b932d97dab210fe236144587220b7b8d851affb7d2b1c89d206e9ed",
+    "tail-motion.mp4": "fe002b7ed9de3e87b5639e9452a61a83357e8e3c62d5cb4b27038e0018637850",
+    "tail-only.png": "0d439a6da1c8f591a5b185424e7e92ac773d931e886ee30819cc578892be7b75",
+    "validation.json": "fc6da8f12ec227da4ab771dad6b2b1504937fc207fc9c916cadc77a95ae932be",
+    "worn-rear.png": "0376543fe19bb546ab38475238c39d3baf44d279bc5cd0b46a1669d49d9df62a",
+    "worn-side.png": "a357d5a15cbc99478084eeccab618a18777f48d27876d3f60d1b293edc42157b",
+    "zard-head-tail-02.blend": "94206354065c8623ea962cf5ec7c157f8beb2b5c8eca76ffe74af6ac72a83569"
+  }
+}
