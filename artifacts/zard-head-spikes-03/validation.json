@@ -1,0 +1,233 @@
+{
+  "parts": {
+    "PanelR01": {
+      "base_vertex_gaps": [
+        0.05492816120386124,
+        0.028170982375741005,
+        0.06720546633005142,
+        0.0305701345205307
+      ],
+      "side_lengths": [
+        0.36000013385767526,
+        0.36000009359738916,
+        0.36000018508620485
+      ],
+      "side_ratio": 1.000000254135533,
+      "thicknesses": [
+        0.03200003656093031,
+        0.03200003103875737,
+        0.03200003489518294
+      ],
+      "opposite_plane_deviation": 5.5221729411414344e-09,
+      "mesh": {
+        "vertices": 6,
+        "faces": 5,
+        "volume": 0.0017957936814403884
+      }
+    },
+    "PanelL01": {
+      "base_vertex_gaps": [
+        0.05492820590734482,
+        0.02817091904580593,
+        0.06720560044050217,
+        0.03057003952562809
+      ],
+      "side_lengths": [
+        0.36000013385767526,
+        0.36000009359738916,
+        0.36000018508620485
+      ],
+      "side_ratio": 1.000000254135533,
+      "thicknesses": [
+        0.03200003656093031,
+        0.03200003103875737,
+        0.03200003489518294
+      ],
+      "opposite_plane_deviation": 5.5221729411414344e-09,
+      "mesh": {
+        "vertices": 6,
+        "faces": 5,
+        "volume": 0.0017957936814403863
+      }
+    },
+    "PanelR02": {
+      "base_vertex_gaps": [
+        0.05225978046655655,
+        0.031160417944192886,
+        0.05326247587800026,
+        0.03216315060853958
+      ],
+      "side_lengths": [
+        0.3900000547087498,
+        0.3900000508282396,
+        0.3900000820361458
+      ],
+      "side_ratio": 1.000000080020262,
+      "thicknesses": [
+        0.03199990908615291,
+        0.03199990401458308,
+        0.031999901358981564
+      ],
+      "opposite_plane_deviation": 7.727171347227113e-09,
+      "mesh": {
+        "vertices": 6,
+        "faces": 5,
+        "volume": 0.0021075540778919977
+      }
+    },
+    "PanelL02": {
+      "base_vertex_gaps": [
+        0.05225968360900879,
+        0.03116030991077423,
+        0.053262509405612946,
+        0.032163042575120926
+      ],
+      "side_lengths": [
+        0.3900000547087498,
+        0.3900000508282396,
+        0.3900000820361458
+      ],
+      "side_ratio": 1.000000080020262,
+      "thicknesses": [
+        0.03199990908615291,
+        0.03199990401458308,
+        0.031999901358981564
+      ],
+      "opposite_plane_deviation": 7.727171347227113e-09,
+      "mesh": {
+        "vertices": 6,
+        "faces": 5,
+        "volume": 0.0021075540778919795
+      }
+    },
+    "PanelR03": {
+      "base_vertex_gaps": [
+        0.06849167495965958,
+        0.04856714606285095,
+        0.06809546798467636,
+        0.04817087575793266
+      ],
+      "side_lengths": [
+        0.3700001806569021,
+        0.36999997205327384,
+        0.3700001782289211
+      ],
+      "side_ratio": 1.0000005637936324,
+      "thicknesses": [
+        0.03200011420994997,
+        0.03200012155311782,
+        0.03200011724108576
+      ],
+      "opposite_plane_deviation": 7.343167851558974e-09,
+      "mesh": {
+        "vertices": 6,
+        "faces": 5,
+        "volume": 0.0018969498781264047
+      }
+    },
+    "PanelL03": {
+      "base_vertex_gaps": [
+        0.06849167495965958,
+        0.04856706038117409,
+        0.06809546798467636,
+        0.04817081242799759
+      ],
+      "side_lengths": [
+        0.3700001806569021,
+        0.36999997205327384,
+        0.3700001782289211
+      ],
+      "side_ratio": 1.0000005637936324,
+      "thicknesses": [
+        0.03200011420994997,
+        0.03200012155311782,
+        0.03200011724108576
+      ],
+      "opposite_plane_deviation": 7.343167851558974e-09,
+      "mesh": {
+        "vertices": 6,
+        "faces": 5,
+        "volume": 0.001896949878126377
+      }
+    }
+  },
+  "nonpanel_intersections": [],
+  "panel_intersections": [],
+  "mirror_error": 0,
+  "protection": {
+    "status": "PASS",
+    "candidate_sha256": "9333b46b11ccc71111357bc1816dcdf39b72dcb0f5398259542571baae7344f2",
+    "approved_face_and_eye_parts": {
+      "CentralArmor": {
+        "status": "PASS",
+        "geometry_sha256": "c78bef0383a6c456f4f73312fa0cb1aa98c9e1918b788f9dcae327574e6bf4dd",
+        "vertices": 10,
+        "faces": 8
+      },
+      "RightWedgeArmor": {
+        "status": "PASS",
+        "geometry_sha256": "9b45f54a60157a387449b72b047f9a3789aab6dea9beea555398ab21e288f96b",
+        "vertices": 8,
+        "faces": 5
+      },
+      "LeftWedgeArmor": {
+        "status": "PASS",
+        "geometry_sha256": "c6473aeb5f3b72f9a600202ef6608ff0c2eea4b12804d6adbea95cf802925296",
+        "vertices": 8,
+        "faces": 5
+      },
+      "EyeR_OuterRing": {
+        "status": "PASS",
+        "geometry_sha256": "5ea67d512c746707702eb68e254023e9933883ac03f13863b6214d9fd488e470",
+        "vertices": 1860,
+        "faces": 1860
+      },
+      "EyeR_AnnularSupport": {
+        "status": "PASS",
+        "geometry_sha256": "4a9d3a94b08df7030e4f028e0a1253618b88a9672186c9448eac7c36efbaa7dd",
+        "vertices": 1890,
+        "faces": 1890
+      },
+      "EyeL_OuterRing": {
+        "status": "PASS",
+        "geometry_sha256": "9119f66db77a1dd137f68bdb1792fc24497b57d5194a43f51d52d87c172f0934",
+        "vertices": 1860,
+        "faces": 1860
+      },
+      "EyeL_AnnularSupport": {
+        "status": "PASS",
+        "geometry_sha256": "5417e5042b511430271c6c3c8ac55ab1e01d5a941fafd2c52613694a81d219b1",
+        "vertices": 1890,
+        "faces": 1890
+      }
+    },
+    "approved_mouth_and_chin_geometry_sha256": {
+      "MouthMesh02": "02f272941466fd4ce4304c84437e6fb20c9ad7e86d091d06348f8351c8311dd3",
+      "MouthFrame02": "e0bd469a744a3cfea70dcb0cfaede3923fbeb74e8f741532c0db782074cf261a",
+      "ChinArmor04": "adce11ea73a8038c4a602e0ddba68879a4ca9a26fd67e242b3e6e9234b5b3bdc"
+    },
+    "immutable_blends_verified": 19
+  },
+  "both_original_spike_blends_sha256": {
+    "zard-head-spikes-01.blend": "279da47fe8ce05445f31291af7b4e02b5f2ba18d707d575ae9c31a825c344f65",
+    "zard-head-spikes-02.blend": "ae4396828f9a0957e96ae43c93aa54a6b4d33a2f354de776234b29dddcafb57d"
+  },
+  "spikes_02_commit": "76ddaea",
+  "frozen_parts": [
+    "CentralArmor",
+    "RightWedgeArmor",
+    "LeftWedgeArmor",
+    "EyeR_OuterRing",
+    "EyeR_AnnularSupport",
+    "EyeL_OuterRing",
+    "EyeL_AnnularSupport",
+    "MouthMesh02",
+    "MouthFrame02",
+    "ChinArmor04",
+    "FittedDome02",
+    "HeadRetentionRing02",
+    "HeadEnvelope_Provisional"
+  ],
+  "existing_materials_unchanged": true,
+  "mode": "appearance only, all exterior fixed; donning untested"
+}
