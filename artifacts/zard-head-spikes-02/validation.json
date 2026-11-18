@@ -1,0 +1,195 @@
+{
+  "source_commit": "41bbddc",
+  "source_sha256": "279da47fe8ce05445f31291af7b4e02b5f2ba18d707d575ae9c31a825c344f65",
+  "spikes": {
+    "SpikeR01": {
+      "front_sides": [
+        0.3600000697718111,
+        0.3600000806977307,
+        0.36000004698220756
+      ],
+      "max_to_min_ratio": 1.0000000936542188,
+      "minimum_ridge_thickness_along_y": 0.18,
+      "root_center": [
+        1.2219587564468384,
+        0.8191165328025818,
+        0.7903390526771545
+      ]
+    },
+    "SpikeL01": {
+      "front_sides": [
+        0.3600000697718111,
+        0.3600000806977307,
+        0.36000004698220756
+      ],
+      "max_to_min_ratio": 1.0000000936542188,
+      "minimum_ridge_thickness_along_y": 0.18,
+      "root_center": [
+        -1.2219587564468384,
+        0.8191165328025818,
+        0.7903390526771545
+      ]
+    },
+    "SpikeR02": {
+      "front_sides": [
+        0.3900000413613337,
+        0.38999998951735476,
+        0.39000005122671283
+      ],
+      "max_to_min_ratio": 1.0000001582291276,
+      "minimum_ridge_thickness_along_y": 0.21,
+      "root_center": [
+        1.273701786994934,
+        1.3110110759735107,
+        0.4951106458902359
+      ]
+    },
+    "SpikeL02": {
+      "front_sides": [
+        0.3900000413613337,
+        0.38999998951735476,
+        0.39000005122671283
+      ],
+      "max_to_min_ratio": 1.0000001582291276,
+      "minimum_ridge_thickness_along_y": 0.21,
+      "root_center": [
+        -1.273701786994934,
+        1.3110110759735107,
+        0.4951106458902359
+      ]
+    },
+    "SpikeR03": {
+      "front_sides": [
+        0.3700001046774519,
+        0.3699999893483533,
+        0.370000048245049
+      ],
+      "max_to_min_ratio": 1.0000003117002754,
+      "minimum_ridge_thickness_along_y": 0.2,
+      "root_center": [
+        1.3178129196166992,
+        1.858599066734314,
+        0.18602240085601807
+      ]
+    },
+    "SpikeL03": {
+      "front_sides": [
+        0.3700001046774519,
+        0.3699999893483533,
+        0.370000048245049
+      ],
+      "max_to_min_ratio": 1.0000003117002754,
+      "minimum_ridge_thickness_along_y": 0.2,
+      "root_center": [
+        -1.3178129196166992,
+        1.858599066734314,
+        0.18602240085601807
+      ]
+    }
+  },
+  "closed_meshes": {
+    "SpikeR01": {
+      "vertices": 8,
+      "faces": 12,
+      "volume": 0.007983508436702116
+    },
+    "SpikeL01": {
+      "vertices": 8,
+      "faces": 12,
+      "volume": 0.007983508436702121
+    },
+    "SpikeR02": {
+      "vertices": 9,
+      "faces": 14,
+      "volume": 0.01550449942118513
+    },
+    "SpikeL02": {
+      "vertices": 9,
+      "faces": 14,
+      "volume": 0.015504499421185104
+    },
+    "SpikeR03": {
+      "vertices": 8,
+      "faces": 12,
+      "volume": 0.020198635642398613
+    },
+    "SpikeL03": {
+      "vertices": 8,
+      "faces": 12,
+      "volume": 0.020198635642398564
+    }
+  },
+  "frozen_nonspike_objects": [
+    "CentralArmor",
+    "RightWedgeArmor",
+    "LeftWedgeArmor",
+    "EyeR_OuterRing",
+    "EyeR_AnnularSupport",
+    "EyeL_OuterRing",
+    "EyeL_AnnularSupport",
+    "MouthMesh02",
+    "MouthFrame02",
+    "ChinArmor04",
+    "FittedDome02",
+    "HeadRetentionRing02",
+    "HeadEnvelope_Provisional"
+  ],
+  "spike_materials_unchanged": true,
+  "fixed_mesh_intersections": [],
+  "spike_pair_intersections": [],
+  "protection": {
+    "status": "PASS",
+    "candidate_sha256": "ae4396828f9a0957e96ae43c93aa54a6b4d33a2f354de776234b29dddcafb57d",
+    "approved_face_and_eye_parts": {
+      "CentralArmor": {
+        "status": "PASS",
+        "geometry_sha256": "c78bef0383a6c456f4f73312fa0cb1aa98c9e1918b788f9dcae327574e6bf4dd",
+        "vertices": 10,
+        "faces": 8
+      },
+      "RightWedgeArmor": {
+        "status": "PASS",
+        "geometry_sha256": "9b45f54a60157a387449b72b047f9a3789aab6dea9beea555398ab21e288f96b",
+        "vertices": 8,
+        "faces": 5
+      },
+      "LeftWedgeArmor": {
+        "status": "PASS",
+        "geometry_sha256": "c6473aeb5f3b72f9a600202ef6608ff0c2eea4b12804d6adbea95cf802925296",
+        "vertices": 8,
+        "faces": 5
+      },
+      "EyeR_OuterRing": {
+        "status": "PASS",
+        "geometry_sha256": "5ea67d512c746707702eb68e254023e9933883ac03f13863b6214d9fd488e470",
+        "vertices": 1860,
+        "faces": 1860
+      },
+      "EyeR_AnnularSupport": {
+        "status": "PASS",
+        "geometry_sha256": "4a9d3a94b08df7030e4f028e0a1253618b88a9672186c9448eac7c36efbaa7dd",
+        "vertices": 1890,
+        "faces": 1890
+      },
+      "EyeL_OuterRing": {
+        "status": "PASS",
+        "geometry_sha256": "9119f66db77a1dd137f68bdb1792fc24497b57d5194a43f51d52d87c172f0934",
+        "vertices": 1860,
+        "faces": 1860
+      },
+      "EyeL_AnnularSupport": {
+        "status": "PASS",
+        "geometry_sha256": "5417e5042b511430271c6c3c8ac55ab1e01d5a941fafd2c52613694a81d219b1",
+        "vertices": 1890,
+        "faces": 1890
+      }
+    },
+    "approved_mouth_and_chin_geometry_sha256": {
+      "MouthMesh02": "02f272941466fd4ce4304c84437e6fb20c9ad7e86d091d06348f8351c8311dd3",
+      "MouthFrame02": "e0bd469a744a3cfea70dcb0cfaede3923fbeb74e8f741532c0db782074cf261a",
+      "ChinArmor04": "adce11ea73a8038c4a602e0ddba68879a4ca9a26fd67e242b3e6e9234b5b3bdc"
+    },
+    "immutable_blends_verified": 19
+  },
+  "assembly": "All outer armor fixed; donning untested; appearance only"
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": {
+    "front.png": "02087078d5ae2c4adf08ec2c318c426c180cb538d9bf70b5397f3c475a7c2110",
+    "left.png": "f91f8e4c01ed6b8f2eacb9039d825a253e7ee49aece145ed959fdbd713eb6936",
+    "oblique-right.png": "9fe1e5f486cc7d16da00eb891efcd684b75ee74d27ef9b8fb7ca128ec36b2123",
+    "rear.png": "86546b61e994e9b307eb088caa6129e6aa4abfa03df829940065899d5566dd1f",
+    "review-views.png": "f472297b1be7f62119e70b2a99490ca4dd2a1a4a3ee8544c15ba3d8adb466778",
+    "right.png": "cd8f3e8e99ccaf8044a5527092092f4d9843c41e70e8633b129fe44cc9156798",
+    "spikes-only.png": "f7d798e5f6df3b3745f7ee62a4d14942e0cc06190a8f5768ae50e338ec8c0fa6",
+    "validation.json": "7b6980ccc61eb86f7c4cd9e1415266c24d9f5b89d715fa90b026308e6dcf3b81",
+    "zard-head-spikes-02.blend": "ae4396828f9a0957e96ae43c93aa54a6b4d33a2f354de776234b29dddcafb57d"
+  }
+}
