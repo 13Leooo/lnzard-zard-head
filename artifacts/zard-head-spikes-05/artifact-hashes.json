@@ -1,0 +1,20 @@
+{
+  "sha256": {
+    "04-front.png": "a545a84e5ceec6e9e1981715efb5cf93ea57417842aad4a06fdc220be97eec02",
+    "04-oblique.png": "587d2f313c0db1a4261b1dc323377231acc890490628e6dce21a7588aecfe550",
+    "04-right.png": "ef8c72fe15a98d5c14cd5cd444b79ad0e6e4ec41d2e43e3a13dc509092fe138e",
+    "04-vs-05.png": "629785333937e6ab25a890e3b1a53c19aa2fa3e98335417482a54c6694ffb492",
+    "cameras-04.json": "ae0e98f55b71655996004876f33f5af93a5f23291d0ba5ea3d66deedc2e9c1f8",
+    "cameras-05.json": "c2ad52a06d1273f1654a3771f4f4a0a0cfe69f134f4de0be5b66b7bd6b71f185",
+    "connections.png": "0fc91d8e807afef1cd2a7c5f9a1c92e7ce4ea3b160b75b6c5403f4c6c7e4e588",
+    "off-front.png": "8e881cf2f30b2b4de49a77d6cdd297b64544214311adf85c72b534d82091b526",
+    "off-left.png": "8d63fee4386fbcbc570d8508516c4f0b18d0962f93917774dac093f15ac37b9e",
+    "off-oblique.png": "98774f521ecb00072dc2728d3a564c8c72ffc08d962bf9abb457cf5cb071b104",
+    "off-rear.png": "002966747c29d5ecc3567ea35941002cf07d99d9ed6a529383c67caf194af222",
+    "off-right.png": "32e89f466ef919b76a2f2ec171559a6b102dc0e29dcc339a249a2dd79858fb4c",
+    "on-dark.png": "29d078db4e51e11e0ac30247e19bed4f52ede61aa942114985d42e092015121a",
+    "review-views.png": "ddb290e687d5f76f9cd8161676471db366e2f14edbdeb2e643f7328ffb2f4a15",
+    "validation.json": "8dda174291f8db9fdfefd264282a2551dffa09702a229b204c56e5dd16294ec3",
+    "zard-head-spikes-05.blend": "fb7e8a9211c683ee4163e2d3a033277ee48df1945f7220799f7e0ba55d9b2de2"
+  }
+}
