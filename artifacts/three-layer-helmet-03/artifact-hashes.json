@@ -1,0 +1,18 @@
+{
+  "sha256": {
+    "dome-only.png": "41ac7c0d59ea6a0d8d2e53b67303f987c97423bfcf7cfbe9de61ae8a58cab858",
+    "front.png": "8587faa2e91176835b61f33bc37b39174820e7b35da0c5fd0f68a190efef8a5b",
+    "gap-distances.csv": "cefe2334341557f78abea3ac447dfb64811769cee19aaf52624e3ccb2a264fb0",
+    "gap-zoom.png": "9f47f71720fced42562fdcf15c3f5fc97587ab823fa25d87882278bede294845",
+    "oblique-right.png": "3935efce92c6550dab0030006449649cf7f059c8845696369332a7b6614a35d0",
+    "rear-02.png": "c6fbe09919c49cc1dce2afd0cae85351fccd6190ed8f879cacab9546a764c649",
+    "rear-comparison.png": "71ac13dd3ba71ef9783380602885bca00e870b8feec06fec7114c31dd84c9ae9",
+    "rear.png": "8be5540a66a2dae693bce95f80b33e110184bad6242aea87902a81aaabad224f",
+    "review-views.png": "e7061a46b36e2ac58f8e1a73a41853698ddab4e8eec2258724ce8818b2516c9a",
+    "right.png": "1b6d0d5c4d1b820a5ec175e0be9dc655ad3dfe5f38f5ccf9bf199bd5da9d7a05",
+    "sections.png": "11f8de4d9320c15908b9c372dd3e39085607a6dedcc4262db7f519ca25f7c33a",
+    "top.png": "dd573c6bee2da2d0a26702c85f4b4d80f27b90f4bd7f32986508290abab8b6bd",
+    "validation.json": "818e27d77f0d29a883c2c8a3bb217bb37f1017d1cf17deb38c8645a685da0856",
+    "zard-three-layer-helmet-03.blend": "d3c7aa0946fff11d0901e88525f22a74c4576f24f6e3d1d425b51da0ef1402b6"
+  }
+}

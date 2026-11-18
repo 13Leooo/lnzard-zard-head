@@ -1,0 +1,13 @@
+armor_part,control_point,02_scene_units,03_scene_units
+CentralArmor,F01,0.150478,0.053779
+CentralArmor,F02R,0.570030,0.380877
+CentralArmor,F02L,0.569982,0.380820
+CentralArmor,BandC,0.232886,0.216889
+RightWedgeArmor,TempleJ_R,0.744815,0.563916
+RightWedgeArmor,F03R,0.212357,0.211449
+RightWedgeArmor,BandR,0.353911,0.179230
+LeftWedgeArmor,TempleJ_L,0.744815,0.563890
+LeftWedgeArmor,F03L,0.212357,0.211441
+LeftWedgeArmor,BandL,0.353901,0.179739
+ChinArmor04,RR,0.605014,0.605014
+ChinArmor04,RL,0.605014,0.605014
