@@ -1,0 +1,12 @@
+{
+  "sha256": {
+    "four-view.png": "72a9050188ec0054c1d54d3483a06fac980642df199117abcc0dfa0837456d24",
+    "front.png": "f73ab7d1c6424f0e7a238ea9b8ebc1b4288824da8c92f4266f6cfd831ad43f82",
+    "mesh-edges.png": "a67eaad48ae46bb9e8280f7ea9f7dcca18b2f8f4fbeca1d2e1b4b203f89ce518",
+    "oblique-right.png": "d778514431bde7820d3fe28d7c961a71ee66178cdad3ca435665229471421aa6",
+    "right.png": "e52b6e394c21cb28dc40f1c224c72d4086a50f5d0249ba9af725d6556ec23727",
+    "top.png": "5d3327e286d2201b21c0bb055bc7b52494b7e3e20dffefc2ba92dcb3f30a0ca0",
+    "validation.json": "5d8dd684aef89d085b7fd0f96d7ddd0bce41e72c2fc4859dcb169baec1d007ff",
+    "zard-crown-cover-prototype-01.blend": "a421333f395bbb05ef313409fb206da28f2a350d8c8f3bc7a64b316aad8e8a77"
+  }
+}
