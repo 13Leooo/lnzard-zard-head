@@ -1,0 +1,18 @@
+{
+  "sha256": {
+    "armor-gaps.png": "a16bf0ecab52b71fcac2f6f270c90e6dccee085be97e4fc1885d775a9ad33ff0",
+    "dome-only.png": "1238f531af9a97a0b86d5e098eaee0d5587806bd89cead1a44e097c54f902578",
+    "exploded-labeled.png": "7185e9d08ade961b795afd69c58d7e99500115c3aa8b2cc6034dae9bca9ac403",
+    "exploded.png": "796937a49ea9404d998f16b6c4bd145cabf9fe3a492abe02776213598fbd0f60",
+    "front.png": "93cf54d23a45133c2d4210316907271b8b0a1c578851c21bbd2776ef441ed02a",
+    "oblique-right.png": "8219f14c1ff4915a4656fa444767f389f814f6844d472503d2a9fe33d2674743",
+    "rear.png": "d6a9d143521844ebf2a18f110264cef1f95aa1380e8509a9c6e51e46dc6e6d87",
+    "review-views.png": "eeda4cc3d7ec5bb395be85098138622ddb424d811ce0a501adcea28f8e9a3df8",
+    "right.png": "8b89800c1c128128280f2b2e4c7ad7cce4e8720dc28bfbc4c8edbdee0fee970b",
+    "ring-only.png": "18e56890afb409f359faf59dd6bf304e3b271dafe2c8ba5540feb58371e208b2",
+    "sections.png": "3921550567140b954aa51d8982f7a3e40623a8cf12a3837a60aacaff6eae1869",
+    "top.png": "d15e30968b636e682f7fa109d0cd6181ce3c4fd7d6c7fb304675c7292c016e71",
+    "validation.json": "878821aa00db974bfc049e1155f6eeba5f579fe59262cc49e99996502f6ad4c8",
+    "zard-three-layer-helmet-02.blend": "d43af41bda8938351b9c84fc2dbf3470e1905df2e9a92ba98f90369849370eb4"
+  }
+}

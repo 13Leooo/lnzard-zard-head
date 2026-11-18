@@ -1,0 +1,325 @@
+{
+  "topology": {
+    "FittedDome02": {
+      "vertices": 3074,
+      "faces": 3136,
+      "mirror_error": 0,
+      "volume_scene_units_cubed": 0.28015005169771506
+    },
+    "HeadRetentionRing02": {
+      "vertices": 256,
+      "faces": 256,
+      "mirror_error": 0,
+      "volume_scene_units_cubed": 0.02046167928684402
+    }
+  },
+  "clearance": {
+    "seated_min_radius_by_part": {
+      "CentralArmor": 1.2344321012496948,
+      "RightWedgeArmor": 1.3020634651184082,
+      "LeftWedgeArmor": 1.3020634651184082,
+      "EyeR_OuterRing": 1.3226284980773926,
+      "EyeR_AnnularSupport": 1.3020634651184082,
+      "EyeL_OuterRing": 1.3226284980773926,
+      "EyeL_AnnularSupport": 1.3020634651184082,
+      "MouthMesh02": 1.5671923160552979,
+      "MouthFrame02": 1.565759539604187,
+      "ChinArmor04": 1.1805481910705566,
+      "FittedDome02": 1.0438696146011353,
+      "HeadRetentionRing02": 1.0130701065063477
+    },
+    "dome_max_radius": 1.169310567672057,
+    "dome_armor_intersections": 0,
+    "dome_ring_surface_overlaps": 0,
+    "direct_head_entry": {
+      "center_start": [
+        0,
+        0.96,
+        -3.6
+      ],
+      "center_end": [
+        0,
+        0.96,
+        -0.18
+      ],
+      "sample_min_radius": {
+        "CentralArmor": 1.2344321012496948,
+        "RightWedgeArmor": 1.3020634651184082,
+        "LeftWedgeArmor": 1.3020634651184082,
+        "EyeR_OuterRing": 1.3226284980773926,
+        "EyeR_AnnularSupport": 1.3020634651184082,
+        "EyeL_OuterRing": 1.3226284980773926,
+        "EyeL_AnnularSupport": 1.3020634651184082,
+        "MouthMesh02": 1.239885687828064,
+        "MouthFrame02": 1.2313953638076782,
+        "ChinArmor04": 0.41526955366134644,
+        "FittedDome02": 1.0379574298858643,
+        "HeadRetentionRing02": 1.0130701065063477
+      },
+      "continuous_lower_bound": {
+        "CentralArmor": 1.2280870177617542,
+        "RightWedgeArmor": 1.2957183816304676,
+        "LeftWedgeArmor": 1.2957183816304676,
+        "EyeR_OuterRing": 1.316283414589452,
+        "EyeR_AnnularSupport": 1.2957183816304676,
+        "EyeL_OuterRing": 1.316283414589452,
+        "EyeL_AnnularSupport": 1.2957183816304676,
+        "MouthMesh02": 1.2335406043401234,
+        "MouthFrame02": 1.2250502803197376,
+        "ChinArmor04": 0.40892447017340583,
+        "FittedDome02": 1.0316123463979237,
+        "HeadRetentionRing02": 1.006725023018407
+      },
+      "A_assembled_clear": false,
+      "B_dome_ring_only_clear": true
+    },
+    "B_front_armor_attachment": {
+      "sample_count": 81,
+      "blocked_samples": [],
+      "continuous_test_sample_count": 401,
+      "inner_layers_max_radius": 1.169310567672057,
+      "continuous_radius_lower_bound_by_part": {
+        "CentralArmor": 1.22967019648779,
+        "RightWedgeArmor": 1.2973015603565035,
+        "LeftWedgeArmor": 1.2973015603565035,
+        "EyeR_OuterRing": 1.3178665933154878,
+        "EyeR_AnnularSupport": 1.2973015603565035,
+        "EyeL_OuterRing": 1.3178665933154878,
+        "EyeL_AnnularSupport": 1.2973015603565035,
+        "MouthMesh02": 1.562430411293393,
+        "MouthFrame02": 1.5609976348422823,
+        "ChinArmor04": 1.175786286308652
+      },
+      "continuous_guide_clear": true,
+      "continuous_dome_ring_clear": true
+    }
+  },
+  "rear_extent_y": {
+    "01": 2.135999917984009,
+    "02": 2.095311164855957
+  },
+  "armor_gap_landmarks": [
+    {
+      "armor": "CentralArmor",
+      "control": "BandC",
+      "armor_xyz": [
+        0.0,
+        -0.2052990198135376,
+        0.699999988079071
+      ],
+      "dome_xyz": [
+        0.0,
+        -0.01668577268719673,
+        0.5633943676948547
+      ],
+      "gap_02": 0.23288635909557343,
+      "gap_01": 0.26465046405792236
+    },
+    {
+      "armor": "RightWedgeArmor",
+      "control": "F03R",
+      "armor_xyz": [
+        0.4747048616409302,
+        -0.3680405914783478,
+        -0.11500503867864609
+      ],
+      "dome_xyz": [
+        0.3916012644767761,
+        -0.17280128598213196,
+        -0.12343676388263702
+      ],
+      "gap_02": 0.21235744655132294,
+      "gap_01": 0.26265662908554077
+    },
+    {
+      "armor": "LeftWedgeArmor",
+      "control": "F03L",
+      "armor_xyz": [
+        -0.4747048616409302,
+        -0.3680405914783478,
+        -0.11500503867864609
+      ],
+      "dome_xyz": [
+        -0.39160168170928955,
+        -0.17280112206935883,
+        -0.12343676388263702
+      ],
+      "gap_02": 0.21235744655132294,
+      "gap_01": 0.2626565992832184
+    },
+    {
+      "armor": "ChinArmor04",
+      "control": "RR",
+      "armor_xyz": [
+        1.421589970588684,
+        1.6022857427597046,
+        -0.7257143259048462
+      ],
+      "dome_xyz": [
+        0.876866340637207,
+        1.3933755159378052,
+        -0.5654820203781128
+      ],
+      "gap_02": 0.6050138473510742,
+      "gap_01": 0.6179088950157166
+    },
+    {
+      "armor": "ChinArmor04",
+      "control": "RL",
+      "armor_xyz": [
+        -1.421589970588684,
+        1.6022857427597046,
+        -0.7257143259048462
+      ],
+      "dome_xyz": [
+        -0.876866340637207,
+        1.3933755159378052,
+        -0.5654820203781128
+      ],
+      "gap_02": 0.6050138473510742,
+      "gap_01": 0.6179088950157166
+    }
+  ],
+  "ring_support_candidates": [
+    {
+      "position": "forehead",
+      "ring_nominal_xyz": [
+        1.0276368490467192e-16,
+        -0.04123363643884659,
+        0.27000001072883606
+      ],
+      "dome_xyz": [
+        0.003757777391001582,
+        -0.13044553995132446,
+        0.31256452202796936
+      ],
+      "gap": 0.09891724586486816
+    },
+    {
+      "position": "right_temple",
+      "ring_nominal_xyz": [
+        0.8391291499137878,
+        0.9599999785423279,
+        0.27000001072883606
+      ],
+      "dome_xyz": [
+        0.8976203799247742,
+        0.9645084142684937,
+        0.29227641224861145
+      ],
+      "gap": 0.06275179237127304
+    },
+    {
+      "position": "left_temple",
+      "ring_nominal_xyz": [
+        -0.8391291499137878,
+        0.9599999785423279,
+        0.27000001072883606
+      ],
+      "dome_xyz": [
+        -0.8976104259490967,
+        0.9645814299583435,
+        0.2922725975513458
+      ],
+      "gap": 0.06274645030498505
+    },
+    {
+      "position": "occiput",
+      "ring_nominal_xyz": [
+        0.0,
+        1.9612336158752441,
+        0.27000001072883606
+      ],
+      "dome_xyz": [
+        -0.0005110708298161626,
+        1.975235104560852,
+        0.27562078833580017
+      ],
+      "gap": 0.015096224844455719
+    }
+  ],
+  "nominal_scale": {
+    "ring_inner_z": 0.27,
+    "ring_inner_perimeter_units": 5.663116119872244,
+    "cm_per_scene_unit_by_60cm_assumption": 10.594873693205068
+  },
+  "original_blend_sha256": {
+    "artifacts/bilateral-eye-fit/zard-bilateral-eye-fit.blend": "56854b69460bbf21d1ff97744c3548a5bff305dd8f0ba66c87bff7b4ecc175de",
+    "artifacts/crown-cover-01/zard-crown-cover-prototype-01.blend": "a421333f395bbb05ef313409fb206da28f2a350d8c8f3bc7a64b316aad8e8a77",
+    "artifacts/face-armor-prototype-v2/zard-face-armor-prototype-02.blend": "dfbad06e3f3f704c6b16f1b1b0f23a7f0bc178632e5f8ed0396f4127f6e871e9",
+    "artifacts/face-armor-prototype-v3/zard-face-armor-prototype-03.blend": "dcf86fd86029ed487ba38a200a9db0ef677ad2b2370565879ad42bbc23577d5c",
+    "artifacts/inner-helmet-shell-01/zard-inner-helmet-shell-01.blend": "d98492c9d11cb05f78472d14c10efb2b416dba7dd58dbf24ae1359ae8d69a501",
+    "artifacts/integrated-helmet-trial/zard-integrated-helmet-trial.blend": "130a4fba22f42f462e7b98621c8ababbab726d7b39aedf23df33aa47867fa167",
+    "artifacts/mouth-armor-01/zard-mouth-armor-prototype-01.blend": "b94a1bb485bc7beaac0f5d3b530c83206a80045c7d5f5421790e25ecf56ab16c",
+    "artifacts/mouth-jaw-02/zard-mouth-jaw-prototype-02.blend": "09c87d08577db7f90f173aa64d9728bb6567ffd8f5ceffb7cdd071978a922b51",
+    "artifacts/mouth-jaw-03/zard-mouth-jaw-prototype-03.blend": "85bf3ee023d3e389348158ea3beb18fc6fb401a1b977811ce0322f70fc018e2f",
+    "artifacts/mouth-jaw-04/zard-mouth-jaw-prototype-04.blend": "50be1ed73b9a3c682d56e2f23a18258964ce95fcd7cb705337d173cf6fc014eb",
+    "artifacts/phase2/zard-front-initial.blend": "1c2f73179cecf41df10879821fdd0ab14791b6509aeb4a7864aa706051b32d70",
+    "artifacts/phase3-face-appearance/zard-face-appearance.blend": "768ce61eeb0f08f039c58cfe82507884510e7752f963cfee7cd0adb5d1e0d721",
+    "artifacts/phase3-multireference-face/zard-multireference-face-trial.blend": "0736da9fb1fa2a3d1366e1d52b719b0dee35d01a21b48fb12fd76e3affb45420",
+    "artifacts/phase3-side-oblique-reconstruction/zard-side-oblique-trial.blend": "5d1d43eaa1053949fb3f80a0127b6f65243fd51b13ab70a395e96f6cb07686d0",
+    "artifacts/phase3-surface-refinement/zard-surface-refined.blend": "4d79801abfab8b9ce4734a147ce70f08e25cb82bd4f030feea1ee2784f4fcfd8",
+    "artifacts/phase3/zard-full-head-initial.blend": "df505976405a2e387ccbf6ba8f04b77512c586d80454cca4d283f1092e40ae84",
+    "artifacts/phase4-concept-a/zard-phase4-concept-a.blend": "35268525ca8af98e035a99e0246a0d8034702024cb89c9515c56da3bdd63ef68",
+    "artifacts/phase5b1-armor-reconstruction/zard-phase5b1-two-armor-trial.blend": "d4e2d288aa1b87e140c35ff0a0cfab0f2afa86c8b7d7ad17e030f2537ed3e0df",
+    "artifacts/phase5b2-symmetric-armor/zard-phase5b2-symmetric-armor.blend": "22ca6509c1725ab548c6e30a23eab02c4850161e17e49fea08d6a83dc3a63d03",
+    "artifacts/phase5b3-right-eye/zard-phase5b3-right-eye-trial.blend": "e5ab0cea4fe1db837d01269a06bbb0652e5eb9369d2b0443898cba1f058bc5cc",
+    "artifacts/rear-shell-study-01/zard-rear-shell-study-01.blend": "5f8fcfe563d24b76b49787033287ab2b9abe7a3b756e224edef4f300c0b33734",
+    "artifacts/right-eye-fit-prototype-c/zard-right-eye-fit-prototype-c.blend": "6f3c29cac1dc78b1db80c523434a31afea8903a8b8aa8aebb7394c2d97c02a7e"
+  },
+  "protection": {
+    "status": "PASS",
+    "candidate_sha256": "d43af41bda8938351b9c84fc2dbf3470e1905df2e9a92ba98f90369849370eb4",
+    "approved_face_and_eye_parts": {
+      "CentralArmor": {
+        "status": "PASS",
+        "geometry_sha256": "c78bef0383a6c456f4f73312fa0cb1aa98c9e1918b788f9dcae327574e6bf4dd",
+        "vertices": 10,
+        "faces": 8
+      },
+      "RightWedgeArmor": {
+        "status": "PASS",
+        "geometry_sha256": "9b45f54a60157a387449b72b047f9a3789aab6dea9beea555398ab21e288f96b",
+        "vertices": 8,
+        "faces": 5
+      },
+      "LeftWedgeArmor": {
+        "status": "PASS",
+        "geometry_sha256": "c6473aeb5f3b72f9a600202ef6608ff0c2eea4b12804d6adbea95cf802925296",
+        "vertices": 8,
+        "faces": 5
+      },
+      "EyeR_OuterRing": {
+        "status": "PASS",
+        "geometry_sha256": "5ea67d512c746707702eb68e254023e9933883ac03f13863b6214d9fd488e470",
+        "vertices": 1860,
+        "faces": 1860
+      },
+      "EyeR_AnnularSupport": {
+        "status": "PASS",
+        "geometry_sha256": "4a9d3a94b08df7030e4f028e0a1253618b88a9672186c9448eac7c36efbaa7dd",
+        "vertices": 1890,
+        "faces": 1890
+      },
+      "EyeL_OuterRing": {
+        "status": "PASS",
+        "geometry_sha256": "9119f66db77a1dd137f68bdb1792fc24497b57d5194a43f51d52d87c172f0934",
+        "vertices": 1860,
+        "faces": 1860
+      },
+      "EyeL_AnnularSupport": {
+        "status": "PASS",
+        "geometry_sha256": "5417e5042b511430271c6c3c8ac55ab1e01d5a941fafd2c52613694a81d219b1",
+        "vertices": 1890,
+        "faces": 1890
+      }
+    },
+    "approved_mouth_and_chin_geometry_sha256": {
+      "MouthMesh02": "02f272941466fd4ce4304c84437e6fb20c9ad7e86d091d06348f8351c8311dd3",
+      "MouthFrame02": "e0bd469a744a3cfea70dcb0cfaede3923fbeb74e8f741532c0db782074cf261a",
+      "ChinArmor04": "adce11ea73a8038c4a602e0ddba68879a4ca9a26fd67e242b3e6e9234b5b3bdc"
+    },
+    "immutable_blends_verified": 19
+  },
+  "approved_materials_unchanged": true
+}
