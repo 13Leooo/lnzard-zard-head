@@ -1,0 +1,14 @@
+{
+  "sha256": {
+    "five-view.png": "3b946031b78e30552b29f8a068062234862f32e21e96ca1e2f5622d5433bb7b3",
+    "front.png": "83bdfeca704319de50d9ffcaf1067ccb698ba8e21fc1a3b03e782b4fb225d81e",
+    "mesh-edges.png": "4593967ec76474ecacd8630eeabfc89672f074908a0376b90699fb8b9f3a99ac",
+    "oblique-right.png": "536b8c3a8d3d4ffa23f1e2f49d0da2040eea888eb4eed9a156fd359d8f73df34",
+    "rear.png": "f80094d374aea18c808cb7dc309fa2e108d49fcb9efda9e6522bc0879cb20fd6",
+    "right.png": "5f97351d075fd1e9260f72aa2e15caa991271a0a55dea818a69f1e63a8d3ad25",
+    "sections.png": "fd599e9f518ea5e1474fcf6b438d7e7ca0cdcecd8526f8b9bffd160c2433b217",
+    "top.png": "830966bd3b0a7a9d89a338a72eb0b8917dee5d5d9fc757f9cbc6870b37e86d43",
+    "validation.json": "ffef51c2b1bc6b1c9db1a30db9288295ae18871dac986e4cdb41d4853e345de9",
+    "zard-rear-shell-study-01.blend": "5f8fcfe563d24b76b49787033287ab2b9abe7a3b756e224edef4f300c0b33734"
+  }
+}
