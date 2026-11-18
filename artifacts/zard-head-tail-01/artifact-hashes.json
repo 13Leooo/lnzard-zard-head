@@ -1,0 +1,18 @@
+{
+  "sha256": {
+    "connection.png": "184897b829072eb08f94ab2171ee2aac97b666546f2ce7072227a5be1913de7f",
+    "front.png": "9e24d406119fc44dda0e6f68bb440e3775fa2001655c3c4263ca4c2fa6b55bdd",
+    "left.png": "271afe88fdffe63dce43714715db2efd2a595aacb84901fff6c7868a58bac79b",
+    "oblique.png": "0d1143ebd668cadae252d86ff0f1afb3a468b6b1af83be9e0818725cccb1dd33",
+    "rear.png": "dddf02b9e5723d1e1726fb5fb1ec4be668bfc4348bc0aaa53ebe3d63c372bfb7",
+    "review-views.png": "e19cedec5f5e679a6b5f77d1d764d5002b23f9ef65beb08d6c27019d1cecf1f2",
+    "right.png": "d9861897a4a9d7bca1980f8e8c6ba2db0b0f11284564485ac299e65df6f06140",
+    "tail-and-fit.png": "8c8d9603f298c3fd822ce5b6be366b212a4f0520dbb6cee1ac6c6907049d8566",
+    "tail-motion.mp4": "ce957258b50b5b969d04f4f581e56fe04e5cc02f29c5923b6d9e2de92a79985f",
+    "tail-only.png": "27f3caac58b5083c96404edec021b9d7c7cd0a538df8ffa41acdfd1c96512765",
+    "validation.json": "c28aab091da733d616dbf4ddd69714139b94f837ec26cd4b1e237e5694c159c7",
+    "worn-rear.png": "89911b24600801f607b21169133ea53fa7446e5629fc6b81874088e424e4e09e",
+    "worn-side.png": "c9447793d026afdfccdbac864ded5f1223f44b08426793c94a1e68e9a47973fd",
+    "zard-head-tail-01.blend": "fd1b615ba8978764ae0077421a296be74a51eb3242dc29819407311921e976d6"
+  }
+}
