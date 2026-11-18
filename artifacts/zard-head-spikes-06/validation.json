@@ -1,0 +1,368 @@
+{
+  "parts": {
+    "PanelR01": {
+      "seated_on": "RightWedgeArmor",
+      "allowed_contact_pairs": 6,
+      "signed_root_depths": [
+        -0.010751213878393173,
+        -0.010751113295555115,
+        -0.02124875783920288,
+        -0.021248679608106613
+      ],
+      "surface_contact_xz_y_vertices": [
+        [
+          1.158722162246704,
+          0.6004859209060669,
+          0.9472028017044067
+        ],
+        [
+          1.202180027961731,
+          1.0717604160308838,
+          0.6732211709022522
+        ],
+        [
+          1.1389927864074707,
+          0.6210381388664246,
+          0.9666194319725037
+        ],
+        [
+          1.1814310550689697,
+          1.081254482269287,
+          0.6990666389465332
+        ]
+      ],
+      "contact_lengths": [
+        0.5468584516908097,
+        0.5340267709815736
+      ],
+      "edge_lengths": [
+        0.5600000673492531,
+        0.5599999688120018,
+        0.5600001363668957
+      ],
+      "thickness": 0.031999963125047215,
+      "topology": {
+        "vertices": 6,
+        "faces": 5,
+        "volume": 0.0043453607344925965
+      }
+    },
+    "PanelL01": {
+      "seated_on": "LeftWedgeArmor",
+      "allowed_contact_pairs": 6,
+      "signed_root_depths": [
+        -0.010751213878393173,
+        -0.010751113295555115,
+        -0.02124875783920288,
+        -0.021248679608106613
+      ],
+      "surface_contact_xz_y_vertices": [
+        [
+          -1.158722162246704,
+          0.6004859209060669,
+          0.9472028017044067
+        ],
+        [
+          -1.202180027961731,
+          1.0717604160308838,
+          0.6732211709022522
+        ],
+        [
+          -1.1389927864074707,
+          0.6210381388664246,
+          0.9666194319725037
+        ],
+        [
+          -1.1814310550689697,
+          1.081254482269287,
+          0.6990666389465332
+        ]
+      ],
+      "contact_lengths": [
+        0.5468584516908097,
+        0.5340267709815736
+      ],
+      "edge_lengths": [
+        0.5600000673492531,
+        0.5599999688120018,
+        0.5600001363668957
+      ],
+      "thickness": 0.031999963125047215,
+      "topology": {
+        "vertices": 6,
+        "faces": 5,
+        "volume": 0.004345360798281597
+      }
+    },
+    "PanelR02": {
+      "seated_on": "RightWedgeArmor",
+      "allowed_contact_pairs": 6,
+      "signed_root_depths": [
+        -0.010751187801361084,
+        -0.01075107604265213,
+        -0.021248769015073776,
+        -0.021248653531074524
+      ],
+      "surface_contact_xz_y_vertices": [
+        [
+          1.21117103099823,
+          1.1692641973495483,
+          0.6165360808372498
+        ],
+        [
+          1.2546288967132568,
+          1.6405386924743652,
+          0.3425544798374176
+        ],
+        [
+          1.1914417743682861,
+          1.1898164749145508,
+          0.6359528303146362
+        ],
+        [
+          1.2338799238204956,
+          1.650032639503479,
+          0.368399977684021
+        ]
+      ],
+      "contact_lengths": [
+        0.5468584380664784,
+        0.5340266359334731
+      ],
+      "edge_lengths": [
+        0.5600000141308242,
+        0.5599999688120018,
+        0.5600000964530794
+      ],
+      "thickness": 0.03199992276614787,
+      "topology": {
+        "vertices": 6,
+        "faces": 5,
+        "volume": 0.004345358941647138
+      }
+    },
+    "PanelL02": {
+      "seated_on": "LeftWedgeArmor",
+      "allowed_contact_pairs": 6,
+      "signed_root_depths": [
+        -0.010751187801361084,
+        -0.01075107604265213,
+        -0.021248769015073776,
+        -0.021248653531074524
+      ],
+      "surface_contact_xz_y_vertices": [
+        [
+          -1.21117103099823,
+          1.1692641973495483,
+          0.6165360808372498
+        ],
+        [
+          -1.2546288967132568,
+          1.6405386924743652,
+          0.3425544798374176
+        ],
+        [
+          -1.1914417743682861,
+          1.1898164749145508,
+          0.6359528303146362
+        ],
+        [
+          -1.2338799238204956,
+          1.650032639503479,
+          0.368399977684021
+        ]
+      ],
+      "contact_lengths": [
+        0.5468584380664784,
+        0.5340266359334731
+      ],
+      "edge_lengths": [
+        0.5600000141308242,
+        0.5599999688120018,
+        0.5600000964530794
+      ],
+      "thickness": 0.03199992276614787,
+      "topology": {
+        "vertices": 6,
+        "faces": 5,
+        "volume": 0.004345358941647112
+      }
+    },
+    "PanelR03": {
+      "seated_on": "RightWedgeArmor",
+      "allowed_contact_pairs": 6,
+      "signed_root_depths": [
+        -0.010751187801361084,
+        -0.010751187801361084,
+        -0.021248765289783478,
+        -0.02124883234500885
+      ],
+      "surface_contact_xz_y_vertices": [
+        [
+          1.2636198997497559,
+          1.7380424737930298,
+          0.2858695387840271
+        ],
+        [
+          1.3070778846740723,
+          2.2093167304992676,
+          0.011887991800904274
+        ],
+        [
+          1.243890643119812,
+          1.7585946321487427,
+          0.3052862286567688
+        ],
+        [
+          1.286328911781311,
+          2.218810796737671,
+          0.03773355111479759
+        ]
+      ],
+      "contact_lengths": [
+        0.5468582159259672,
+        0.5340265547302002
+      ],
+      "edge_lengths": [
+        0.5599999343031713,
+        0.5599999688120018,
+        0.5599999467762428
+      ],
+      "thickness": 0.03199992276614787,
+      "topology": {
+        "vertices": 6,
+        "faces": 5,
+        "volume": 0.004345357541872897
+      }
+    },
+    "PanelL03": {
+      "seated_on": "LeftWedgeArmor",
+      "allowed_contact_pairs": 6,
+      "signed_root_depths": [
+        -0.010751187801361084,
+        -0.010751187801361084,
+        -0.021248765289783478,
+        -0.02124883234500885
+      ],
+      "surface_contact_xz_y_vertices": [
+        [
+          -1.2636198997497559,
+          1.7380424737930298,
+          0.2858695387840271
+        ],
+        [
+          -1.3070778846740723,
+          2.2093167304992676,
+          0.011887991800904274
+        ],
+        [
+          -1.243890643119812,
+          1.7585946321487427,
+          0.3052862286567688
+        ],
+        [
+          -1.286328911781311,
+          2.218810796737671,
+          0.03773355111479759
+        ]
+      ],
+      "contact_lengths": [
+        0.5468582159259672,
+        0.5340265547302002
+      ],
+      "edge_lengths": [
+        0.5599999343031713,
+        0.5599999688120018,
+        0.5599999467762428
+      ],
+      "thickness": 0.03199992276614787,
+      "topology": {
+        "vertices": 6,
+        "faces": 5,
+        "volume": 0.004345357519362306
+      }
+    }
+  },
+  "protection": {
+    "status": "PASS",
+    "candidate_sha256": "e4a0cde004f876e9cbf9b045d20d8ca38af746aca3ea55cc48aef5b2e2a07baa",
+    "approved_face_and_eye_parts": {
+      "CentralArmor": {
+        "status": "PASS",
+        "geometry_sha256": "c78bef0383a6c456f4f73312fa0cb1aa98c9e1918b788f9dcae327574e6bf4dd",
+        "vertices": 10,
+        "faces": 8
+      },
+      "RightWedgeArmor": {
+        "status": "PASS",
+        "geometry_sha256": "9b45f54a60157a387449b72b047f9a3789aab6dea9beea555398ab21e288f96b",
+        "vertices": 8,
+        "faces": 5
+      },
+      "LeftWedgeArmor": {
+        "status": "PASS",
+        "geometry_sha256": "c6473aeb5f3b72f9a600202ef6608ff0c2eea4b12804d6adbea95cf802925296",
+        "vertices": 8,
+        "faces": 5
+      },
+      "EyeR_OuterRing": {
+        "status": "PASS",
+        "geometry_sha256": "5ea67d512c746707702eb68e254023e9933883ac03f13863b6214d9fd488e470",
+        "vertices": 1860,
+        "faces": 1860
+      },
+      "EyeR_AnnularSupport": {
+        "status": "PASS",
+        "geometry_sha256": "4a9d3a94b08df7030e4f028e0a1253618b88a9672186c9448eac7c36efbaa7dd",
+        "vertices": 1890,
+        "faces": 1890
+      },
+      "EyeL_OuterRing": {
+        "status": "PASS",
+        "geometry_sha256": "9119f66db77a1dd137f68bdb1792fc24497b57d5194a43f51d52d87c172f0934",
+        "vertices": 1860,
+        "faces": 1860
+      },
+      "EyeL_AnnularSupport": {
+        "status": "PASS",
+        "geometry_sha256": "5417e5042b511430271c6c3c8ac55ab1e01d5a941fafd2c52613694a81d219b1",
+        "vertices": 1890,
+        "faces": 1890
+      }
+    },
+    "approved_mouth_and_chin_geometry_sha256": {
+      "MouthMesh02": "02f272941466fd4ce4304c84437e6fb20c9ad7e86d091d06348f8351c8311dd3",
+      "MouthFrame02": "e0bd469a744a3cfea70dcb0cfaede3923fbeb74e8f741532c0db782074cf261a",
+      "ChinArmor04": "adce11ea73a8038c4a602e0ddba68879a4ca9a26fd67e242b3e6e9234b5b3bdc"
+    },
+    "immutable_blends_verified": 19
+  },
+  "original_spike_blends_sha256": {
+    "zard-head-spikes-01.blend": "279da47fe8ce05445f31291af7b4e02b5f2ba18d707d575ae9c31a825c344f65",
+    "zard-head-spikes-02.blend": "ae4396828f9a0957e96ae43c93aa54a6b4d33a2f354de776234b29dddcafb57d",
+    "zard-head-spikes-03.blend": "9333b46b11ccc71111357bc1816dcdf39b72dcb0f5398259542571baae7344f2",
+    "zard-head-spikes-04.blend": "cbb0b70fe3f97814717195bb208057e2c8349006f573e07052783eaa94457927",
+    "zard-head-spikes-05.blend": "fb7e8a9211c683ee4163e2d3a033277ee48df1945f7220799f7e0ba55d9b2de2"
+  },
+  "spikes_05_commit": "005677d",
+  "panel_edge": 0.56,
+  "supports": 0,
+  "unwanted_intersections": 0,
+  "frozen_parts": [
+    "CentralArmor",
+    "RightWedgeArmor",
+    "LeftWedgeArmor",
+    "EyeR_OuterRing",
+    "EyeR_AnnularSupport",
+    "EyeL_OuterRing",
+    "EyeL_AnnularSupport",
+    "MouthMesh02",
+    "MouthFrame02",
+    "ChinArmor04",
+    "FittedDome02",
+    "HeadRetentionRing02",
+    "HeadEnvelope_Provisional"
+  ],
+  "existing_materials_unchanged": true,
+  "mode": "appearance only, all exterior fixed; donning untested"
+}
