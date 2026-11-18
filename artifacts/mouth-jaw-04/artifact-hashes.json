@@ -1,0 +1,13 @@
+{
+  "sha256": {
+    "approval-protection.json": "c990550a148f2082cf26dc78e7bba351ad17b3b393b2dfe133d87a72619cbe5e",
+    "before-after.png": "0732aa6fde49f88d3330fda380e94c49968717ad045c337223546c7db96bcf08",
+    "front.png": "5305cceff8be99bb0284f089023d1084fabbd9d8aea9bbe9171c29fbcdf2bd4f",
+    "mesh-edges.png": "e0794833dad3be38acde6af495d83721baa1b239026d2ec2f5a105772d4e7c41",
+    "oblique-right.png": "d7b4ffc2b7539cc4f89205cc3b21018d0d052cbffc847d987f2b3ce05045c39f",
+    "right.png": "c209b15fc2c1119d021defee1eddde8113aa35d928fc4fbda2b5229aeb76d35c",
+    "three-view.png": "7b3a66464887a4f593bcaf3295bfe60664bb5d952812b552f2924ba236d5811c",
+    "validation.json": "c78379ceba16361a8239f4f5ef632dc0dc8f75a4fd538eddead0c76e15b3165a",
+    "zard-mouth-jaw-prototype-04.blend": "50be1ed73b9a3c682d56e2f23a18258964ce95fcd7cb705337d173cf6fc014eb"
+  }
+}

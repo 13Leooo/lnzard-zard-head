@@ -1,0 +1,5 @@
+{
+  "head_front": "PASS: all 7 approved parts, 3 immutable blend masters, and legacy approval records unchanged",
+  "right_eye": "PASS: immutable approved C master and right ring/support geometry unchanged",
+  "face_armor": "PASS: approved master SHA-256 and all 3 armor meshes/transforms/evaluated shapes unchanged"
+}
