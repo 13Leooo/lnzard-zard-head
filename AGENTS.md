@@ -11,3 +11,8 @@ Read `docs/head-front-complete-approved.md` before changing any ZARD HEAD model.
 - Also run `blender -b --disable-autoexec --threads 2 --python-exit-code 1 --python scripts/blender/verify_approved_right_eye.py -- --candidate /absolute/path/candidate.blend` after future model changes.
 - Run `blender -b --disable-autoexec --threads 2 --python-exit-code 1 --python scripts/blender/verify_approved_face_armor.py -- --candidate /absolute/path/candidate.blend` after future model changes. This also verifies the immutable master hash.
 - Do not change or merge PR #3.
+
+## Approved mouth and chin
+
+- Read `docs/mouth-jaw-04-approved.md` before further modeling. Prototype04 is the approved mouth/chin baseline. Preserve that blend and all earlier blends byte-for-byte, and freeze `MouthMesh02`, `MouthFrame02`, and `ChinArmor04`.
+- Run `blender -b --disable-autoexec --threads 2 --python-exit-code 1 --python scripts/blender/verify_approved_mouth_jaw.py -- --candidate /absolute/path/candidate.blend`. The guard also checks the seven approved face and eye parts.

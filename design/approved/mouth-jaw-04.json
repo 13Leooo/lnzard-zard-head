@@ -1,0 +1,31 @@
+{
+  "approved_commit": "269d6a9406e8c383924ca0da9d01424d0960ddae",
+  "approved_on_jst": "2026-11-18",
+  "baseline_blend": "artifacts/mouth-jaw-04/zard-mouth-jaw-prototype-04.blend",
+  "immutable_blends": {
+    "artifacts/bilateral-eye-fit/zard-bilateral-eye-fit.blend": "56854b69460bbf21d1ff97744c3548a5bff305dd8f0ba66c87bff7b4ecc175de",
+    "artifacts/face-armor-prototype-v2/zard-face-armor-prototype-02.blend": "dfbad06e3f3f704c6b16f1b1b0f23a7f0bc178632e5f8ed0396f4127f6e871e9",
+    "artifacts/face-armor-prototype-v3/zard-face-armor-prototype-03.blend": "dcf86fd86029ed487ba38a200a9db0ef677ad2b2370565879ad42bbc23577d5c",
+    "artifacts/integrated-helmet-trial/zard-integrated-helmet-trial.blend": "130a4fba22f42f462e7b98621c8ababbab726d7b39aedf23df33aa47867fa167",
+    "artifacts/mouth-armor-01/zard-mouth-armor-prototype-01.blend": "b94a1bb485bc7beaac0f5d3b530c83206a80045c7d5f5421790e25ecf56ab16c",
+    "artifacts/mouth-jaw-02/zard-mouth-jaw-prototype-02.blend": "09c87d08577db7f90f173aa64d9728bb6567ffd8f5ceffb7cdd071978a922b51",
+    "artifacts/mouth-jaw-03/zard-mouth-jaw-prototype-03.blend": "85bf3ee023d3e389348158ea3beb18fc6fb401a1b977811ce0322f70fc018e2f",
+    "artifacts/mouth-jaw-04/zard-mouth-jaw-prototype-04.blend": "50be1ed73b9a3c682d56e2f23a18258964ce95fcd7cb705337d173cf6fc014eb",
+    "artifacts/phase2/zard-front-initial.blend": "1c2f73179cecf41df10879821fdd0ab14791b6509aeb4a7864aa706051b32d70",
+    "artifacts/phase3-face-appearance/zard-face-appearance.blend": "768ce61eeb0f08f039c58cfe82507884510e7752f963cfee7cd0adb5d1e0d721",
+    "artifacts/phase3-multireference-face/zard-multireference-face-trial.blend": "0736da9fb1fa2a3d1366e1d52b719b0dee35d01a21b48fb12fd76e3affb45420",
+    "artifacts/phase3-side-oblique-reconstruction/zard-side-oblique-trial.blend": "5d1d43eaa1053949fb3f80a0127b6f65243fd51b13ab70a395e96f6cb07686d0",
+    "artifacts/phase3-surface-refinement/zard-surface-refined.blend": "4d79801abfab8b9ce4734a147ce70f08e25cb82bd4f030feea1ee2784f4fcfd8",
+    "artifacts/phase3/zard-full-head-initial.blend": "df505976405a2e387ccbf6ba8f04b77512c586d80454cca4d283f1092e40ae84",
+    "artifacts/phase4-concept-a/zard-phase4-concept-a.blend": "35268525ca8af98e035a99e0246a0d8034702024cb89c9515c56da3bdd63ef68",
+    "artifacts/phase5b1-armor-reconstruction/zard-phase5b1-two-armor-trial.blend": "d4e2d288aa1b87e140c35ff0a0cfab0f2afa86c8b7d7ad17e030f2537ed3e0df",
+    "artifacts/phase5b2-symmetric-armor/zard-phase5b2-symmetric-armor.blend": "22ca6509c1725ab548c6e30a23eab02c4850161e17e49fea08d6a83dc3a63d03",
+    "artifacts/phase5b3-right-eye/zard-phase5b3-right-eye-trial.blend": "e5ab0cea4fe1db837d01269a06bbb0652e5eb9369d2b0443898cba1f058bc5cc",
+    "artifacts/right-eye-fit-prototype-c/zard-right-eye-fit-prototype-c.blend": "6f3c29cac1dc78b1db80c523434a31afea8903a8b8aa8aebb7394c2d97c02a7e"
+  },
+  "geometry_sha256": {
+    "MouthMesh02": "02f272941466fd4ce4304c84437e6fb20c9ad7e86d091d06348f8351c8311dd3",
+    "MouthFrame02": "e0bd469a744a3cfea70dcb0cfaede3923fbeb74e8f741532c0db782074cf261a",
+    "ChinArmor04": "adce11ea73a8038c4a602e0ddba68879a4ca9a26fd67e242b3e6e9234b5b3bdc"
+  }
+}
