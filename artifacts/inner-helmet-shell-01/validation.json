@@ -1,0 +1,310 @@
+{
+  "topology": {
+    "mirror_error": 0,
+    "manifold_edges": 6208,
+    "shell_material_volume": 0.49013460928449604,
+    "neck_opening_inner_xy": [
+      1.7927034909557125,
+      2.1390212107994295
+    ],
+    "neck_inner_edge_z": -0.5440529210731255,
+    "vertices": 3074,
+    "faces": 3136
+  },
+  "clearance": {
+    "head_center": [
+      0,
+      0.96,
+      -0.18
+    ],
+    "head_radii": [
+      0.88,
+      1.05,
+      1.1
+    ],
+    "seated_min_normalized_radius": {
+      "CentralArmor": 1.2344321012496948,
+      "RightWedgeArmor": 1.3020634651184082,
+      "LeftWedgeArmor": 1.3020634651184082,
+      "EyeR_OuterRing": 1.3226284980773926,
+      "EyeR_AnnularSupport": 1.3020634651184082,
+      "EyeL_OuterRing": 1.3226284980773926,
+      "EyeL_AnnularSupport": 1.3020634651184082,
+      "MouthMesh02": 1.5671923160552979,
+      "MouthFrame02": 1.565759539604187,
+      "ChinArmor04": 1.1805481910705566,
+      "InnerHelmetShell01": 1.0688869953155518
+    },
+    "shell_enclosing_normalized_radius": 1.1200001243042823,
+    "approved_armour_intersections": 0,
+    "insertion_routes": {
+      "straight": {
+        "center_y_z_pitch_degrees": [
+          [
+            0.96,
+            -3.6,
+            0
+          ],
+          [
+            0.96,
+            -0.18,
+            0
+          ]
+        ],
+        "minimum_sampled_radius": {
+          "CentralArmor": 1.2344321012496948,
+          "RightWedgeArmor": 1.3020634651184082,
+          "LeftWedgeArmor": 1.3020634651184082,
+          "EyeR_OuterRing": 1.3226286172866821,
+          "EyeR_AnnularSupport": 1.3020635843276978,
+          "EyeL_OuterRing": 1.3226286172866821,
+          "EyeL_AnnularSupport": 1.3020634651184082,
+          "MouthMesh02": 1.2399080991744995,
+          "MouthFrame02": 1.231400489807129,
+          "ChinArmor04": 0.4152461588382721,
+          "InnerHelmetShell01": 1.0173611640930176
+        },
+        "lower_bound_for_clearance_above_one": {
+          "CentralArmor": 1.2230684648860584,
+          "RightWedgeArmor": 1.2906998287547717,
+          "LeftWedgeArmor": 1.2906998287547717,
+          "EyeR_OuterRing": 1.3112649809230457,
+          "EyeR_AnnularSupport": 1.2906999479640613,
+          "EyeL_OuterRing": 1.3112649809230457,
+          "EyeL_AnnularSupport": 1.2906998287547717,
+          "MouthMesh02": 1.228544462810863,
+          "MouthFrame02": 1.2200368534434924,
+          "ChinArmor04": 0.40388252247463574,
+          "InnerHelmetShell01": 1.0059975277293811
+        },
+        "certified_clear_shell_only": true,
+        "certified_clear_assembled": false
+      },
+      "rear_offset_pitch_plus": {
+        "center_y_z_pitch_degrees": [
+          [
+            1.23,
+            -3.6,
+            0
+          ],
+          [
+            1.23,
+            -3.6,
+            28
+          ],
+          [
+            1.23,
+            -0.9,
+            28
+          ],
+          [
+            0.96,
+            -0.18,
+            0
+          ]
+        ],
+        "minimum_sampled_radius": {
+          "CentralArmor": 1.2344321012496948,
+          "RightWedgeArmor": 1.3020634651184082,
+          "LeftWedgeArmor": 1.3020634651184082,
+          "EyeR_OuterRing": 1.3226286172866821,
+          "EyeR_AnnularSupport": 1.3020635843276978,
+          "EyeL_OuterRing": 1.3226286172866821,
+          "EyeL_AnnularSupport": 1.3020634651184082,
+          "MouthMesh02": 1.447157859802246,
+          "MouthFrame02": 1.4387354850769043,
+          "ChinArmor04": 0.6222864389419556,
+          "InnerHelmetShell01": 0.8307665586471558
+        },
+        "lower_bound_for_clearance_above_one": {
+          "CentralArmor": 1.2153976935181559,
+          "RightWedgeArmor": 1.2830290573868692,
+          "LeftWedgeArmor": 1.2830290573868692,
+          "EyeR_OuterRing": 1.3035942095551432,
+          "EyeR_AnnularSupport": 1.2830291765961588,
+          "EyeL_OuterRing": 1.3035942095551432,
+          "EyeL_AnnularSupport": 1.2830290573868692,
+          "MouthMesh02": 1.4357942234386096,
+          "MouthFrame02": 1.4273718487132678,
+          "ChinArmor04": 0.6109228025783192,
+          "InnerHelmetShell01": 0.8117321509156168
+        },
+        "certified_clear_shell_only": false,
+        "certified_clear_assembled": false
+      },
+      "rear_offset_pitch_minus": {
+        "center_y_z_pitch_degrees": [
+          [
+            1.23,
+            -3.6,
+            0
+          ],
+          [
+            1.23,
+            -3.6,
+            -28
+          ],
+          [
+            1.23,
+            -0.9,
+            -28
+          ],
+          [
+            0.96,
+            -0.18,
+            0
+          ]
+        ],
+        "minimum_sampled_radius": {
+          "CentralArmor": 1.2344321012496948,
+          "RightWedgeArmor": 1.3020634651184082,
+          "LeftWedgeArmor": 1.3020634651184082,
+          "EyeR_OuterRing": 1.3226286172866821,
+          "EyeR_AnnularSupport": 1.3020635843276978,
+          "EyeL_OuterRing": 1.3226286172866821,
+          "EyeL_AnnularSupport": 1.3020634651184082,
+          "MouthMesh02": 1.4471533298492432,
+          "MouthFrame02": 1.4387274980545044,
+          "ChinArmor04": 0.6223111152648926,
+          "InnerHelmetShell01": 0.8093739151954651
+        },
+        "lower_bound_for_clearance_above_one": {
+          "CentralArmor": 1.2153976935181559,
+          "RightWedgeArmor": 1.2830290573868692,
+          "LeftWedgeArmor": 1.2830290573868692,
+          "EyeR_OuterRing": 1.3035942095551432,
+          "EyeR_AnnularSupport": 1.2830291765961588,
+          "EyeL_OuterRing": 1.3035942095551432,
+          "EyeL_AnnularSupport": 1.2830290573868692,
+          "MouthMesh02": 1.4357896934856067,
+          "MouthFrame02": 1.427363861690868,
+          "ChinArmor04": 0.6109474789012562,
+          "InnerHelmetShell01": 0.7903395074639261
+        },
+        "certified_clear_shell_only": false,
+        "certified_clear_assembled": false
+      }
+    }
+  },
+  "candidate_contact_landmarks_no_fasteners": [
+    {
+      "armor_part": "CentralArmor",
+      "armor_control": "BandC",
+      "armor_xyz": [
+        0.0,
+        -0.2052990198135376,
+        0.699999988079071
+      ],
+      "nearest_shell_xyz": [
+        0.0,
+        0.008596014231443405,
+        0.5441514253616333
+      ],
+      "gap_scene_units": 0.26465046405792236
+    },
+    {
+      "armor_part": "RightWedgeArmor",
+      "armor_control": "F03R",
+      "armor_xyz": [
+        0.4747048616409302,
+        -0.3680405914783478,
+        -0.11500503867864609
+      ],
+      "nearest_shell_xyz": [
+        0.37164393067359924,
+        -0.12663903832435608,
+        -0.1246090978384018
+      ],
+      "gap_scene_units": 0.26265662908554077
+    },
+    {
+      "armor_part": "LeftWedgeArmor",
+      "armor_control": "F03L",
+      "armor_xyz": [
+        -0.4747048616409302,
+        -0.3680405914783478,
+        -0.11500503867864609
+      ],
+      "nearest_shell_xyz": [
+        -0.37164393067359924,
+        -0.12663905322551727,
+        -0.1246090978384018
+      ],
+      "gap_scene_units": 0.2626565992832184
+    },
+    {
+      "armor_part": "ChinArmor04",
+      "armor_control": "RR",
+      "armor_xyz": [
+        1.421589970588684,
+        1.6022857427597046,
+        -0.7257143259048462
+      ],
+      "nearest_shell_xyz": [
+        0.8660089373588562,
+        1.3880094289779663,
+        -0.5607089400291443
+      ],
+      "gap_scene_units": 0.6179088950157166
+    }
+  ],
+  "excluded_original_sha256": {
+    "crown-cover-01/zard-crown-cover-prototype-01.blend": "a421333f395bbb05ef313409fb206da28f2a350d8c8f3bc7a64b316aad8e8a77",
+    "rear-shell-study-01/zard-rear-shell-study-01.blend": "5f8fcfe563d24b76b49787033287ab2b9abe7a3b756e224edef4f300c0b33734"
+  },
+  "protection": {
+    "status": "PASS",
+    "candidate_sha256": "d98492c9d11cb05f78472d14c10efb2b416dba7dd58dbf24ae1359ae8d69a501",
+    "approved_face_and_eye_parts": {
+      "CentralArmor": {
+        "status": "PASS",
+        "geometry_sha256": "c78bef0383a6c456f4f73312fa0cb1aa98c9e1918b788f9dcae327574e6bf4dd",
+        "vertices": 10,
+        "faces": 8
+      },
+      "RightWedgeArmor": {
+        "status": "PASS",
+        "geometry_sha256": "9b45f54a60157a387449b72b047f9a3789aab6dea9beea555398ab21e288f96b",
+        "vertices": 8,
+        "faces": 5
+      },
+      "LeftWedgeArmor": {
+        "status": "PASS",
+        "geometry_sha256": "c6473aeb5f3b72f9a600202ef6608ff0c2eea4b12804d6adbea95cf802925296",
+        "vertices": 8,
+        "faces": 5
+      },
+      "EyeR_OuterRing": {
+        "status": "PASS",
+        "geometry_sha256": "5ea67d512c746707702eb68e254023e9933883ac03f13863b6214d9fd488e470",
+        "vertices": 1860,
+        "faces": 1860
+      },
+      "EyeR_AnnularSupport": {
+        "status": "PASS",
+        "geometry_sha256": "4a9d3a94b08df7030e4f028e0a1253618b88a9672186c9448eac7c36efbaa7dd",
+        "vertices": 1890,
+        "faces": 1890
+      },
+      "EyeL_OuterRing": {
+        "status": "PASS",
+        "geometry_sha256": "9119f66db77a1dd137f68bdb1792fc24497b57d5194a43f51d52d87c172f0934",
+        "vertices": 1860,
+        "faces": 1860
+      },
+      "EyeL_AnnularSupport": {
+        "status": "PASS",
+        "geometry_sha256": "5417e5042b511430271c6c3c8ac55ab1e01d5a941fafd2c52613694a81d219b1",
+        "vertices": 1890,
+        "faces": 1890
+      }
+    },
+    "approved_mouth_and_chin_geometry_sha256": {
+      "MouthMesh02": "02f272941466fd4ce4304c84437e6fb20c9ad7e86d091d06348f8351c8311dd3",
+      "MouthFrame02": "e0bd469a744a3cfea70dcb0cfaede3923fbeb74e8f741532c0db782074cf261a",
+      "ChinArmor04": "adce11ea73a8038c4a602e0ddba68879a4ca9a26fd67e242b3e6e9234b5b3bdc"
+    },
+    "immutable_blends_verified": 19
+  },
+  "approved_materials_unchanged": true
+}
