@@ -1,0 +1,52 @@
+{
+  "scope": "590 mm fixed frame-1 shell and anatomy plus IEM bodies; cables excluded from certificate",
+  "certificates": {
+    "A_ring_released": {
+      "max_subdivision_depth": 6,
+      "distinct_poses": 202,
+      "certified_intervals": 201,
+      "minimum_sample_lower_margin_BU": 0.001774010696363959,
+      "unresolved_spans": [],
+      "sample_contacts": []
+    },
+    "A2_ring_installed": {
+      "max_subdivision_depth": 6,
+      "distinct_poses": 202,
+      "certified_intervals": 201,
+      "minimum_sample_lower_margin_BU": 0.001774010696363959,
+      "unresolved_spans": [],
+      "sample_contacts": []
+    }
+  },
+  "separate_rigid_cable_samples_A2": {
+    "rear": {
+      "poses": 121,
+      "body_IEM_cable_blocked": 1,
+      "cable_contact_poses": [
+        {
+          "t": 0.9833333333333333,
+          "cable": {
+            "R": 1,
+            "L": 0
+          }
+        }
+      ]
+    },
+    "closer": {
+      "poses": 121,
+      "body_IEM_cable_blocked": 0,
+      "cable_contact_poses": []
+    }
+  },
+  "closer_layout_swept_shell_check": {
+    "spatial_step_mm": 0.5,
+    "sampled_points": {
+      "R": 340,
+      "L": 340
+    },
+    "distinct_poses": 121,
+    "certified_intervals": 120,
+    "min_point_gap_BU": 0.03926621945926335,
+    "unresolved_spans": []
+  }
+}
