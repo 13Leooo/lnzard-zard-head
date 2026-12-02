@@ -1,6 +1,5 @@
 """Render isolated comparison views without modifying the saved scenes."""
 from pathlib import Path
-import math
 import os
 import runpy
 
@@ -77,13 +76,15 @@ for key in 'ABC':
     mat.diffuse_color = (.5,.38,.28,1)
     witness.data.materials.append(mat)
     views = {
-        'front':((0,-8,-.55),(0,0,-.55),5.35,45),
-        'side':((7,-2.7,-.45),(0,.05,-.55),5.65,45),
+        'front':((0,-9,-1.29),(0,0,-1.29),7.25,45),
+        'side':((9,1.25,-1.29),(0,1.25,-1.29),7.25,45),
         'inside':((0,-.03,-1.48),(0,-1.23,-1.54),None,20),
         'detail':((0,-3.3,-1.53),(0,-1.06,-1.51),1.0,45),
         'spill':((0,-3.3,-1.53),(0,-1.06,-1.51),1.0,45),
     }
     for name,(location,target,width,lens) in views.items():
+        if name not in os.environ.get('ZARD_RENDER_VIEW',name).split(','):
+            continue
         rear.hide_render = witness.hide_render = name != 'spill'
         camera(scene,name,location,target,width,lens)
         scene.render.filepath = str(out/f'{key}-{name}.png')

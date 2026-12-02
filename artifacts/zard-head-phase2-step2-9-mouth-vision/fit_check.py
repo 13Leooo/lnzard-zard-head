@@ -32,10 +32,9 @@ envelope = original | {s['MOUTH']:{'v':vertices,'t':triangles}}
 for scene in bpy.data.scenes:
     if not scene.name.startswith('STEP 2.9 | '):
         continue
-    bpy.context.window.scene = scene
-    o = app.physical_objects(scene)[s['MOUTH']]
-    for v in o.data.vertices:
-        world = o.matrix_world @ v.co
+    installed = app.meshes(scene)[s['MOUTH']]
+    for v in installed['v']:
+        world = Vector(v)
         inside = False
         for f in parts:
             delta = world-f.origin

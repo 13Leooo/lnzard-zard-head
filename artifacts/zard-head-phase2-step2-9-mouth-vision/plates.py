@@ -44,7 +44,7 @@ def render_plate(outfile,title,description,views):
 
 render_plate('01-exterior.png','STEP 2.9  |  Exterior comparison',
              'Same B (1.20×) exterior, same render lighting and camera per row.',
-             [('front','Front'),('side','Right oblique')])
+             [('front','Front'),('side','Right side')])
 render_plate('02-interior-and-mesh.png','STEP 2.9  |  Interior and insert',
              'Interior camera placed under the dome to show construction; see the ray maps for pupil sight.',
              [('inside','Inside construction view'),('detail','Mesh detail, no added interior light'),
@@ -109,3 +109,56 @@ def mixer_maps():
 
 angular_maps()
 mixer_maps()
+
+
+def first_hit_plate():
+    """Project the representative right-pupil sight lines and clipped ends."""
+    im,d = canvas(1360,670,'STEP 2.9  |  First obstructions',
+                  '590 mm neutral, right pupil, C. Orthographic projections in BU. Only one example per target family.')
+    subject = DATA['task_rays']['590']['neutral']['R']
+    fields = subject['fields']
+    eye = subject['pupil']
+    records = []
+    for name in ('front','left45','right45','faders','knobs','display'):
+        samples = fields[name]
+        chosen = [r for r in samples if r['variants']['C']['status']=='mouth']
+        record = (chosen or samples)[len(chosen or samples)//2]
+        state = record['variants']['C']
+        hit = state['first']
+        records.append((name,record['target'],hit,record['mouth_gates'][0]))
+    palette = ['#f06d81','#e5a0b2','#ff9d6c','#56dfa9','#70c6ff','#e9cd65']
+    for x,axes,title in ((26,(1,2),'Side projection / Y, Z'),(702,(0,1),'Plan projection / X, Y')):
+        y=124
+        d.rectangle((x,y,x+632,y+360),fill='#1b2634')
+        draw_text(d,(x+15,y+9),title,18,bold=True)
+        if axes==(1,2):
+            h0,h1=-5.4,.5
+            v0,v1=-4.9,.4
+        else:
+            h0,h1=-1.75,1.75
+            v0,v1=-5.4,.6
+        def pixel(point):
+            h,v=(point[i] for i in axes)
+            return (x+38+570*(h-h0)/(h1-h0),y+323-270*(v-v0)/(v1-v0))
+        for idx,(name,target,hit,gate) in enumerate(records):
+            stop = hit['point'] if hit else target
+            color = palette[idx]
+            d.line((*pixel(eye),*pixel(stop)),fill=color,width=3)
+            u,v=pixel(stop)
+            d.ellipse((u-4,v-4,u+4,v+4),fill=color)
+            if not hit and gate:
+                u,v=pixel(gate[1])
+                d.rectangle((u-4,v-4,u+4,v+4),outline=color,width=2)
+        u,v=pixel(eye)
+        d.ellipse((u-6,v-6,u+6,v+6),fill='#59eff4')
+    for i,(name,target,hit,gate) in enumerate(records):
+        x=26+(i%3)*445
+        y=510+(i//3)*43
+        d.rectangle((x,y+3,x+15,y+18),fill=palette[i])
+        label = hit['part'] if hit else 'via mouth to target'
+        draw_text(d,(x+23,y),f'{name}: {label}',17)
+    draw_text(d,(26,621),'Cyan: pupil. Squares: outer mouth crossings. Dots: first hit or, for a clear ray, target.',17,SUB)
+    im.save(OUT/'05-first-hits.png')
+
+
+first_hit_plate()

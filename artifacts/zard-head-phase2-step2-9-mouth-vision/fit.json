@@ -1,0 +1,983 @@
+{
+  "model": "union of two solid facet prisms, all A/B/C vertices inside",
+  "normal_depth_bounds_BU": [
+    -0.002,
+    0.02
+  ],
+  "static": {
+    "560": {
+      "neutral": {
+        "body_contacts": {},
+        "supports": {
+          "high": {
+            "crown": {
+              "cranium": "uncertain"
+            },
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {
+              "cranium": "uncertain"
+            },
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "forward": {
+        "body_contacts": {
+          "neck": [
+            "ChinArmor04"
+          ],
+          "shoulders": [
+            "ChinArmor04"
+          ]
+        },
+        "supports": {
+          "high": {
+            "crown": {
+              "cranium": "uncertain"
+            },
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "raised": {
+        "body_contacts": {
+          "shoulders": [
+            "ChinArmor04"
+          ]
+        },
+        "supports": {
+          "high": {
+            "crown": {
+              "cranium": "overlap"
+            },
+            "L": {
+              "cranium": "overlap"
+            },
+            "R": {
+              "cranium": "overlap"
+            }
+          },
+          "posterior": {
+            "crown": {
+              "cranium": "overlap"
+            },
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "pitch": {
+        "body_contacts": {},
+        "supports": {
+          "high": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "lowered": {
+        "body_contacts": {},
+        "supports": {
+          "high": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "head_down": {
+        "body_contacts": {
+          "cranium": [
+            "HeadRetentionRing02"
+          ],
+          "upper_back": [
+            "Tail02_FlexibleCore",
+            "Tail02_Segment05",
+            "Tail02_Segment06",
+            "Tail02_Segment07"
+          ]
+        },
+        "supports": {
+          "high": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      }
+    },
+    "580": {
+      "neutral": {
+        "body_contacts": {},
+        "supports": {
+          "high": {
+            "crown": {
+              "cranium": "uncertain"
+            },
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {
+              "cranium": "uncertain"
+            },
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "forward": {
+        "body_contacts": {
+          "neck": [
+            "ChinArmor04"
+          ],
+          "shoulders": [
+            "ChinArmor04"
+          ]
+        },
+        "supports": {
+          "high": {
+            "crown": {
+              "cranium": "uncertain"
+            },
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "raised": {
+        "body_contacts": {
+          "shoulders": [
+            "ChinArmor04"
+          ]
+        },
+        "supports": {
+          "high": {
+            "crown": {
+              "cranium": "overlap"
+            },
+            "L": {
+              "cranium": "overlap"
+            },
+            "R": {
+              "cranium": "overlap"
+            }
+          },
+          "posterior": {
+            "crown": {
+              "cranium": "overlap"
+            },
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "pitch": {
+        "body_contacts": {},
+        "supports": {
+          "high": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "lowered": {
+        "body_contacts": {},
+        "supports": {
+          "high": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "head_down": {
+        "body_contacts": {
+          "cranium": [
+            "HeadRetentionRing02"
+          ],
+          "upper_back": [
+            "Tail02_FlexibleCore",
+            "Tail02_Segment05",
+            "Tail02_Segment06",
+            "Tail02_Segment07"
+          ]
+        },
+        "supports": {
+          "high": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      }
+    },
+    "590": {
+      "neutral": {
+        "body_contacts": {},
+        "supports": {
+          "high": {
+            "crown": {
+              "cranium": "uncertain"
+            },
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "forward": {
+        "body_contacts": {
+          "neck": [
+            "ChinArmor04"
+          ],
+          "shoulders": [
+            "ChinArmor04"
+          ]
+        },
+        "supports": {
+          "high": {
+            "crown": {
+              "cranium": "uncertain"
+            },
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "raised": {
+        "body_contacts": {
+          "shoulders": [
+            "ChinArmor04"
+          ]
+        },
+        "supports": {
+          "high": {
+            "crown": {
+              "cranium": "overlap"
+            },
+            "L": {
+              "cranium": "overlap"
+            },
+            "R": {
+              "cranium": "overlap"
+            }
+          },
+          "posterior": {
+            "crown": {
+              "cranium": "overlap"
+            },
+            "L": {
+              "cranium": "overlap"
+            },
+            "R": {
+              "cranium": "overlap"
+            }
+          }
+        }
+      },
+      "pitch": {
+        "body_contacts": {
+          "nose": [
+            "FittedDome02"
+          ]
+        },
+        "supports": {
+          "high": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "lowered": {
+        "body_contacts": {},
+        "supports": {
+          "high": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "head_down": {
+        "body_contacts": {
+          "cranium": [
+            "HeadRetentionRing02"
+          ],
+          "upper_back": [
+            "Tail02_FlexibleCore",
+            "Tail02_Segment05",
+            "Tail02_Segment06",
+            "Tail02_Segment07"
+          ]
+        },
+        "supports": {
+          "high": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      }
+    },
+    "600": {
+      "neutral": {
+        "body_contacts": {},
+        "supports": {
+          "high": {
+            "crown": {
+              "cranium": "uncertain"
+            },
+            "L": {
+              "cranium": "uncertain"
+            },
+            "R": {
+              "cranium": "uncertain"
+            }
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "forward": {
+        "body_contacts": {
+          "neck": [
+            "ChinArmor04"
+          ],
+          "shoulders": [
+            "ChinArmor04"
+          ]
+        },
+        "supports": {
+          "high": {
+            "crown": {
+              "cranium": "uncertain"
+            },
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "raised": {
+        "body_contacts": {
+          "shoulders": [
+            "ChinArmor04"
+          ]
+        },
+        "supports": {
+          "high": {
+            "crown": {
+              "cranium": "overlap"
+            },
+            "L": {
+              "cranium": "overlap"
+            },
+            "R": {
+              "cranium": "overlap"
+            }
+          },
+          "posterior": {
+            "crown": {
+              "cranium": "overlap"
+            },
+            "L": {
+              "cranium": "overlap"
+            },
+            "R": {
+              "cranium": "overlap"
+            }
+          }
+        }
+      },
+      "pitch": {
+        "body_contacts": {
+          "nose": [
+            "FittedDome02"
+          ]
+        },
+        "supports": {
+          "high": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "lowered": {
+        "body_contacts": {},
+        "supports": {
+          "high": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      },
+      "head_down": {
+        "body_contacts": {
+          "cranium": [
+            "HeadRetentionRing02"
+          ],
+          "upper_back": [
+            "Tail02_FlexibleCore",
+            "Tail02_Segment05",
+            "Tail02_Segment06",
+            "Tail02_Segment07"
+          ]
+        },
+        "supports": {
+          "high": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          },
+          "posterior": {
+            "crown": {},
+            "L": {},
+            "R": {}
+          }
+        }
+      }
+    }
+  },
+  "dynamic_590": {
+    "neutral": {
+      "entry": {
+        "rear_pitch": {
+          "sample_count": 121,
+          "blocked": 47,
+          "mouth_contact_samples": 0
+        },
+        "mild": {
+          "sample_count": 121,
+          "blocked": 43,
+          "mouth_contact_samples": 0
+        }
+      },
+      "iem": {
+        "R": {
+          "front": {
+            "hand": {
+              "finger_front": [
+                27,
+                0,
+                0
+              ],
+              "finger_back": [
+                26,
+                0,
+                0
+              ],
+              "palm": [
+                56,
+                27,
+                5
+              ]
+            },
+            "IEM": [
+              29,
+              0,
+              0
+            ],
+            "seated_IEM": {
+              "clearance_BU": [
+                0.18404220568743312,
+                0.18635277629633165
+              ],
+              "bound_parts": [
+                "FittedDome02",
+                "FittedDome02"
+              ]
+            }
+          },
+          "rear": {
+            "hand": {
+              "finger_front": [
+                14,
+                4,
+                1
+              ],
+              "finger_back": [
+                5,
+                1,
+                1
+              ],
+              "palm": [
+                37,
+                33,
+                6
+              ]
+            },
+            "IEM": [
+              16,
+              2,
+              1
+            ],
+            "seated_IEM": {
+              "clearance_BU": [
+                0.18404220568743312,
+                0.18635277629633165
+              ],
+              "bound_parts": [
+                "FittedDome02",
+                "FittedDome02"
+              ]
+            }
+          },
+          "hook": {
+            "hand": {
+              "finger_front": [
+                23,
+                2,
+                1
+              ],
+              "finger_back": [
+                20,
+                0,
+                1
+              ],
+              "palm": [
+                39,
+                31,
+                7
+              ]
+            },
+            "IEM": [
+              29,
+              1,
+              1
+            ],
+            "seated_IEM": {
+              "clearance_BU": [
+                0.18404220568743312,
+                0.18635277629633165
+              ],
+              "bound_parts": [
+                "FittedDome02",
+                "FittedDome02"
+              ]
+            }
+          }
+        },
+        "L": {
+          "front": {
+            "hand": {
+              "finger_front": [
+                27,
+                0,
+                0
+              ],
+              "finger_back": [
+                26,
+                0,
+                0
+              ],
+              "palm": [
+                56,
+                27,
+                5
+              ]
+            },
+            "IEM": [
+              29,
+              0,
+              0
+            ],
+            "seated_IEM": {
+              "clearance_BU": [
+                0.1841871083074551,
+                0.18630117852115508
+              ],
+              "bound_parts": [
+                "FittedDome02",
+                "FittedDome02"
+              ]
+            }
+          },
+          "rear": {
+            "hand": {
+              "finger_front": [
+                14,
+                4,
+                1
+              ],
+              "finger_back": [
+                5,
+                1,
+                1
+              ],
+              "palm": [
+                37,
+                33,
+                6
+              ]
+            },
+            "IEM": [
+              16,
+              2,
+              1
+            ],
+            "seated_IEM": {
+              "clearance_BU": [
+                0.1841871083074551,
+                0.18630117852115508
+              ],
+              "bound_parts": [
+                "FittedDome02",
+                "FittedDome02"
+              ]
+            }
+          },
+          "hook": {
+            "hand": {
+              "finger_front": [
+                23,
+                2,
+                1
+              ],
+              "finger_back": [
+                20,
+                0,
+                1
+              ],
+              "palm": [
+                39,
+                31,
+                7
+              ]
+            },
+            "IEM": [
+              29,
+              1,
+              1
+            ],
+            "seated_IEM": {
+              "clearance_BU": [
+                0.1841871083074551,
+                0.18630117852115508
+              ],
+              "bound_parts": [
+                "FittedDome02",
+                "FittedDome02"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "lowered": {
+      "entry": {
+        "rear_pitch": {
+          "sample_count": 121,
+          "blocked": 53,
+          "mouth_contact_samples": 0
+        },
+        "mild": {
+          "sample_count": 121,
+          "blocked": 62,
+          "mouth_contact_samples": 0
+        }
+      },
+      "iem": {
+        "R": {
+          "front": {
+            "hand": {
+              "finger_front": [
+                22,
+                0,
+                0
+              ],
+              "finger_back": [
+                22,
+                0,
+                0
+              ],
+              "palm": [
+                49,
+                27,
+                5
+              ]
+            },
+            "IEM": [
+              19,
+              0,
+              0
+            ],
+            "seated_IEM": {
+              "clearance_BU": [
+                0.1545998754668041,
+                0.155208902646758
+              ],
+              "bound_parts": [
+                "FittedDome02",
+                "FittedDome02"
+              ]
+            }
+          },
+          "rear": {
+            "hand": {
+              "finger_front": [
+                10,
+                4,
+                1
+              ],
+              "finger_back": [
+                0,
+                1,
+                1
+              ],
+              "palm": [
+                31,
+                33,
+                6
+              ]
+            },
+            "IEM": [
+              3,
+              2,
+              1
+            ],
+            "seated_IEM": {
+              "clearance_BU": [
+                0.1545998754668041,
+                0.155208902646758
+              ],
+              "bound_parts": [
+                "FittedDome02",
+                "FittedDome02"
+              ]
+            }
+          },
+          "hook": {
+            "hand": {
+              "finger_front": [
+                19,
+                2,
+                1
+              ],
+              "finger_back": [
+                7,
+                0,
+                1
+              ],
+              "palm": [
+                34,
+                31,
+                7
+              ]
+            },
+            "IEM": [
+              11,
+              1,
+              1
+            ],
+            "seated_IEM": {
+              "clearance_BU": [
+                0.1545998754668041,
+                0.155208902646758
+              ],
+              "bound_parts": [
+                "FittedDome02",
+                "FittedDome02"
+              ]
+            }
+          }
+        },
+        "L": {
+          "front": {
+            "hand": {
+              "finger_front": [
+                22,
+                0,
+                0
+              ],
+              "finger_back": [
+                22,
+                0,
+                0
+              ],
+              "palm": [
+                49,
+                27,
+                5
+              ]
+            },
+            "IEM": [
+              19,
+              0,
+              0
+            ],
+            "seated_IEM": {
+              "clearance_BU": [
+                0.1545998754668041,
+                0.15520890272879534
+              ],
+              "bound_parts": [
+                "FittedDome02",
+                "FittedDome02"
+              ]
+            }
+          },
+          "rear": {
+            "hand": {
+              "finger_front": [
+                10,
+                4,
+                1
+              ],
+              "finger_back": [
+                0,
+                1,
+                1
+              ],
+              "palm": [
+                31,
+                33,
+                6
+              ]
+            },
+            "IEM": [
+              3,
+              2,
+              1
+            ],
+            "seated_IEM": {
+              "clearance_BU": [
+                0.1545998754668041,
+                0.15520890272879534
+              ],
+              "bound_parts": [
+                "FittedDome02",
+                "FittedDome02"
+              ]
+            }
+          },
+          "hook": {
+            "hand": {
+              "finger_front": [
+                19,
+                2,
+                1
+              ],
+              "finger_back": [
+                7,
+                0,
+                1
+              ],
+              "palm": [
+                34,
+                31,
+                7
+              ]
+            },
+            "IEM": [
+              11,
+              1,
+              1
+            ],
+            "seated_IEM": {
+              "clearance_BU": [
+                0.1545998754668041,
+                0.15520890272879534
+              ],
+              "bound_parts": [
+                "FittedDome02",
+                "FittedDome02"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
