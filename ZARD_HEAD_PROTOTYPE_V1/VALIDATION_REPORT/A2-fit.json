@@ -1,0 +1,257 @@
+{
+  "scope": "Fixed frame 1, installed C manufacturing drafts including bridge mock geometry, both IEM bodies and closer cable.",
+  "excluded": "Unspecified anchors, screws, threads, joiner installation trajectory, tolerances, flexibility and clothing.",
+  "ref_frame": 1,
+  "cable_spatial_samples_mm": 0.5,
+  "existing_motion": [
+    0.09,
+    0.32,
+    -6,
+    5,
+    0.10999999999999999,
+    0
+  ],
+  "results": {
+    "A2_control": {
+      "checked_poses": 202,
+      "certified_clear_spans": 201,
+      "unresolved_spans": [],
+      "ordered_contact_samples": [],
+      "minimum_sampled_body_clearance_lower_BU": 0.001774010696363959,
+      "minimum_sampled_cable_point_gap_BU": 0.03926621945926335
+    },
+    "C_split_with_bridges": {
+      "checked_poses": 205,
+      "certified_clear_spans": 199,
+      "unresolved_spans": [
+        [
+          0.6166666666666667,
+          0.625,
+          "contact sample"
+        ],
+        [
+          0.625,
+          0.6333333333333333,
+          "contact sample"
+        ],
+        [
+          0.6333333333333333,
+          0.6416666666666667,
+          "contact sample"
+        ],
+        [
+          0.6416666666666667,
+          0.65,
+          "contact sample"
+        ],
+        [
+          0.65,
+          0.6583333333333333,
+          "contact sample"
+        ]
+      ],
+      "ordered_contact_samples": [
+        {
+          "t": 0.625,
+          "hits": {
+            "nose": {
+              "M02-b ChinArmor04.001": [
+                0.23962044715881348,
+                0.0685202032327652,
+                -2.3295040130615234
+              ]
+            }
+          },
+          "cable_margin_BU": 0.7002133746666589
+        },
+        {
+          "t": 0.6333333333333333,
+          "hits": {
+            "nose": {
+              "M02-b ChinArmor04.001": [
+                0.24321503937244415,
+                0.07183746993541718,
+                -2.327890634536743
+              ]
+            }
+          },
+          "cable_margin_BU": 0.6639309545082727
+        },
+        {
+          "t": 0.6416666666666667,
+          "hits": {
+            "nose": {
+              "M02-b ChinArmor04.001": [
+                0.24672502279281616,
+                0.07507665455341339,
+                -2.326314926147461
+              ]
+            }
+          },
+          "cable_margin_BU": 0.6279348154587426
+        },
+        {
+          "t": 0.65,
+          "hits": {
+            "nose": {
+              "M02-b ChinArmor04.001": [
+                0.25015541911125183,
+                0.07824239134788513,
+                -2.324775218963623
+              ]
+            }
+          },
+          "cable_margin_BU": 0.5922809858841577
+        }
+      ],
+      "minimum_sampled_body_clearance_lower_BU": 0.0,
+      "minimum_sampled_cable_point_gap_BU": 0.03926621945926335
+    },
+    "C_split_with_bridges_600": {
+      "checked_poses": 160,
+      "certified_clear_spans": 150,
+      "unresolved_spans": [
+        [
+          0.6166666666666667,
+          0.625,
+          "contact sample"
+        ],
+        [
+          0.625,
+          0.6333333333333333,
+          "contact sample"
+        ],
+        [
+          0.6333333333333333,
+          0.6416666666666667,
+          "contact sample"
+        ],
+        [
+          0.6416666666666667,
+          0.65,
+          "contact sample"
+        ],
+        [
+          0.65,
+          0.6583333333333333,
+          "contact sample"
+        ],
+        [
+          0.7,
+          0.7083333333333334,
+          "contact sample"
+        ],
+        [
+          0.7083333333333334,
+          0.7166666666666667,
+          "contact sample"
+        ],
+        [
+          0.7166666666666667,
+          0.725,
+          "contact sample"
+        ],
+        [
+          0.725,
+          0.7333333333333333,
+          "contact sample"
+        ]
+      ],
+      "ordered_contact_samples": [
+        {
+          "t": 0.625,
+          "hits": {
+            "nose": {
+              "M02-b ChinArmor04.001": [
+                0.23631975054740906,
+                0.06547418236732483,
+                -2.3309857845306396
+              ]
+            }
+          },
+          "cable_margin_BU": 0.6994088907761254
+        },
+        {
+          "t": 0.6333333333333333,
+          "hits": {
+            "nose": {
+              "M02-b ChinArmor04.001": [
+                0.23990565538406372,
+                0.06878341734409332,
+                -2.329375982284546
+              ]
+            }
+          },
+          "cable_margin_BU": 0.6629092712921777
+        },
+        {
+          "t": 0.6416666666666667,
+          "hits": {
+            "nose": {
+              "M02-b ChinArmor04.001": [
+                0.2434062659740448,
+                0.07201391458511353,
+                -2.3278048038482666
+              ]
+            }
+          },
+          "cable_margin_BU": 0.6266723294777551
+        },
+        {
+          "t": 0.65,
+          "hits": {
+            "nose": {
+              "M02-b ChinArmor04.001": [
+                0.2468268722295761,
+                0.07517063617706299,
+                -2.3262693881988525
+              ]
+            }
+          },
+          "cable_margin_BU": 0.5907498617691674
+        },
+        {
+          "t": 0.7083333333333334,
+          "hits": {
+            "mouth": {
+              "M02-b ChinArmor04.001": [
+                0.38618209958076477,
+                0.20377370715141296,
+                -2.2637150287628174
+              ]
+            }
+          },
+          "cable_margin_BU": 0.35577488141485836
+        },
+        {
+          "t": 0.7166666666666667,
+          "hits": {
+            "mouth": {
+              "M02-b ChinArmor04.001": [
+                0.40070074796676636,
+                0.21717214584350586,
+                -2.257197856903076
+              ]
+            }
+          },
+          "cable_margin_BU": 0.32646927433439876
+        },
+        {
+          "t": 0.725,
+          "hits": {
+            "mouth": {
+              "M02-b ChinArmor04.001": [
+                0.4151752293109894,
+                0.23052987456321716,
+                -2.2507004737854004
+              ]
+            }
+          },
+          "cable_margin_BU": 0.2975838203949609
+        }
+      ],
+      "minimum_sampled_body_clearance_lower_BU": 0.0,
+      "minimum_sampled_cable_point_gap_BU": 0.0256080237252393
+    }
+  }
+}

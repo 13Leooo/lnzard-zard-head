@@ -1,0 +1,4850 @@
+{
+  "scale_mm_per_BU": 105.94873693205068,
+  "trial_box_axis_mm": 300,
+  "provisional_screen_min_mm": 1.2,
+  "trial_skin_mm": 2.4,
+  "source_sha256": "e0f6a0e66981e4b6824db593feafa750885971848ace2f660a532d2ca2f79201",
+  "assembly_contact_checks": "surface BVH incl. static weave; closed containment witness; split seams separate",
+  "coupon_min_geometric_radial_clearance_mm": 0.2929344466873913,
+  "schemes": {
+    "A": {
+      "pieces": 32,
+      "max_part": "T15",
+      "max_dimension_mm": 531.183228880662,
+      "trial_volume_cm3": 5806.252543519789,
+      "per_source_split_volume_delta_mm3": {
+        "CentralArmor": 0.0,
+        "RightWedgeArmor": 0.0,
+        "LeftWedgeArmor": 0.0,
+        "EyeR_OuterRing": 0.0,
+        "EyeR_AnnularSupport": 0.0,
+        "EyeL_OuterRing": 0.0,
+        "EyeL_AnnularSupport": 0.0,
+        "MouthFrame02": 0.0,
+        "ChinArmor04": 0.0,
+        "FittedDome02": 0.0,
+        "HeadRetentionRing02": 0.0,
+        "Tail02_Segment01": 0.0,
+        "Tail02_Fin01": 0.0,
+        "Tail02_Segment02": 0.0,
+        "Tail02_Fin02": 0.0,
+        "Tail02_Segment03": 0.0,
+        "Tail02_Fin03": 0.0,
+        "Tail02_Segment04": 0.0,
+        "Tail02_Fin04": 0.0,
+        "Tail02_Segment05": 0.0,
+        "Tail02_Fin05": 0.0,
+        "Tail02_Segment06": 0.0,
+        "Tail02_Fin06": 0.0,
+        "Tail02_Segment07": 0.0,
+        "Tail02_Segment08": 0.0,
+        "Tail02_FlexibleCore": 0.0,
+        "PanelR01": 0.0,
+        "PanelL01": 0.0,
+        "PanelR02": 0.0,
+        "PanelL02": 0.0,
+        "PanelR03": 0.0,
+        "PanelL03": 0.0
+      }
+    },
+    "B": {
+      "pieces": 38,
+      "max_part": "D01-a",
+      "max_dimension_mm": 299.99739701703567,
+      "trial_volume_cm3": 5806.253032253996,
+      "per_source_split_volume_delta_mm3": {
+        "CentralArmor": 0.0,
+        "RightWedgeArmor": 0.1367645263671875,
+        "LeftWedgeArmor": 0.245431502640713,
+        "EyeR_OuterRing": 0.0,
+        "EyeR_AnnularSupport": 0.0,
+        "EyeL_OuterRing": 0.0,
+        "EyeL_AnnularSupport": 0.0,
+        "MouthFrame02": 0.0,
+        "ChinArmor04": 0.0,
+        "FittedDome02": 4.656612873077393e-10,
+        "HeadRetentionRing02": 0.0,
+        "Tail02_Segment01": 0.0,
+        "Tail02_Fin01": 0.0,
+        "Tail02_Segment02": 0.0,
+        "Tail02_Fin02": 0.0,
+        "Tail02_Segment03": 0.0,
+        "Tail02_Fin03": 0.0,
+        "Tail02_Segment04": 0.0,
+        "Tail02_Fin04": 0.0,
+        "Tail02_Segment05": 0.0,
+        "Tail02_Fin05": 0.0,
+        "Tail02_Segment06": 0.0,
+        "Tail02_Fin06": 0.0,
+        "Tail02_Segment07": 0.0,
+        "Tail02_Segment08": 0.0,
+        "Tail02_FlexibleCore": 0.10653817828278989,
+        "PanelR01": 0.0,
+        "PanelL01": 0.0,
+        "PanelR02": 0.0,
+        "PanelL02": 0.0,
+        "PanelR03": 0.0,
+        "PanelL03": 0.0
+      }
+    },
+    "C": {
+      "pieces": 42,
+      "max_part": "F01",
+      "max_dimension_mm": 283.2579457577113,
+      "trial_volume_cm3": 5812.047047368204,
+      "per_source_split_volume_delta_mm3": {
+        "CentralArmor": 0.0,
+        "RightWedgeArmor": 0.1367645263671875,
+        "LeftWedgeArmor": 0.245431502640713,
+        "EyeR_OuterRing": 0.0,
+        "EyeR_AnnularSupport": 0.0,
+        "EyeL_OuterRing": 0.0,
+        "EyeL_AnnularSupport": 0.0,
+        "MouthFrame02": 0.0,
+        "ChinArmor04": 0.0,
+        "FittedDome02": 1.8953172168694437,
+        "HeadRetentionRing02": 0.0,
+        "Tail02_Segment01": 0.0,
+        "Tail02_Fin01": 0.0,
+        "Tail02_Segment02": 0.0,
+        "Tail02_Fin02": 0.0,
+        "Tail02_Segment03": 0.0,
+        "Tail02_Fin03": 0.0,
+        "Tail02_Segment04": 0.0,
+        "Tail02_Fin04": 0.0,
+        "Tail02_Segment05": 0.0,
+        "Tail02_Fin05": 0.0,
+        "Tail02_Segment06": 0.0,
+        "Tail02_Fin06": 0.0,
+        "Tail02_Segment07": 0.0,
+        "Tail02_Segment08": 0.0,
+        "Tail02_FlexibleCore": 0.10653817828278989,
+        "PanelR01": 0.0,
+        "PanelL01": 0.0,
+        "PanelR02": 0.0,
+        "PanelL02": 0.0,
+        "PanelR03": 0.0,
+        "PanelL03": 0.0
+      }
+    }
+  },
+  "parts": [
+    {
+      "scheme": "A",
+      "id": "F01",
+      "source": "CentralArmor",
+      "group": "FACE",
+      "dimension_mm": [
+        283.2579457577113,
+        199.41077364428153,
+        273.0725491565728
+      ],
+      "assembly_origin_mm": [
+        -141.62897287885565,
+        -147.4806628258571,
+        -124.32051785610655
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 130549.51477274156,
+        "thickness_samples": 144,
+        "thickness_expected_samples": 144,
+        "sample_min_mm": 1.0587610263824463
+      },
+      "overlap": {
+        "F02": "22 triangle pairs",
+        "F03": "19 triangle pairs",
+        "E02": "25 triangle pairs",
+        "E04": "26 triangle pairs",
+        "D01": "36 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "F02",
+      "source": "RightWedgeArmor",
+      "group": "FACE",
+      "dimension_mm": [
+        222.97149620097812,
+        435.6948515683315,
+        258.7917753912327
+      ],
+      "assembly_origin_mm": [
+        -1.6561805721109786,
+        -147.4806628258571,
+        -123.65378889774945
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 173618.77391815186,
+        "thickness_samples": 112,
+        "thickness_expected_samples": 112,
+        "sample_min_mm": 0.9289454479217529
+      },
+      "overlap": {
+        "F01": "22 triangle pairs",
+        "F03": "10 triangle pairs",
+        "E02": "1171 triangle pairs",
+        "S01": "12 triangle pairs",
+        "S03": "12 triangle pairs",
+        "S05": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "exceeds provisional axis envelope",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "F03",
+      "source": "LeftWedgeArmor",
+      "group": "FACE",
+      "dimension_mm": [
+        222.97149620097812,
+        435.6948515683315,
+        258.7917753912327
+      ],
+      "assembly_origin_mm": [
+        -221.31531562886715,
+        -147.4806628258571,
+        -123.65378889774945
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 174627.7205810547,
+        "thickness_samples": 112,
+        "thickness_expected_samples": 112,
+        "sample_min_mm": 1.1909002323150635
+      },
+      "overlap": {
+        "F01": "19 triangle pairs",
+        "F02": "10 triangle pairs",
+        "E04": "1183 triangle pairs",
+        "S02": "12 triangle pairs",
+        "S04": "12 triangle pairs",
+        "S06": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "exceeds provisional axis envelope",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "E01",
+      "source": "EyeR_OuterRing",
+      "group": "EYES",
+      "dimension_mm": [
+        102.19095532170319,
+        103.06318189352046,
+        138.53169360055165
+      ],
+      "assembly_origin_mm": [
+        87.73548237751912,
+        -43.863210149834586,
+        -71.77679069657732
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 9198.27474055731,
+        "thickness_samples": 14880,
+        "thickness_expected_samples": 14880,
+        "sample_min_mm": 3.176271821975708
+      },
+      "overlap": {
+        "E02": "2835 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "E02",
+      "source": "EyeR_AnnularSupport",
+      "group": "EYES",
+      "dimension_mm": [
+        104.98438028793167,
+        105.88628753284635,
+        142.90233059006601
+      ],
+      "assembly_origin_mm": [
+        84.34269726582782,
+        -43.284418079324595,
+        -74.45561037442883
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 11188.861178800393,
+        "thickness_samples": 15120,
+        "thickness_expected_samples": 15120,
+        "sample_min_mm": 0.3391501863002777
+      },
+      "overlap": {
+        "F01": "25 triangle pairs",
+        "F02": "1171 triangle pairs",
+        "E01": "2835 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "E03",
+      "source": "EyeL_OuterRing",
+      "group": "EYES",
+      "dimension_mm": [
+        102.19095532170319,
+        103.06318189352046,
+        138.53169360055165
+      ],
+      "assembly_origin_mm": [
+        -189.9264376992223,
+        -43.863210149834586,
+        -71.77679069657732
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 9198.14958922058,
+        "thickness_samples": 14880,
+        "thickness_expected_samples": 14880,
+        "sample_min_mm": 3.1762691993713377
+      },
+      "overlap": {
+        "E04": "2901 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "E04",
+      "source": "EyeL_AnnularSupport",
+      "group": "EYES",
+      "dimension_mm": [
+        104.98438028793167,
+        105.88628753284635,
+        142.90233059006601
+      ],
+      "assembly_origin_mm": [
+        -189.3270775537595,
+        -43.284418079324595,
+        -74.45561037442883
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 11189.024597051588,
+        "thickness_samples": 15120,
+        "thickness_expected_samples": 15120,
+        "sample_min_mm": 0.34295069766044617
+      },
+      "overlap": {
+        "F01": "26 triangle pairs",
+        "F03": "1183 triangle pairs",
+        "E03": "2901 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "M01",
+      "source": "MouthFrame02",
+      "group": "MOUTH",
+      "dimension_mm": [
+        401.75764156683766,
+        204.53619330818145,
+        128.59070155477826
+      ],
+      "assembly_origin_mm": [
+        -200.87882078341883,
+        -147.4806628258571,
+        -230.12067460163897
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 4672.832183837891,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 0.4541660804748535
+      },
+      "overlap": {
+        "M02": "4 triangle pairs",
+        "commercial weave envelope": "34 surface triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "exceeds provisional axis envelope",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "M02",
+      "source": "ChinArmor04",
+      "group": "MOUTH",
+      "dimension_mm": [
+        401.75764156683766,
+        275.1640198890107,
+        174.2019770493137
+      ],
+      "assembly_origin_mm": [
+        -200.87882078341883,
+        -91.79399235671166,
+        -260.9971630730332
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 137638.25030130617,
+        "thickness_samples": 144,
+        "thickness_expected_samples": 144,
+        "sample_min_mm": 1.1044333238601685
+      },
+      "overlap": {
+        "M01": "4 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "exceeds provisional axis envelope",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "D01",
+      "source": "FittedDome02",
+      "group": "DOME",
+      "dimension_mm": [
+        302.91059297176747,
+        299.99739701703567,
+        214.52219262143677
+      ],
+      "assembly_origin_mm": [
+        -151.45529648588374,
+        -53.944869640979185,
+        -69.39695012236918
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2375486.918403315,
+        "thickness_samples": 24576,
+        "thickness_expected_samples": 24576,
+        "sample_min_mm": 3.015482093811035
+      },
+      "overlap": {
+        "F01": "36 triangle pairs",
+        "T01": "120 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "exceeds provisional axis envelope",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "J01",
+      "source": "HeadRetentionRing02",
+      "group": "JOINTS",
+      "dimension_mm": [
+        220.95591425284164,
+        263.6405743393832,
+        22.884929349695618
+      ],
+      "assembly_origin_mm": [
+        -110.47795712642082,
+        -30.109501988336206,
+        26.69908529381769
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 42050.696549097695,
+        "thickness_samples": 2048,
+        "thickness_expected_samples": 2048,
+        "sample_min_mm": 1.2172862548828125
+      },
+      "overlap": {},
+      "seams": {},
+      "review_reasons": [],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "T01",
+      "source": "Tail02_Segment01",
+      "group": "TAIL",
+      "dimension_mm": [
+        105.86712771110646,
+        152.8471306030474,
+        108.28873909642158
+      ],
+      "assembly_origin_mm": [
+        -52.93356385555323,
+        172.98062998142893,
+        25.439794327144458
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 732997.2412331899,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 3.128488924026489
+      },
+      "overlap": {
+        "D01": "120 triangle pairs",
+        "T02": "4 triangle pairs",
+        "T15": "42 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "T02",
+      "source": "Tail02_Fin01",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        31.183070879380068,
+        33.159740557299244
+      ],
+      "assembly_origin_mm": [
+        -4.068431691430873,
+        259.5582945615654,
+        117.2226816915919
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 4748.49945640564,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.726798679351806
+      },
+      "overlap": {
+        "T01": "4 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "T03",
+      "source": "Tail02_Segment02",
+      "group": "TAIL",
+      "dimension_mm": [
+        90.87611438365583,
+        101.70778553886151,
+        115.26850301734001
+      ],
+      "assembly_origin_mm": [
+        -45.438057191827916,
+        282.0225224727341,
+        -39.9393462283966
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 477369.9069452077,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 39.65919604492188
+      },
+      "overlap": {
+        "T04": "12 triangle pairs",
+        "T15": "82 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "T04",
+      "source": "Tail02_Fin02",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        33.697465943308714,
+        23.898315939756802
+      ],
+      "assembly_origin_mm": [
+        -4.068431691430873,
+        364.2927004316486,
+        14.831688105767409
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 3779.2356467097998,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.603727485656738
+      },
+      "overlap": {
+        "T03": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "T05",
+      "source": "Tail02_Segment03",
+      "group": "TAIL",
+      "dimension_mm": [
+        76.46506772356544,
+        72.02092370535877,
+        95.3704945198391
+      ],
+      "assembly_origin_mm": [
+        -38.23253386178272,
+        319.0974974536442,
+        -129.61599198926257
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 317655.7954403699,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 45.255562927246096
+      },
+      "overlap": {
+        "T06": "21 triangle pairs",
+        "T15": "82 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "T06",
+      "source": "Tail02_Fin03",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        25.926762604638952,
+        23.583422943303773
+      ],
+      "assembly_origin_mm": [
+        -4.068431691430873,
+        387.54777303501623,
+        -95.43922106565167
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2899.804792046547,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.500622894287109
+      },
+      "overlap": {
+        "T05": "21 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "T07",
+      "source": "Tail02_Segment04",
+      "group": "TAIL",
+      "dimension_mm": [
+        62.24728013556015,
+        60.901735238354775,
+        87.83122465088715
+      ],
+      "assembly_origin_mm": [
+        -31.123640067780077,
+        325.0527540046452,
+        -222.84274621682815
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 194948.52428640635,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 45.64206042480469
+      },
+      "overlap": {
+        "T08": "19 triangle pairs",
+        "T15": "92 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "T08",
+      "source": "Tail02_Fin04",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        20.6608049536228,
+        21.24230617493251
+      ],
+      "assembly_origin_mm": [
+        -4.068431691430873,
+        376.7487821954019,
+        -193.1804625066648
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2096.9279815355935,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.015170719146728
+      },
+      "overlap": {
+        "T07": "19 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "T09",
+      "source": "Tail02_Segment05",
+      "group": "TAIL",
+      "dimension_mm": [
+        48.20198462102704,
+        55.091749794573616,
+        82.36742952608469
+      ],
+      "assembly_origin_mm": [
+        -24.10099231051352,
+        311.25179673759044,
+        -304.8876794421174
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 104275.72292739636,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 36.23444094848633
+      },
+      "overlap": {
+        "T10": "21 triangle pairs",
+        "T15": "83 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "T10",
+      "source": "Tail02_Fin05",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        15.881383000078301,
+        17.860641843097483
+      ],
+      "assembly_origin_mm": [
+        -4.068431691430873,
+        352.16255034872586,
+        -278.8510351966498
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1381.0828668872516,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 2.8897420425415037
+      },
+      "overlap": {
+        "T09": "21 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "T11",
+      "source": "Tail02_Segment06",
+      "group": "TAIL",
+      "dimension_mm": [
+        34.543308291253425,
+        46.96212502267741,
+        70.25235975111019
+      ],
+      "assembly_origin_mm": [
+        -17.271654145626712,
+        290.8212380267616,
+        -373.37074269470685
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 44557.954810962045,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 23.87469592285156
+      },
+      "overlap": {
+        "T12": "22 triangle pairs",
+        "T15": "82 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "T12",
+      "source": "Tail02_Fin06",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        11.208685168947852,
+        14.312121608160453
+      ],
+      "assembly_origin_mm": [
+        -4.068431691430873,
+        320.95361307849333,
+        -351.81630950945254
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 775.412151058515,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 1.8418290872573853
+      },
+      "overlap": {
+        "T11": "22 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "T13",
+      "source": "Tail02_Segment07",
+      "group": "TAIL",
+      "dimension_mm": [
+        21.981624902882462,
+        34.07108878227359,
+        47.55050963413095
+      ],
+      "assembly_origin_mm": [
+        -10.990812451441231,
+        271.30519768939547,
+        -420.13437347976765
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 11952.142696569565,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 14.008608963012696
+      },
+      "overlap": {
+        "T15": "90 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "T14",
+      "source": "Tail02_Segment08",
+      "group": "TAIL",
+      "dimension_mm": [
+        11.888333113898407,
+        20.402469427012363,
+        26.92516992734113
+      ],
+      "assembly_origin_mm": [
+        -5.944166556949203,
+        256.43452370376275,
+        -448.4999780477103
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1819.335665871895,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 5.938326503753662
+      },
+      "overlap": {
+        "T15": "40 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "T15",
+      "source": "Tail02_FlexibleCore",
+      "group": "TAIL",
+      "dimension_mm": [
+        68.67102400877481,
+        118.16669128704712,
+        531.183228880662
+      ],
+      "assembly_origin_mm": [
+        -34.335512004387404,
+        263.6179538774609,
+        -435.7960437184832
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 745204.9359740809,
+        "thickness_samples": 12912,
+        "thickness_expected_samples": 12912,
+        "sample_min_mm": 6.964378025054931
+      },
+      "overlap": {
+        "T01": "42 triangle pairs",
+        "T03": "82 triangle pairs",
+        "T05": "82 triangle pairs",
+        "T07": "92 triangle pairs",
+        "T09": "83 triangle pairs",
+        "T11": "82 triangle pairs",
+        "T13": "90 triangle pairs",
+        "T14": "40 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "exceeds provisional axis envelope",
+        "flexible core material and joints unresolved",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "S01",
+      "source": "PanelR01",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.778545363940424,
+        67.02510438478684,
+        88.00453452162873
+      ],
+      "assembly_origin_mm": [
+        143.08346479143898,
+        54.735651182809804,
+        87.91883947185599
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.180603027344,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.068416263580322
+      },
+      "overlap": {
+        "F02": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "S02",
+      "source": "PanelL01",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.778545363940424,
+        67.02510438478684,
+        88.00453452162873
+      ],
+      "assembly_origin_mm": [
+        -200.8620101553794,
+        54.735651182809804,
+        87.91883947185599
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.181605021158,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.068420078277588
+      },
+      "overlap": {
+        "F03": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "S03",
+      "source": "PanelR02",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.778545363940424,
+        67.02507280960269,
+        88.00454399418396
+      ],
+      "assembly_origin_mm": [
+        149.751752150829,
+        127.04927053016682,
+        45.87837944978324
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.159769694012,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.06841674041748
+      },
+      "overlap": {
+        "F02": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "S04",
+      "source": "PanelL02",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.778545363940424,
+        67.02507280960269,
+        88.00454399418396
+      ],
+      "assembly_origin_mm": [
+        -207.53029751476942,
+        127.04927053016682,
+        45.87837944978324
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.159083048502,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.0684172172546385
+      },
+      "overlap": {
+        "F03": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "S05",
+      "source": "PanelR03",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.77852010379311,
+        67.02504754945537,
+        88.0045503092208
+      ],
+      "assembly_origin_mm": [
+        156.42002688014531,
+        199.36288356248704,
+        3.8379289002657337
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.159678141275,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.068418647766113
+      },
+      "overlap": {
+        "F02": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "S06",
+      "source": "PanelL03",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.77852010379311,
+        67.02504754945537,
+        88.0045503092208
+      ],
+      "assembly_origin_mm": [
+        -214.19854698393843,
+        199.36288356248704,
+        3.8379289002657337
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.163091023762,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.0684196014404295
+      },
+      "overlap": {
+        "F03": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "J90-pin",
+      "source": "coupon",
+      "group": "JOINTS",
+      "dimension_mm": [
+        6.000000165695292,
+        6.000000165695292,
+        9.99999974990575
+      ],
+      "assembly_origin_mm": [
+        -3.000000082847646,
+        -3.000000082847646,
+        0.0
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 281.9365701166292,
+        "thickness_samples": 752,
+        "thickness_expected_samples": 752,
+        "sample_min_mm": 5.987151767730713
+      },
+      "overlap": {},
+      "seams": {},
+      "review_reasons": [],
+      "stl": ""
+    },
+    {
+      "scheme": "A",
+      "id": "J91-socket",
+      "source": "coupon",
+      "group": "JOINTS",
+      "dimension_mm": [
+        15.999999915601043,
+        15.999999915601043,
+        7.999999957800521
+      ],
+      "assembly_origin_mm": [
+        -7.999999957800521,
+        -7.999999957800521,
+        0.0
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1330.991239335388,
+        "thickness_samples": 1536,
+        "thickness_expected_samples": 1536,
+        "sample_min_mm": 4.689935829162597
+      },
+      "overlap": {},
+      "seams": {},
+      "review_reasons": [],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "F01",
+      "source": "CentralArmor",
+      "group": "FACE",
+      "dimension_mm": [
+        283.2579457577113,
+        199.41077364428153,
+        273.0725491565728
+      ],
+      "assembly_origin_mm": [
+        -141.62897287885565,
+        -147.4806628258571,
+        -124.32051785610655
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 130549.51477274156,
+        "thickness_samples": 144,
+        "thickness_expected_samples": 144,
+        "sample_min_mm": 1.0587610263824463
+      },
+      "overlap": {
+        "F02-a": "21 triangle pairs",
+        "F03-a": "22 triangle pairs",
+        "E02": "25 triangle pairs",
+        "E04": "26 triangle pairs",
+        "D01-a": "18 triangle pairs",
+        "D01-b": "18 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "F02-a",
+      "source": "RightWedgeArmor",
+      "group": "FACE",
+      "dimension_mm": [
+        211.74640456634785,
+        217.84742578416575,
+        258.7917753912327
+      ],
+      "assembly_origin_mm": [
+        -1.6561805721109786,
+        -147.4806628258571,
+        -123.65378889774945
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 97043.03523000082,
+        "thickness_samples": 144,
+        "thickness_expected_samples": 144,
+        "sample_min_mm": 0.3024089593887329
+      },
+      "overlap": {
+        "F01": "21 triangle pairs",
+        "F03-a": "10 triangle pairs",
+        "E02": "1161 triangle pairs",
+        "S01": "14 triangle pairs"
+      },
+      "seams": {
+        "F02-b": "1 triangle pairs"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "F02-b",
+      "source": "RightWedgeArmor",
+      "group": "FACE",
+      "dimension_mm": [
+        80.24374579078088,
+        217.84742578416575,
+        220.65480066675002
+      ],
+      "assembly_origin_mm": [
+        141.07156983808628,
+        70.36676295830863,
+        -97.30425983754047
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 76575.8754526774,
+        "thickness_samples": 112,
+        "thickness_expected_samples": 112,
+        "sample_min_mm": 0.16547935795783997
+      },
+      "overlap": {
+        "S01": "20 triangle pairs",
+        "S03": "12 triangle pairs",
+        "S05": "12 triangle pairs"
+      },
+      "seams": {
+        "F02-a": "1 triangle pairs"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "F03-a",
+      "source": "LeftWedgeArmor",
+      "group": "FACE",
+      "dimension_mm": [
+        211.74640456634785,
+        217.8474320992026,
+        258.7917753912327
+      ],
+      "assembly_origin_mm": [
+        -210.09022399423688,
+        -147.4806628258571,
+        -123.65378889774945
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 1,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 96891.27470040321,
+        "thickness_samples": 172,
+        "thickness_expected_samples": 176,
+        "sample_min_mm": 0.13419884037971497
+      },
+      "overlap": {
+        "F01": "22 triangle pairs",
+        "F02-a": "10 triangle pairs",
+        "E04": "1194 triangle pairs",
+        "S02": "16 triangle pairs"
+      },
+      "seams": {
+        "F03-b": "5 triangle pairs"
+      },
+      "review_reasons": [
+        "intersections_nonadjacent",
+        "thickness below provisional screen",
+        "thickness rays did not all exit",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "F03-b",
+      "source": "LeftWedgeArmor",
+      "group": "FACE",
+      "dimension_mm": [
+        80.31826322536585,
+        217.84742578416575,
+        220.6161147511341
+      ],
+      "assembly_origin_mm": [
+        -221.31531562886715,
+        70.36676295830863,
+        -97.26557392192457
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 77736.69131215411,
+        "thickness_samples": 140,
+        "thickness_expected_samples": 144,
+        "sample_min_mm": 0.3305573422908783
+      },
+      "overlap": {
+        "S02": "18 triangle pairs",
+        "S04": "12 triangle pairs",
+        "S06": "14 triangle pairs"
+      },
+      "seams": {
+        "F03-a": "5 triangle pairs"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "thickness rays did not all exit",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "E01",
+      "source": "EyeR_OuterRing",
+      "group": "EYES",
+      "dimension_mm": [
+        102.19095532170319,
+        103.06318189352046,
+        138.53169360055165
+      ],
+      "assembly_origin_mm": [
+        87.73548237751912,
+        -43.863210149834586,
+        -71.77679069657732
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 9198.27474055731,
+        "thickness_samples": 14880,
+        "thickness_expected_samples": 14880,
+        "sample_min_mm": 3.176271821975708
+      },
+      "overlap": {
+        "E02": "2835 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "E02",
+      "source": "EyeR_AnnularSupport",
+      "group": "EYES",
+      "dimension_mm": [
+        104.98438028793167,
+        105.88628753284635,
+        142.90233059006601
+      ],
+      "assembly_origin_mm": [
+        84.34269726582782,
+        -43.284418079324595,
+        -74.45561037442883
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 11188.861178800393,
+        "thickness_samples": 15120,
+        "thickness_expected_samples": 15120,
+        "sample_min_mm": 0.3391501863002777
+      },
+      "overlap": {
+        "F01": "25 triangle pairs",
+        "F02-a": "1161 triangle pairs",
+        "E01": "2835 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "E03",
+      "source": "EyeL_OuterRing",
+      "group": "EYES",
+      "dimension_mm": [
+        102.19095532170319,
+        103.06318189352046,
+        138.53169360055165
+      ],
+      "assembly_origin_mm": [
+        -189.9264376992223,
+        -43.863210149834586,
+        -71.77679069657732
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 9198.14958922058,
+        "thickness_samples": 14880,
+        "thickness_expected_samples": 14880,
+        "sample_min_mm": 3.1762691993713377
+      },
+      "overlap": {
+        "E04": "2901 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "E04",
+      "source": "EyeL_AnnularSupport",
+      "group": "EYES",
+      "dimension_mm": [
+        104.98438028793167,
+        105.88628753284635,
+        142.90233059006601
+      ],
+      "assembly_origin_mm": [
+        -189.3270775537595,
+        -43.284418079324595,
+        -74.45561037442883
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 11189.024597051588,
+        "thickness_samples": 15120,
+        "thickness_expected_samples": 15120,
+        "sample_min_mm": 0.34295069766044617
+      },
+      "overlap": {
+        "F01": "26 triangle pairs",
+        "F03-a": "1194 triangle pairs",
+        "E03": "2901 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "M01-a",
+      "source": "MouthFrame02",
+      "group": "MOUTH",
+      "dimension_mm": [
+        200.87882078341883,
+        204.53619330818145,
+        128.59070155477826
+      ],
+      "assembly_origin_mm": [
+        -200.87882078341883,
+        -147.4806628258571,
+        -230.12067460163897
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2336.4543558756513,
+        "thickness_samples": 80,
+        "thickness_expected_samples": 80,
+        "sample_min_mm": 0.4281990487575531
+      },
+      "overlap": {
+        "M02-a": "2 triangle pairs",
+        "M02-b": "containment witness",
+        "commercial weave envelope": "27 surface triangle pairs"
+      },
+      "seams": {
+        "M01-b": "containment witness"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "M01-b",
+      "source": "MouthFrame02",
+      "group": "MOUTH",
+      "dimension_mm": [
+        200.87882078341883,
+        204.53619330818145,
+        128.59070155477826
+      ],
+      "assembly_origin_mm": [
+        0.0,
+        -147.4806628258571,
+        -230.12067460163897
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2336.3778279622393,
+        "thickness_samples": 80,
+        "thickness_expected_samples": 80,
+        "sample_min_mm": 0.4281989891529083
+      },
+      "overlap": {
+        "M02-a": "containment witness",
+        "M02-b": "2 triangle pairs",
+        "commercial weave envelope": "29 surface triangle pairs"
+      },
+      "seams": {
+        "M01-a": "containment witness"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "M02-a",
+      "source": "ChinArmor04",
+      "group": "MOUTH",
+      "dimension_mm": [
+        200.87882082862424,
+        275.1640198890107,
+        174.2019770493137
+      ],
+      "assembly_origin_mm": [
+        -200.87882078341883,
+        -91.79399235671166,
+        -260.9971630730332
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 68772.08731740536,
+        "thickness_samples": 80,
+        "thickness_expected_samples": 80,
+        "sample_min_mm": 0.8520984311103821
+      },
+      "overlap": {
+        "M01-a": "2 triangle pairs",
+        "M01-b": "containment witness"
+      },
+      "seams": {
+        "M02-b": "2 triangle pairs"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "M02-b",
+      "source": "ChinArmor04",
+      "group": "MOUTH",
+      "dimension_mm": [
+        200.87882078341883,
+        275.1640198890107,
+        174.2019770493137
+      ],
+      "assembly_origin_mm": [
+        0.0,
+        -91.79399235671166,
+        -260.9971630730332
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 68866.16298390081,
+        "thickness_samples": 80,
+        "thickness_expected_samples": 80,
+        "sample_min_mm": 0.8520984907150269
+      },
+      "overlap": {
+        "M01-a": "containment witness",
+        "M01-b": "2 triangle pairs"
+      },
+      "seams": {
+        "M02-a": "2 triangle pairs"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "D01-a",
+      "source": "FittedDome02",
+      "group": "DOME",
+      "dimension_mm": [
+        151.45529648588374,
+        299.99739701703567,
+        214.52219262143677
+      ],
+      "assembly_origin_mm": [
+        -151.45529648588374,
+        -53.944869640979185,
+        -69.39695012236918
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1187731.3651641484,
+        "thickness_samples": 12672,
+        "thickness_expected_samples": 12672,
+        "sample_min_mm": 3.015482093811035
+      },
+      "overlap": {
+        "F01": "18 triangle pairs",
+        "T01": "80 triangle pairs"
+      },
+      "seams": {
+        "D01-b": "containment witness"
+      },
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "D01-b",
+      "source": "FittedDome02",
+      "group": "DOME",
+      "dimension_mm": [
+        151.45529648588374,
+        299.99739701703567,
+        214.52219262143677
+      ],
+      "assembly_origin_mm": [
+        0.0,
+        -53.944869640979185,
+        -69.39695012236918
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1187755.5532391667,
+        "thickness_samples": 12672,
+        "thickness_expected_samples": 12672,
+        "sample_min_mm": 3.053843166351318
+      },
+      "overlap": {
+        "F01": "18 triangle pairs",
+        "T01": "81 triangle pairs"
+      },
+      "seams": {
+        "D01-a": "containment witness"
+      },
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "J01",
+      "source": "HeadRetentionRing02",
+      "group": "JOINTS",
+      "dimension_mm": [
+        220.95591425284164,
+        263.6405743393832,
+        22.884929349695618
+      ],
+      "assembly_origin_mm": [
+        -110.47795712642082,
+        -30.109501988336206,
+        26.69908529381769
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 42050.696549097695,
+        "thickness_samples": 2048,
+        "thickness_expected_samples": 2048,
+        "sample_min_mm": 1.2172862548828125
+      },
+      "overlap": {},
+      "seams": {},
+      "review_reasons": [],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "T01",
+      "source": "Tail02_Segment01",
+      "group": "TAIL",
+      "dimension_mm": [
+        105.86712771110646,
+        152.8471306030474,
+        108.28873909642158
+      ],
+      "assembly_origin_mm": [
+        -52.93356385555323,
+        172.98062998142893,
+        25.439794327144458
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 732997.2412331899,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 3.128488924026489
+      },
+      "overlap": {
+        "D01-a": "80 triangle pairs",
+        "D01-b": "81 triangle pairs",
+        "T02": "4 triangle pairs",
+        "T15-b": "42 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "T02",
+      "source": "Tail02_Fin01",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        31.183070879380068,
+        33.159740557299244
+      ],
+      "assembly_origin_mm": [
+        -4.068431691430873,
+        259.5582945615654,
+        117.2226816915919
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 4748.49945640564,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.726798679351806
+      },
+      "overlap": {
+        "T01": "4 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "T03",
+      "source": "Tail02_Segment02",
+      "group": "TAIL",
+      "dimension_mm": [
+        90.87611438365583,
+        101.70778553886151,
+        115.26850301734001
+      ],
+      "assembly_origin_mm": [
+        -45.438057191827916,
+        282.0225224727341,
+        -39.9393462283966
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 477369.9069452077,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 39.65919604492188
+      },
+      "overlap": {
+        "T04": "12 triangle pairs",
+        "T15-b": "82 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "T04",
+      "source": "Tail02_Fin02",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        33.697465943308714,
+        23.898315939756802
+      ],
+      "assembly_origin_mm": [
+        -4.068431691430873,
+        364.2927004316486,
+        14.831688105767409
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 3779.2356467097998,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.603727485656738
+      },
+      "overlap": {
+        "T03": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "T05",
+      "source": "Tail02_Segment03",
+      "group": "TAIL",
+      "dimension_mm": [
+        76.46506772356544,
+        72.02092370535877,
+        95.3704945198391
+      ],
+      "assembly_origin_mm": [
+        -38.23253386178272,
+        319.0974974536442,
+        -129.61599198926257
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 317655.7954403699,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 45.255562927246096
+      },
+      "overlap": {
+        "T06": "21 triangle pairs",
+        "T15-b": "82 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "T06",
+      "source": "Tail02_Fin03",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        25.926762604638952,
+        23.583422943303773
+      ],
+      "assembly_origin_mm": [
+        -4.068431691430873,
+        387.54777303501623,
+        -95.43922106565167
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2899.804792046547,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.500622894287109
+      },
+      "overlap": {
+        "T05": "21 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "T07",
+      "source": "Tail02_Segment04",
+      "group": "TAIL",
+      "dimension_mm": [
+        62.24728013556015,
+        60.901735238354775,
+        87.83122465088715
+      ],
+      "assembly_origin_mm": [
+        -31.123640067780077,
+        325.0527540046452,
+        -222.84274621682815
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 194948.52428640635,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 45.64206042480469
+      },
+      "overlap": {
+        "T08": "19 triangle pairs",
+        "T15-a": "42 triangle pairs",
+        "T15-b": "50 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "T08",
+      "source": "Tail02_Fin04",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        20.6608049536228,
+        21.24230617493251
+      ],
+      "assembly_origin_mm": [
+        -4.068431691430873,
+        376.7487821954019,
+        -193.1804625066648
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2096.9279815355935,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.015170719146728
+      },
+      "overlap": {
+        "T07": "19 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "T09",
+      "source": "Tail02_Segment05",
+      "group": "TAIL",
+      "dimension_mm": [
+        48.20198462102704,
+        55.091749794573616,
+        82.36742952608469
+      ],
+      "assembly_origin_mm": [
+        -24.10099231051352,
+        311.25179673759044,
+        -304.8876794421174
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 104275.72292739636,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 36.23444094848633
+      },
+      "overlap": {
+        "T10": "21 triangle pairs",
+        "T15-a": "83 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "T10",
+      "source": "Tail02_Fin05",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        15.881383000078301,
+        17.860641843097483
+      ],
+      "assembly_origin_mm": [
+        -4.068431691430873,
+        352.16255034872586,
+        -278.8510351966498
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1381.0828668872516,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 2.8897420425415037
+      },
+      "overlap": {
+        "T09": "21 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "T11",
+      "source": "Tail02_Segment06",
+      "group": "TAIL",
+      "dimension_mm": [
+        34.543308291253425,
+        46.96212502267741,
+        70.25235975111019
+      ],
+      "assembly_origin_mm": [
+        -17.271654145626712,
+        290.8212380267616,
+        -373.37074269470685
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 44557.954810962045,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 23.87469592285156
+      },
+      "overlap": {
+        "T12": "22 triangle pairs",
+        "T15-a": "82 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "T12",
+      "source": "Tail02_Fin06",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        11.208685168947852,
+        14.312121608160453
+      ],
+      "assembly_origin_mm": [
+        -4.068431691430873,
+        320.95361307849333,
+        -351.81630950945254
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 775.412151058515,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 1.8418290872573853
+      },
+      "overlap": {
+        "T11": "22 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "T13",
+      "source": "Tail02_Segment07",
+      "group": "TAIL",
+      "dimension_mm": [
+        21.981624902882462,
+        34.07108878227359,
+        47.55050963413095
+      ],
+      "assembly_origin_mm": [
+        -10.990812451441231,
+        271.30519768939547,
+        -420.13437347976765
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 11952.142696569565,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 14.008608963012696
+      },
+      "overlap": {
+        "T15-a": "90 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "T14",
+      "source": "Tail02_Segment08",
+      "group": "TAIL",
+      "dimension_mm": [
+        11.888333113898407,
+        20.402469427012363,
+        26.92516992734113
+      ],
+      "assembly_origin_mm": [
+        -5.944166556949203,
+        256.43452370376275,
+        -448.4999780477103
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1819.335665871895,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 5.938326503753662
+      },
+      "overlap": {
+        "T15-a": "40 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "T15-a",
+      "source": "Tail02_FlexibleCore",
+      "group": "TAIL",
+      "dimension_mm": [
+        42.0161060825408,
+        111.45858130541194,
+        265.5916175978494
+      ],
+      "assembly_origin_mm": [
+        -21.0080530412704,
+        263.6179538774609,
+        -435.7960437184832
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 153248.8160899101,
+        "thickness_samples": 6949,
+        "thickness_expected_samples": 6952,
+        "sample_min_mm": 0.002408926891395822
+      },
+      "overlap": {
+        "T07": "42 triangle pairs",
+        "T09": "83 triangle pairs",
+        "T11": "82 triangle pairs",
+        "T13": "90 triangle pairs",
+        "T14": "40 triangle pairs"
+      },
+      "seams": {
+        "T15-b": "6 triangle pairs"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "thickness rays did not all exit",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "flexible core material and joints unresolved",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "T15-b",
+      "source": "Tail02_FlexibleCore",
+      "group": "TAIL",
+      "dimension_mm": [
+        68.67102400877481,
+        113.61834916115805,
+        265.59161128281255
+      ],
+      "assembly_origin_mm": [
+        -34.335512004387404,
+        268.16629600334994,
+        -170.2044261206338
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 591956.2264223491,
+        "thickness_samples": 6488,
+        "thickness_expected_samples": 6488,
+        "sample_min_mm": 2.848586227416992
+      },
+      "overlap": {
+        "T01": "42 triangle pairs",
+        "T03": "82 triangle pairs",
+        "T05": "82 triangle pairs",
+        "T07": "50 triangle pairs"
+      },
+      "seams": {
+        "T15-a": "6 triangle pairs"
+      },
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "flexible core material and joints unresolved",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "S01",
+      "source": "PanelR01",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.778545363940424,
+        67.02510438478684,
+        88.00453452162873
+      ],
+      "assembly_origin_mm": [
+        143.08346479143898,
+        54.735651182809804,
+        87.91883947185599
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.180603027344,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.068416263580322
+      },
+      "overlap": {
+        "F02-a": "14 triangle pairs",
+        "F02-b": "20 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "S02",
+      "source": "PanelL01",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.778545363940424,
+        67.02510438478684,
+        88.00453452162873
+      ],
+      "assembly_origin_mm": [
+        -200.8620101553794,
+        54.735651182809804,
+        87.91883947185599
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.181605021158,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.068420078277588
+      },
+      "overlap": {
+        "F03-a": "16 triangle pairs",
+        "F03-b": "18 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "S03",
+      "source": "PanelR02",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.778545363940424,
+        67.02507280960269,
+        88.00454399418396
+      ],
+      "assembly_origin_mm": [
+        149.751752150829,
+        127.04927053016682,
+        45.87837944978324
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.159769694012,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.06841674041748
+      },
+      "overlap": {
+        "F02-b": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "S04",
+      "source": "PanelL02",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.778545363940424,
+        67.02507280960269,
+        88.00454399418396
+      ],
+      "assembly_origin_mm": [
+        -207.53029751476942,
+        127.04927053016682,
+        45.87837944978324
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.159083048502,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.0684172172546385
+      },
+      "overlap": {
+        "F03-b": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "S05",
+      "source": "PanelR03",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.77852010379311,
+        67.02504754945537,
+        88.0045503092208
+      ],
+      "assembly_origin_mm": [
+        156.42002688014531,
+        199.36288356248704,
+        3.8379289002657337
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.159678141275,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.068418647766113
+      },
+      "overlap": {
+        "F02-b": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "S06",
+      "source": "PanelL03",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.77852010379311,
+        67.02504754945537,
+        88.0045503092208
+      ],
+      "assembly_origin_mm": [
+        -214.19854698393843,
+        199.36288356248704,
+        3.8379289002657337
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.163091023762,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.0684196014404295
+      },
+      "overlap": {
+        "F03-b": "14 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "J90-pin",
+      "source": "coupon",
+      "group": "JOINTS",
+      "dimension_mm": [
+        6.000000165695292,
+        6.000000165695292,
+        9.99999974990575
+      ],
+      "assembly_origin_mm": [
+        -3.000000082847646,
+        -3.000000082847646,
+        0.0
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 281.9365701166292,
+        "thickness_samples": 752,
+        "thickness_expected_samples": 752,
+        "sample_min_mm": 5.987151767730713
+      },
+      "overlap": {},
+      "seams": {},
+      "review_reasons": [],
+      "stl": ""
+    },
+    {
+      "scheme": "B",
+      "id": "J91-socket",
+      "source": "coupon",
+      "group": "JOINTS",
+      "dimension_mm": [
+        15.999999915601043,
+        15.999999915601043,
+        7.999999957800521
+      ],
+      "assembly_origin_mm": [
+        -7.999999957800521,
+        -7.999999957800521,
+        0.0
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1330.991239335388,
+        "thickness_samples": 1536,
+        "thickness_expected_samples": 1536,
+        "sample_min_mm": 4.689935829162597
+      },
+      "overlap": {},
+      "seams": {},
+      "review_reasons": [],
+      "stl": ""
+    },
+    {
+      "scheme": "C",
+      "id": "F01",
+      "source": "CentralArmor",
+      "group": "FACE",
+      "dimension_mm": [
+        283.2579457577113,
+        199.41077364428153,
+        273.0725491565728
+      ],
+      "assembly_origin_mm": [
+        -141.62896728515625,
+        -147.4806671142578,
+        -124.32051849365234
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 130549.51477274156,
+        "thickness_samples": 144,
+        "thickness_expected_samples": 144,
+        "sample_min_mm": 1.0587610263824463
+      },
+      "overlap": {
+        "F02-a": "21 triangle pairs",
+        "F03-a": "22 triangle pairs",
+        "E02": "25 triangle pairs",
+        "E04": "26 triangle pairs",
+        "D01-LF": "18 triangle pairs",
+        "D01-RF": "18 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved",
+        "serialized STL intersection or thickness"
+      ],
+      "stl": "STL_NEEDS_REVIEW/F01.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "F02-a",
+      "source": "RightWedgeArmor",
+      "group": "FACE",
+      "dimension_mm": [
+        211.74640456634785,
+        217.84742578416575,
+        258.7917753912327
+      ],
+      "assembly_origin_mm": [
+        -1.6561806201934814,
+        -147.4806671142578,
+        -123.6537857055664
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 97043.03523000082,
+        "thickness_samples": 144,
+        "thickness_expected_samples": 144,
+        "sample_min_mm": 0.3024089593887329
+      },
+      "overlap": {
+        "F01": "21 triangle pairs",
+        "F03-a": "10 triangle pairs",
+        "E02": "1161 triangle pairs",
+        "S01": "14 triangle pairs"
+      },
+      "seams": {
+        "F02-b": "1 triangle pairs"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved",
+        "serialized STL intersection or thickness"
+      ],
+      "stl": "STL_NEEDS_REVIEW/F02-a.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "F02-b",
+      "source": "RightWedgeArmor",
+      "group": "FACE",
+      "dimension_mm": [
+        80.24374579078088,
+        217.84742578416575,
+        220.65480066675002
+      ],
+      "assembly_origin_mm": [
+        141.07156372070312,
+        70.36676025390625,
+        -97.30426025390625
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 76575.8754526774,
+        "thickness_samples": 112,
+        "thickness_expected_samples": 112,
+        "sample_min_mm": 0.16547935795783997
+      },
+      "overlap": {
+        "S01": "20 triangle pairs",
+        "S03": "12 triangle pairs",
+        "S05": "12 triangle pairs"
+      },
+      "seams": {
+        "F02-a": "1 triangle pairs"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved",
+        "serialized STL intersection or thickness"
+      ],
+      "stl": "STL_NEEDS_REVIEW/F02-b.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "F03-a",
+      "source": "LeftWedgeArmor",
+      "group": "FACE",
+      "dimension_mm": [
+        211.74640456634785,
+        217.8474320992026,
+        258.7917753912327
+      ],
+      "assembly_origin_mm": [
+        -210.09022521972656,
+        -147.4806671142578,
+        -123.6537857055664
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 1,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 96891.27470040321,
+        "thickness_samples": 172,
+        "thickness_expected_samples": 176,
+        "sample_min_mm": 0.13419884037971497
+      },
+      "overlap": {
+        "F01": "22 triangle pairs",
+        "F02-a": "10 triangle pairs",
+        "E04": "1194 triangle pairs",
+        "S02": "16 triangle pairs"
+      },
+      "seams": {
+        "F03-b": "5 triangle pairs"
+      },
+      "review_reasons": [
+        "intersections_nonadjacent",
+        "thickness below provisional screen",
+        "thickness rays did not all exit",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved",
+        "serialized STL intersection or thickness"
+      ],
+      "stl": "STL_NEEDS_REVIEW/F03-a.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "F03-b",
+      "source": "LeftWedgeArmor",
+      "group": "FACE",
+      "dimension_mm": [
+        80.31826322536585,
+        217.84742578416575,
+        220.6161147511341
+      ],
+      "assembly_origin_mm": [
+        -221.31532287597656,
+        70.36676025390625,
+        -97.26557159423828
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 77736.69131215411,
+        "thickness_samples": 140,
+        "thickness_expected_samples": 144,
+        "sample_min_mm": 0.3305573422908783
+      },
+      "overlap": {
+        "S02": "18 triangle pairs",
+        "S04": "12 triangle pairs",
+        "S06": "14 triangle pairs"
+      },
+      "seams": {
+        "F03-a": "5 triangle pairs"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "thickness rays did not all exit",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved",
+        "serialized STL intersection or thickness"
+      ],
+      "stl": "STL_NEEDS_REVIEW/F03-b.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "E01",
+      "source": "EyeR_OuterRing",
+      "group": "EYES",
+      "dimension_mm": [
+        102.19095532170319,
+        103.06318189352046,
+        138.53169360055165
+      ],
+      "assembly_origin_mm": [
+        87.73548126220703,
+        -43.86320877075195,
+        -71.77679443359375
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 9198.27474055731,
+        "thickness_samples": 14880,
+        "thickness_expected_samples": 14880,
+        "sample_min_mm": 3.176271821975708
+      },
+      "overlap": {
+        "E02": "2835 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/E01.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "E02",
+      "source": "EyeR_AnnularSupport",
+      "group": "EYES",
+      "dimension_mm": [
+        104.98438028793167,
+        105.88628753284635,
+        142.90233059006601
+      ],
+      "assembly_origin_mm": [
+        84.34269714355469,
+        -43.28441619873047,
+        -74.45561218261719
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 11188.861178800393,
+        "thickness_samples": 15120,
+        "thickness_expected_samples": 15120,
+        "sample_min_mm": 0.3391501863002777
+      },
+      "overlap": {
+        "F01": "25 triangle pairs",
+        "F02-a": "1161 triangle pairs",
+        "E01": "2835 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved",
+        "serialized STL intersection or thickness"
+      ],
+      "stl": "STL_NEEDS_REVIEW/E02.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "E03",
+      "source": "EyeL_OuterRing",
+      "group": "EYES",
+      "dimension_mm": [
+        102.19095532170319,
+        103.06318189352046,
+        138.53169360055165
+      ],
+      "assembly_origin_mm": [
+        -189.9264373779297,
+        -43.86320877075195,
+        -71.77679443359375
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 9198.14958922058,
+        "thickness_samples": 14880,
+        "thickness_expected_samples": 14880,
+        "sample_min_mm": 3.1762691993713377
+      },
+      "overlap": {
+        "E04": "2901 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/E03.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "E04",
+      "source": "EyeL_AnnularSupport",
+      "group": "EYES",
+      "dimension_mm": [
+        104.98438028793167,
+        105.88628753284635,
+        142.90233059006601
+      ],
+      "assembly_origin_mm": [
+        -189.3270721435547,
+        -43.28441619873047,
+        -74.45561218261719
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 11189.024597051588,
+        "thickness_samples": 15120,
+        "thickness_expected_samples": 15120,
+        "sample_min_mm": 0.34295069766044617
+      },
+      "overlap": {
+        "F01": "26 triangle pairs",
+        "F03-a": "1194 triangle pairs",
+        "E03": "2901 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved",
+        "serialized STL intersection or thickness"
+      ],
+      "stl": "STL_NEEDS_REVIEW/E04.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "M01-a",
+      "source": "MouthFrame02",
+      "group": "MOUTH",
+      "dimension_mm": [
+        200.87882078341883,
+        204.53619330818145,
+        128.59070155477826
+      ],
+      "assembly_origin_mm": [
+        -200.87881469726562,
+        -147.4806671142578,
+        -230.1206817626953
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2336.4543558756513,
+        "thickness_samples": 80,
+        "thickness_expected_samples": 80,
+        "sample_min_mm": 0.4281990487575531
+      },
+      "overlap": {
+        "M02-a": "2 triangle pairs",
+        "M02-b": "containment witness",
+        "commercial weave envelope": "27 surface triangle pairs"
+      },
+      "seams": {
+        "M01-b": "containment witness"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved",
+        "serialized STL intersection or thickness"
+      ],
+      "stl": "STL_NEEDS_REVIEW/M01-a.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "M01-b",
+      "source": "MouthFrame02",
+      "group": "MOUTH",
+      "dimension_mm": [
+        200.87882078341883,
+        204.53619330818145,
+        128.59070155477826
+      ],
+      "assembly_origin_mm": [
+        0.0,
+        -147.4806671142578,
+        -230.1206817626953
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2336.3778279622393,
+        "thickness_samples": 80,
+        "thickness_expected_samples": 80,
+        "sample_min_mm": 0.4281989891529083
+      },
+      "overlap": {
+        "M02-a": "containment witness",
+        "M02-b": "2 triangle pairs",
+        "commercial weave envelope": "29 surface triangle pairs"
+      },
+      "seams": {
+        "M01-a": "containment witness"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved",
+        "serialized STL intersection or thickness"
+      ],
+      "stl": "STL_NEEDS_REVIEW/M01-b.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "M02-a",
+      "source": "ChinArmor04",
+      "group": "MOUTH",
+      "dimension_mm": [
+        200.87882082862424,
+        275.1640198890107,
+        174.2019770493137
+      ],
+      "assembly_origin_mm": [
+        -200.87881469726562,
+        -91.79399108886719,
+        -260.9971618652344
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 68772.08731740536,
+        "thickness_samples": 80,
+        "thickness_expected_samples": 80,
+        "sample_min_mm": 0.8520984311103821
+      },
+      "overlap": {
+        "M01-a": "2 triangle pairs",
+        "M01-b": "containment witness"
+      },
+      "seams": {
+        "M02-b": "2 triangle pairs"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved",
+        "serialized STL intersection or thickness"
+      ],
+      "stl": "STL_NEEDS_REVIEW/M02-a.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "M02-b",
+      "source": "ChinArmor04",
+      "group": "MOUTH",
+      "dimension_mm": [
+        200.87882078341883,
+        275.1640198890107,
+        174.2019770493137
+      ],
+      "assembly_origin_mm": [
+        0.0,
+        -91.79399108886719,
+        -260.9971618652344
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 68866.16298390081,
+        "thickness_samples": 80,
+        "thickness_expected_samples": 80,
+        "sample_min_mm": 0.8520984907150269
+      },
+      "overlap": {
+        "M01-a": "containment witness",
+        "M01-b": "2 triangle pairs"
+      },
+      "seams": {
+        "M02-a": "2 triangle pairs"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved",
+        "serialized STL intersection or thickness"
+      ],
+      "stl": "STL_NEEDS_REVIEW/M02-b.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "D01-LF",
+      "source": "FittedDome02",
+      "group": "DOME",
+      "dimension_mm": [
+        151.45529648588374,
+        155.6556611373714,
+        214.52219262143677
+      ],
+      "assembly_origin_mm": [
+        -151.45529174804688,
+        -53.94486999511719,
+        -69.3969497680664
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 638790.771600763,
+        "thickness_samples": 6552,
+        "thickness_expected_samples": 6552,
+        "sample_min_mm": 0.37236314606666565
+      },
+      "overlap": {
+        "F01": "18 triangle pairs",
+        "J81": "4 triangle pairs",
+        "J82": "36 triangle pairs"
+      },
+      "seams": {
+        "D01-RB": "1 triangle pairs"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved",
+        "serialized STL intersection or thickness"
+      ],
+      "stl": "STL_NEEDS_REVIEW/D01-LF.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "D01-LB",
+      "source": "FittedDome02",
+      "group": "DOME",
+      "dimension_mm": [
+        151.45529648588374,
+        144.3417421947011,
+        213.25917894055272
+      ],
+      "assembly_origin_mm": [
+        -151.45529174804688,
+        101.71078491210938,
+        -68.1339340209961
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 548941.5677411035,
+        "thickness_samples": 6552,
+        "thickness_expected_samples": 6552,
+        "sample_min_mm": 0.0338286195397377
+      },
+      "overlap": {
+        "T01": "80 triangle pairs"
+      },
+      "seams": {
+        "D01-RB": "1 triangle pairs"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved",
+        "serialized STL intersection or thickness"
+      ],
+      "stl": "STL_NEEDS_REVIEW/D01-LB.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "D01-RF",
+      "source": "FittedDome02",
+      "group": "DOME",
+      "dimension_mm": [
+        151.45529648588374,
+        155.65565482233458,
+        214.52219262143677
+      ],
+      "assembly_origin_mm": [
+        0.0,
+        -53.94486999511719,
+        -69.3969497680664
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 638164.2414001822,
+        "thickness_samples": 6544,
+        "thickness_expected_samples": 6544,
+        "sample_min_mm": 0.34716558051109314
+      },
+      "overlap": {
+        "F01": "18 triangle pairs",
+        "J81": "4 triangle pairs",
+        "J82": "34 triangle pairs"
+      },
+      "seams": {
+        "D01-RB": "containment witness"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved",
+        "serialized STL intersection or thickness"
+      ],
+      "stl": "STL_NEEDS_REVIEW/D01-RF.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "D01-RB",
+      "source": "FittedDome02",
+      "group": "DOME",
+      "dimension_mm": [
+        151.45529648588374,
+        144.3417421947011,
+        213.25917894055272
+      ],
+      "assembly_origin_mm": [
+        0.0,
+        101.71078491210938,
+        -68.1339340209961
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 549592.2329784831,
+        "thickness_samples": 6544,
+        "thickness_expected_samples": 6544,
+        "sample_min_mm": 0.035556394279003145
+      },
+      "overlap": {
+        "T01": "81 triangle pairs"
+      },
+      "seams": {
+        "D01-LF": "1 triangle pairs",
+        "D01-LB": "1 triangle pairs",
+        "D01-RF": "containment witness"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "installed fastener and replacement interface unresolved",
+        "serialized STL intersection or thickness"
+      ],
+      "stl": "STL_NEEDS_REVIEW/D01-RB.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "J01",
+      "source": "HeadRetentionRing02",
+      "group": "JOINTS",
+      "dimension_mm": [
+        220.95591425284164,
+        263.6405743393832,
+        22.884929349695618
+      ],
+      "assembly_origin_mm": [
+        -110.47795867919922,
+        -30.1095027923584,
+        26.699085235595703
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 42050.696549097695,
+        "thickness_samples": 2048,
+        "thickness_expected_samples": 2048,
+        "sample_min_mm": 1.2172862548828125
+      },
+      "overlap": {},
+      "seams": {},
+      "review_reasons": [],
+      "stl": "STL_READY/JOINTS/J01.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "T01",
+      "source": "Tail02_Segment01",
+      "group": "TAIL",
+      "dimension_mm": [
+        105.86712771110646,
+        152.8471306030474,
+        108.28873909642158
+      ],
+      "assembly_origin_mm": [
+        -52.933563232421875,
+        172.9806365966797,
+        25.439794540405273
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 732997.2412331899,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 3.128488924026489
+      },
+      "overlap": {
+        "D01-LB": "80 triangle pairs",
+        "D01-RB": "81 triangle pairs",
+        "T02": "4 triangle pairs",
+        "T15-b": "42 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/T01.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "T02",
+      "source": "Tail02_Fin01",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        31.183070879380068,
+        33.159740557299244
+      ],
+      "assembly_origin_mm": [
+        -4.068431854248047,
+        259.55828857421875,
+        117.2226791381836
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 4748.49945640564,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.726798679351806
+      },
+      "overlap": {
+        "T01": "4 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/T02.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "T03",
+      "source": "Tail02_Segment02",
+      "group": "TAIL",
+      "dimension_mm": [
+        90.87611438365583,
+        101.70778553886151,
+        115.26850301734001
+      ],
+      "assembly_origin_mm": [
+        -45.43805694580078,
+        282.02252197265625,
+        -39.93934631347656
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 477369.9069452077,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 39.65919604492188
+      },
+      "overlap": {
+        "T04": "12 triangle pairs",
+        "T15-b": "82 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/T03.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "T04",
+      "source": "Tail02_Fin02",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        33.697465943308714,
+        23.898315939756802
+      ],
+      "assembly_origin_mm": [
+        -4.068431854248047,
+        364.2926940917969,
+        14.831687927246094
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 3779.2356467097998,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.603727485656738
+      },
+      "overlap": {
+        "T03": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/T04.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "T05",
+      "source": "Tail02_Segment03",
+      "group": "TAIL",
+      "dimension_mm": [
+        76.46506772356544,
+        72.02092370535877,
+        95.3704945198391
+      ],
+      "assembly_origin_mm": [
+        -38.2325325012207,
+        319.0975036621094,
+        -129.61599731445312
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 317655.7954403699,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 45.255562927246096
+      },
+      "overlap": {
+        "T06": "21 triangle pairs",
+        "T15-b": "82 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/T05.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "T06",
+      "source": "Tail02_Fin03",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        25.926762604638952,
+        23.583422943303773
+      ],
+      "assembly_origin_mm": [
+        -4.068431854248047,
+        387.5477600097656,
+        -95.43922424316406
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2899.804792046547,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.500622894287109
+      },
+      "overlap": {
+        "T05": "21 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/T06.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "T07",
+      "source": "Tail02_Segment04",
+      "group": "TAIL",
+      "dimension_mm": [
+        62.24728013556015,
+        60.901735238354775,
+        87.83122465088715
+      ],
+      "assembly_origin_mm": [
+        -31.123640060424805,
+        325.0527648925781,
+        -222.84274291992188
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 194948.52428640635,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 45.64206042480469
+      },
+      "overlap": {
+        "T08": "19 triangle pairs",
+        "T15-a": "42 triangle pairs",
+        "T15-b": "50 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/T07.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "T08",
+      "source": "Tail02_Fin04",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        20.6608049536228,
+        21.24230617493251
+      ],
+      "assembly_origin_mm": [
+        -4.068431854248047,
+        376.748779296875,
+        -193.1804656982422
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2096.9279815355935,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.015170719146728
+      },
+      "overlap": {
+        "T07": "19 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/T08.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "T09",
+      "source": "Tail02_Segment05",
+      "group": "TAIL",
+      "dimension_mm": [
+        48.20198462102704,
+        55.091749794573616,
+        82.36742952608469
+      ],
+      "assembly_origin_mm": [
+        -24.10099220275879,
+        311.2518005371094,
+        -304.8876647949219
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 104275.72292739636,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 36.23444094848633
+      },
+      "overlap": {
+        "T10": "21 triangle pairs",
+        "T15-a": "83 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/T09.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "T10",
+      "source": "Tail02_Fin05",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        15.881383000078301,
+        17.860641843097483
+      ],
+      "assembly_origin_mm": [
+        -4.068431854248047,
+        352.16253662109375,
+        -278.8510437011719
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1381.0828668872516,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 2.8897420425415037
+      },
+      "overlap": {
+        "T09": "21 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/T10.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "T11",
+      "source": "Tail02_Segment06",
+      "group": "TAIL",
+      "dimension_mm": [
+        34.543308291253425,
+        46.96212502267741,
+        70.25235975111019
+      ],
+      "assembly_origin_mm": [
+        -17.27165412902832,
+        290.82122802734375,
+        -373.3707275390625
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 44557.954810962045,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 23.87469592285156
+      },
+      "overlap": {
+        "T12": "22 triangle pairs",
+        "T15-a": "82 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/T11.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "T12",
+      "source": "Tail02_Fin06",
+      "group": "TAIL",
+      "dimension_mm": [
+        8.136863382861746,
+        11.208685168947852,
+        14.312121608160453
+      ],
+      "assembly_origin_mm": [
+        -4.068431854248047,
+        320.95361328125,
+        -351.8163146972656
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 775.412151058515,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 1.8418290872573853
+      },
+      "overlap": {
+        "T11": "22 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/T12.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "T13",
+      "source": "Tail02_Segment07",
+      "group": "TAIL",
+      "dimension_mm": [
+        21.981624902882462,
+        34.07108878227359,
+        47.55050963413095
+      ],
+      "assembly_origin_mm": [
+        -10.990812301635742,
+        271.3052062988281,
+        -420.1343688964844
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 11952.142696569565,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 14.008608963012696
+      },
+      "overlap": {
+        "T15-a": "90 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/T13.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "T14",
+      "source": "Tail02_Segment08",
+      "group": "TAIL",
+      "dimension_mm": [
+        11.888333113898407,
+        20.402469427012363,
+        26.92516992734113
+      ],
+      "assembly_origin_mm": [
+        -5.944166660308838,
+        256.43450927734375,
+        -448.4999694824219
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1819.335665871895,
+        "thickness_samples": 880,
+        "thickness_expected_samples": 880,
+        "sample_min_mm": 5.938326503753662
+      },
+      "overlap": {
+        "T15-a": "40 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/T14.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "T15-a",
+      "source": "Tail02_FlexibleCore",
+      "group": "TAIL",
+      "dimension_mm": [
+        42.0161060825408,
+        111.45858130541194,
+        265.5916175978494
+      ],
+      "assembly_origin_mm": [
+        -21.008052825927734,
+        263.6179504394531,
+        -435.7960510253906
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 153248.8160899101,
+        "thickness_samples": 6949,
+        "thickness_expected_samples": 6952,
+        "sample_min_mm": 0.002408926891395822
+      },
+      "overlap": {
+        "T07": "42 triangle pairs",
+        "T09": "83 triangle pairs",
+        "T11": "82 triangle pairs",
+        "T13": "90 triangle pairs",
+        "T14": "40 triangle pairs"
+      },
+      "seams": {
+        "T15-b": "6 triangle pairs"
+      },
+      "review_reasons": [
+        "thickness below provisional screen",
+        "thickness rays did not all exit",
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "flexible core material and joints unresolved",
+        "installed fastener and replacement interface unresolved",
+        "serialized STL intersection or thickness"
+      ],
+      "stl": "STL_NEEDS_REVIEW/T15-a.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "T15-b",
+      "source": "Tail02_FlexibleCore",
+      "group": "TAIL",
+      "dimension_mm": [
+        68.67102400877481,
+        113.61834916115805,
+        265.59161128281255
+      ],
+      "assembly_origin_mm": [
+        -34.33551025390625,
+        268.1662902832031,
+        -170.2044219970703
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 591956.2264223491,
+        "thickness_samples": 6488,
+        "thickness_expected_samples": 6488,
+        "sample_min_mm": 2.848586227416992
+      },
+      "overlap": {
+        "T01": "42 triangle pairs",
+        "T03": "82 triangle pairs",
+        "T05": "82 triangle pairs",
+        "T07": "50 triangle pairs"
+      },
+      "seams": {
+        "T15-a": "6 triangle pairs"
+      },
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "zero-gap split seam needs hardware and tolerance",
+        "flexible core material and joints unresolved",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/T15-b.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "S01",
+      "source": "PanelR01",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.778545363940424,
+        67.02510438478684,
+        88.00453452162873
+      ],
+      "assembly_origin_mm": [
+        143.08346557617188,
+        54.735652923583984,
+        87.91883850097656
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.180603027344,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.068416263580322
+      },
+      "overlap": {
+        "F02-a": "14 triangle pairs",
+        "F02-b": "20 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/S01.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "S02",
+      "source": "PanelL01",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.778545363940424,
+        67.02510438478684,
+        88.00453452162873
+      ],
+      "assembly_origin_mm": [
+        -200.8620147705078,
+        54.735652923583984,
+        87.91883850097656
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.181605021158,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.068420078277588
+      },
+      "overlap": {
+        "F03-a": "16 triangle pairs",
+        "F03-b": "18 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/S02.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "S03",
+      "source": "PanelR02",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.778545363940424,
+        67.02507280960269,
+        88.00454399418396
+      ],
+      "assembly_origin_mm": [
+        149.7517547607422,
+        127.04927062988281,
+        45.878379821777344
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.159769694012,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.06841674041748
+      },
+      "overlap": {
+        "F02-b": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/S03.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "S04",
+      "source": "PanelL02",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.778545363940424,
+        67.02507280960269,
+        88.00454399418396
+      ],
+      "assembly_origin_mm": [
+        -207.53030395507812,
+        127.04927062988281,
+        45.878379821777344
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.159083048502,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.0684172172546385
+      },
+      "overlap": {
+        "F03-b": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/S04.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "S05",
+      "source": "PanelR03",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.77852010379311,
+        67.02504754945537,
+        88.0045503092208
+      ],
+      "assembly_origin_mm": [
+        156.42002868652344,
+        199.36288452148438,
+        3.8379290103912354
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.159678141275,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.068418647766113
+      },
+      "overlap": {
+        "F02-b": "12 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/S05.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "S06",
+      "source": "PanelL03",
+      "group": "SPIKES",
+      "dimension_mm": [
+        57.77852010379311,
+        67.02504754945537,
+        88.0045503092208
+      ],
+      "assembly_origin_mm": [
+        -214.19854736328125,
+        199.36288452148438,
+        3.8379290103912354
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 13395.163091023762,
+        "thickness_samples": 32,
+        "thickness_expected_samples": 32,
+        "sample_min_mm": 4.0684196014404295
+      },
+      "overlap": {
+        "F03-b": "14 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/S06.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "J81",
+      "source": "Hidden seam bridge 1",
+      "group": "JOINTS",
+      "dimension_mm": [
+        44.00000016259267,
+        4.000001162969667,
+        18.000000891775677
+      ],
+      "assembly_origin_mm": [
+        -22.0,
+        -57.013092041015625,
+        -3.7025632858276367
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2896.0596971909204,
+        "thickness_samples": 1104,
+        "thickness_expected_samples": 1104,
+        "sample_min_mm": 4.000000621795654
+      },
+      "overlap": {
+        "D01-LF": "4 triangle pairs",
+        "D01-RF": "4 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/J81.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "J82",
+      "source": "Hidden seam bridge 2",
+      "group": "JOINTS",
+      "dimension_mm": [
+        44.00000016259267,
+        4.000001162969667,
+        18.000002075845085
+      ],
+      "assembly_origin_mm": [
+        -22.0,
+        -48.55986022949219,
+        28.082056045532227
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2896.0600998004275,
+        "thickness_samples": 1104,
+        "thickness_expected_samples": 1104,
+        "sample_min_mm": 4.000000621795654
+      },
+      "overlap": {
+        "D01-LF": "36 triangle pairs",
+        "D01-RF": "34 triangle pairs"
+      },
+      "seams": {},
+      "review_reasons": [
+        "unresolved assembly overlap",
+        "installed fastener and replacement interface unresolved"
+      ],
+      "stl": "STL_NEEDS_REVIEW/J82.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "J90-pin",
+      "source": "coupon",
+      "group": "JOINTS",
+      "dimension_mm": [
+        6.000000165695292,
+        6.000000165695292,
+        9.99999974990575
+      ],
+      "assembly_origin_mm": [
+        -3.0,
+        -3.0,
+        0.0
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 281.9365701166292,
+        "thickness_samples": 752,
+        "thickness_expected_samples": 752,
+        "sample_min_mm": 5.987151767730713
+      },
+      "overlap": {},
+      "seams": {},
+      "review_reasons": [],
+      "stl": "STL_READY/JOINTS/J90-pin.stl"
+    },
+    {
+      "scheme": "C",
+      "id": "J91-socket",
+      "source": "coupon",
+      "group": "JOINTS",
+      "dimension_mm": [
+        15.999999915601043,
+        15.999999915601043,
+        7.999999957800521
+      ],
+      "assembly_origin_mm": [
+        -8.0,
+        -8.0,
+        0.0
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1330.991239335388,
+        "thickness_samples": 1536,
+        "thickness_expected_samples": 1536,
+        "sample_min_mm": 4.689935829162597
+      },
+      "overlap": {},
+      "seams": {},
+      "review_reasons": [],
+      "stl": "STL_READY/JOINTS/J91-socket.stl"
+    }
+  ]
+}

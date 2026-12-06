@@ -1,0 +1,31 @@
+{
+  "scenes": {
+    "A": {
+      "authored_surface_samples": 53896,
+      "max_surface_sample_difference_mm": 0.053748561195485156,
+      "positioned_duplicate_vertex_sets": 0,
+      "material_assignments_match": true,
+      "unmatched_authored_vertices_at_1e6_BU_rounding": {}
+    },
+    "B": {
+      "authored_surface_samples": 53896,
+      "max_surface_sample_difference_mm": 0.053748561195485156,
+      "positioned_duplicate_vertex_sets": 0,
+      "material_assignments_match": true,
+      "unmatched_authored_vertices_at_1e6_BU_rounding": {}
+    },
+    "C": {
+      "authored_surface_samples": 53896,
+      "max_surface_sample_difference_mm": 0.053748561195485156,
+      "positioned_duplicate_vertex_sets": 0,
+      "material_assignments_match": true,
+      "unmatched_authored_vertices_at_1e6_BU_rounding": {}
+    }
+  },
+  "ready_stl": [
+    "STL_READY/JOINTS/J01.stl",
+    "STL_READY/JOINTS/J90-pin.stl",
+    "STL_READY/JOINTS/J91-socket.stl"
+  ],
+  "all_C_STL_dimensions_match_csv": true
+}
