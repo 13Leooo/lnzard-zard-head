@@ -1,0 +1,170 @@
+{
+  "stl_readback_dimensions_match_csv": true,
+  "file_sha256": {
+    "STL_NEEDS_REVIEW/D01-LB.stl": "c82b2fd3c80adbe16a82de0de849f46cab593c30f7397a321a8c4ce460ae839e",
+    "STL_NEEDS_REVIEW/D01-LF.stl": "f5f7ec1d7e82a6d692de9884a2626b51c621ba9a491953829e5a8ec5cad578cb",
+    "STL_NEEDS_REVIEW/D01-RB.stl": "043805126ee4faebbce6c5311c1c262c023c6fa0246eb55f7f79f81fdb698860",
+    "STL_NEEDS_REVIEW/D01-RF.stl": "67387a70d832dd5fa8a1eed7d94d81ae6f4f31a4e390326148cdbaa6682468c5",
+    "STL_READY/E01.stl": "a175ffa33dfcde4095c85f0470cfca56e49a918171d5043863c83605be8332b0",
+    "STL_NEEDS_REVIEW/E02.stl": "32490deac62d31db9736c6526f6d2826e433713b3c5430fa19601a7baa5aebf9",
+    "STL_READY/E03.stl": "b1e12099f6a4bbd82371ac4a22a401478c0c1d0597b74cfd7975dcc3eebc243e",
+    "STL_NEEDS_REVIEW/E04.stl": "b0a8afdad44bb69f66d3260e7576a2e1478b66cea6bcb1999ee9b99cd4ad5a6c",
+    "STL_NEEDS_REVIEW/F01.stl": "6d0c4fffe7ce342d5aea9118d6ba625837b01543d4aca6455610ba3bee4666aa",
+    "STL_NEEDS_REVIEW/F02-a.stl": "6208b53eff010d2506345729a154298e17caaf081add5eff7836f36b24264481",
+    "STL_NEEDS_REVIEW/F02-b.stl": "f3f94f605d5c08632087e6c57695953833b4f2ea0b02cab9a0be769e28e12e47",
+    "STL_NEEDS_REVIEW/F03-a.stl": "c7b4d0224421fceab61b81490d030d1feaf14ee50580b57a2be6e1324a4eb9ae",
+    "STL_NEEDS_REVIEW/F03-b.stl": "45578e4391e568abb8281ad9975d454a6e67274b54306d9801054442de6a2fd8",
+    "STL_READY/J01.stl": "b916289cea73fd1be57105045c959a910b86d60dcc9c437dc718fe011c7b90b1",
+    "STL_NEEDS_REVIEW/J81.stl": "59546d772a46290601202293ac6d44cad35631f14ec4152f11b641aa57507e73",
+    "STL_NEEDS_REVIEW/J82.stl": "09b8e7816eef58ed2a03c85f86e13f91da522c755baaab499eb8818ec0310300",
+    "STL_NEEDS_REVIEW/M01-a.stl": "adbc6b58784f87fa0ec51c7141d704bc64a90d3617bec33be5fe47cf9f125f76",
+    "STL_NEEDS_REVIEW/M01-b.stl": "88b59c743dc6b4418e7af0f9e69ea6629d9364fff288091297d92e429c58762e",
+    "STL_NEEDS_REVIEW/M02-a.stl": "f92e8ab79f36fde6b1e4c1eb03c693bf9a1f8982c38d1a06d7cf3bafd2c1426a",
+    "STL_NEEDS_REVIEW/M02-b.stl": "8e270b86ab7aac4ae0766032cd9875d6d6e9652ba91a930a96af89d847ad53d5",
+    "STL_READY/S01.stl": "75f28f71f5ba30af537d24d567be15007c6e81d1b87e6c8fe5565ec862e5a4d5",
+    "STL_READY/S02.stl": "0eba4cdfc5727edcb8063f7d68a8b689e85331f2878274b52a69c6210bdf06f1",
+    "STL_READY/S03.stl": "ad2b333ea50d8a4ee881216eb87104a6e9b0dcd286a4555106c88cb12a6bb9d6",
+    "STL_READY/S04.stl": "962ca18a1a9cb16b2f9efc86cd5b31d8422a99a6e6771e3704e153c285fe5d40",
+    "STL_READY/S05.stl": "07b00d8aa01e35e119ab1f2d95750fbb2d120f2f4d21c925d0367c6ff22b19a7",
+    "STL_READY/S06.stl": "a79c248390bce0f04c9dc7e0675ab7c5116b40d305eb091132ea210202edc53e",
+    "STL_NEEDS_REVIEW/T01.stl": "193d4972b2a55664e7a89efb3e5aea3578669d6ebf341f29516f3ae092097f34",
+    "STL_NEEDS_REVIEW/T02.stl": "25bbe007e8305697ebb282d55d0214820a92f7b257db317f5b1d1c6e15ee5a28",
+    "STL_NEEDS_REVIEW/T03.stl": "60c127f2ac95ce179c22713c47bebdfde6659ec9c670bf826e7553fb56eb71b6",
+    "STL_NEEDS_REVIEW/T04.stl": "1a7ab9e78537873c7773e06bc5972f873b7569e12bd3679e5a9ff033890cddaf",
+    "STL_NEEDS_REVIEW/T05.stl": "bf7732dac24b40ed4432e646d8aa22719035b940b0287a8e591a664405c0b569",
+    "STL_NEEDS_REVIEW/T06.stl": "d5f7c40d9324d6015791e1ead806ba9d191570b3e56a7c64d0607713af628c14",
+    "STL_NEEDS_REVIEW/T07.stl": "b9544ffe13ae1fa2bf274a9281fc820b68513659e5d5f3810c7025c641bea28b",
+    "STL_NEEDS_REVIEW/T08.stl": "5eee1bf0d82f057ec6910e09290d4b81e39405cdd166344c14d1c663de3a0ddb",
+    "STL_NEEDS_REVIEW/T09.stl": "2adb84e7fea1d1e12b868286cedf3c00aec553f752a9e1ee110161c08477982b",
+    "STL_NEEDS_REVIEW/T10.stl": "94c9ca74a9dec2dbabbb3d44e1e2985f5a0db385e63427e8b192e020b8822570",
+    "STL_NEEDS_REVIEW/T11.stl": "6d4750a947059b5c50f530c960c659a502e5f5f1e79d6381ff1b14a7311c59c8",
+    "STL_NEEDS_REVIEW/T12.stl": "bd3c90a79fc7aebd69f6fc98f842f99db980291d9dcb9458ef8f98b1869cc336",
+    "STL_NEEDS_REVIEW/T13.stl": "96da8d1a02933913e03aaec9e12ba0e6e76257056adce615b13e852016ec1bb3",
+    "STL_NEEDS_REVIEW/T14.stl": "46da1402f2aa1e0a92e935855a06aa9b69c17d12253baef2c498e2ac1a28cba5",
+    "STL_NEEDS_REVIEW/T15-a.stl": "1f8cbc0b274f1597178944f559104070e3744fb9d35f11716b9c9a99339503c2",
+    "STL_NEEDS_REVIEW/T15-b.stl": "afc37e07ecbdeee8417fc7e13bbc68fa9b40bd64ed0288d3a8bd1be11301e5f8",
+    "STL_READY/J90-pin.stl": "b3f2311e1f3900f9a02dfc78c89d5928d829b2b91f50b9b3ffef2ca1676ccdce",
+    "STL_READY/J91-socket.stl": "3b929a43027a9b8c00c56851c43dfa6b34aadf599e8059d60ff673b08affe65e"
+  },
+  "materials_match_positioned_parts": true,
+  "sampled_assembly_outline": {
+    "scope": "C STEP 2.13 vs C STEP 2.14, frame 1",
+    "grid_side": 161,
+    "span_BU": 8,
+    "views": {
+      "0/0": {
+        "changed_outline_witnesses": [],
+        "exterior_background_changed_pixels": 0,
+        "occupied_pixels_lost": 2,
+        "occupied_pixels_added": 0,
+        "axis_extents_match": true
+      },
+      "20/0": {
+        "changed_outline_witnesses": [],
+        "exterior_background_changed_pixels": 0,
+        "occupied_pixels_lost": 0,
+        "occupied_pixels_added": 0,
+        "axis_extents_match": true
+      },
+      "-20/0": {
+        "changed_outline_witnesses": [],
+        "exterior_background_changed_pixels": 0,
+        "occupied_pixels_lost": 2,
+        "occupied_pixels_added": 1,
+        "axis_extents_match": true
+      },
+      "45/0": {
+        "changed_outline_witnesses": [],
+        "exterior_background_changed_pixels": 0,
+        "occupied_pixels_lost": 0,
+        "occupied_pixels_added": 0,
+        "axis_extents_match": true
+      },
+      "-45/0": {
+        "changed_outline_witnesses": [],
+        "exterior_background_changed_pixels": 0,
+        "occupied_pixels_lost": 0,
+        "occupied_pixels_added": 0,
+        "axis_extents_match": true
+      },
+      "90/0": {
+        "changed_outline_witnesses": [],
+        "exterior_background_changed_pixels": 0,
+        "occupied_pixels_lost": 0,
+        "occupied_pixels_added": 0,
+        "axis_extents_match": true
+      },
+      "-90/0": {
+        "changed_outline_witnesses": [],
+        "exterior_background_changed_pixels": 0,
+        "occupied_pixels_lost": 0,
+        "occupied_pixels_added": 0,
+        "axis_extents_match": true
+      },
+      "135/0": {
+        "changed_outline_witnesses": [],
+        "exterior_background_changed_pixels": 0,
+        "occupied_pixels_lost": 0,
+        "occupied_pixels_added": 0,
+        "axis_extents_match": true
+      },
+      "-135/0": {
+        "changed_outline_witnesses": [],
+        "exterior_background_changed_pixels": 0,
+        "occupied_pixels_lost": 0,
+        "occupied_pixels_added": 0,
+        "axis_extents_match": true
+      },
+      "180/0": {
+        "changed_outline_witnesses": [],
+        "exterior_background_changed_pixels": 0,
+        "occupied_pixels_lost": 2,
+        "occupied_pixels_added": 0,
+        "axis_extents_match": true
+      },
+      "0/35": {
+        "changed_outline_witnesses": [],
+        "exterior_background_changed_pixels": 0,
+        "occupied_pixels_lost": 0,
+        "occupied_pixels_added": 0,
+        "axis_extents_match": true
+      },
+      "0/-35": {
+        "changed_outline_witnesses": [],
+        "exterior_background_changed_pixels": 0,
+        "occupied_pixels_lost": 0,
+        "occupied_pixels_added": 0,
+        "axis_extents_match": true
+      },
+      "0/-55": {
+        "changed_outline_witnesses": [
+          {
+            "sample": [
+              109,
+              78
+            ],
+            "baseline_first_part": "M02-b"
+          }
+        ],
+        "exterior_background_changed_pixels": 1,
+        "occupied_pixels_lost": 3,
+        "occupied_pixels_added": 0,
+        "axis_extents_match": true
+      },
+      "-25/-45": {
+        "changed_outline_witnesses": [],
+        "exterior_background_changed_pixels": 0,
+        "occupied_pixels_lost": 0,
+        "occupied_pixels_added": 0,
+        "axis_extents_match": true
+      },
+      "25/-45": {
+        "changed_outline_witnesses": [],
+        "exterior_background_changed_pixels": 0,
+        "occupied_pixels_lost": 0,
+        "occupied_pixels_added": 0,
+        "axis_extents_match": true
+      }
+    }
+  }
+}

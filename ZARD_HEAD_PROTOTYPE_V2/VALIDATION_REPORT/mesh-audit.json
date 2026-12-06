@@ -1,0 +1,1860 @@
+{
+  "base_file_sha256": "9e147486dd0c8427e338fd2be8b49aa9e54ccb1cfb5216aa3f2f95ef7e00aef7",
+  "mm_per_BU": 105.94873693205068,
+  "trial_minimum_mm": 1.2,
+  "comparisons": {
+    "dome": {
+      "baseline_cm3": 2375.4888137205317,
+      "uniform_60_unsplit_cm3": 1497.1521403605316,
+      "ribbed_60_90_unsplit_cm3": 1702.973109026201,
+      "ribbed_gapped_cm3": 1696.9588362345428,
+      "total_gap_mm": 0.4
+    },
+    "tail": {
+      "baseline_reworked_only_cm3": 2630.781666518233,
+      "uniform_reworked_only_cm3": 418.49022360227093,
+      "ribbed_reworked_only_cm3": 482.0850368540523,
+      "minimum_inner_radial_sample_mm": {
+        "T01": 31.057626255240443,
+        "T03": 25.720128933898707,
+        "T05": 20.462222493671277,
+        "T07": 15.254841788990442,
+        "T09": 10.16303413506123,
+        "T11": 5.317828882037124,
+        "T13": 2.2993404093588783,
+        "T14": 0.7508856992356068,
+        "T15-a": 1.4390274629474131,
+        "T15-b": 15.172335464746324
+      }
+    },
+    "chin": {
+      "nominal_min_mm": 0.24,
+      "nominal_max_mm": 3.562039540380052,
+      "relief_half_width_BU": 0.58
+    }
+  },
+  "parts": [
+    {
+      "id": "D01-LB",
+      "source": "FittedDome02",
+      "revision": "inner wall lightened; retained ribs and 0.40 mm nominal split gap",
+      "before_cm3": 548.9415677411034,
+      "after_cm3": 393.16490283994193,
+      "dimension_mm": [
+        151.23663330078125,
+        144.13409423828125,
+        213.25588989257812
+      ],
+      "assembly_origin_mm": [
+        -151.43663024902344,
+        101.9107894897461,
+        -68.1338882446289
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 393164.9028399419,
+        "thickness_samples": 7744,
+        "thickness_expected_samples": 7744,
+        "sample_min_mm": 0.0038480108119547368
+      },
+      "overlap": {
+        "T01": "101 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/D01-LB.stl"
+    },
+    {
+      "id": "D01-LF",
+      "source": "FittedDome02",
+      "revision": "inner wall lightened; retained ribs and 0.40 mm nominal split gap",
+      "before_cm3": 638.7907716007629,
+      "after_cm3": 455.3316377084131,
+      "dimension_mm": [
+        151.25338745117188,
+        155.4471435546875,
+        214.519287109375
+      ],
+      "assembly_origin_mm": [
+        -151.45338439941406,
+        -53.93635177612305,
+        -69.3969497680664
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 455331.6377084131,
+        "thickness_samples": 7752,
+        "thickness_expected_samples": 7752,
+        "sample_min_mm": 0.0030985691333189607
+      },
+      "overlap": {
+        "F01": "20 triangle pairs",
+        "J81": "4 triangle pairs",
+        "J82": "30 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/D01-LF.stl"
+    },
+    {
+      "id": "D01-RB",
+      "source": "FittedDome02",
+      "revision": "inner wall lightened; retained ribs and 0.40 mm nominal split gap",
+      "before_cm3": 549.592232978483,
+      "after_cm3": 393.810428897378,
+      "dimension_mm": [
+        151.23663330078125,
+        144.13409423828125,
+        213.25588989257812
+      ],
+      "assembly_origin_mm": [
+        0.19999997317790985,
+        101.9107894897461,
+        -68.1338882446289
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 393810.42889737803,
+        "thickness_samples": 7744,
+        "thickness_expected_samples": 7744,
+        "sample_min_mm": 0.004217502566054463
+      },
+      "overlap": {
+        "T01": "99 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/D01-RB.stl"
+    },
+    {
+      "id": "D01-RF",
+      "source": "FittedDome02",
+      "revision": "inner wall lightened; retained ribs and 0.40 mm nominal split gap",
+      "before_cm3": 638.1642414001823,
+      "after_cm3": 454.652117425207,
+      "dimension_mm": [
+        151.25338745117188,
+        155.4471435546875,
+        214.519287109375
+      ],
+      "assembly_origin_mm": [
+        0.19999997317790985,
+        -53.93635177612305,
+        -69.3969497680664
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 454652.117425207,
+        "thickness_samples": 7752,
+        "thickness_expected_samples": 7752,
+        "sample_min_mm": 0.0038441970460116864
+      },
+      "overlap": {
+        "F01": "20 triangle pairs",
+        "J81": "4 triangle pairs",
+        "J82": "30 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/D01-RF.stl"
+    },
+    {
+      "id": "E01",
+      "source": "EyeR_OuterRing",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 9.19827474055731,
+      "after_cm3": 9.198358718211319,
+      "dimension_mm": [
+        102.19095611572266,
+        103.06317901611328,
+        138.53170776367188
+      ],
+      "assembly_origin_mm": [
+        87.73548126220703,
+        -43.86320877075195,
+        -71.77679443359375
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 9198.358718211319,
+        "thickness_samples": 14880,
+        "thickness_expected_samples": 14880,
+        "sample_min_mm": 3.176272298812866
+      },
+      "overlap": {},
+      "reasons": [],
+      "status": "READY_TRIAL",
+      "scope": "standalone replacement ring trial within verified static C pocket; no retention approval",
+      "file": "STL_READY/E01.stl"
+    },
+    {
+      "id": "E02",
+      "source": "EyeR_AnnularSupport",
+      "revision": "clearance pocket behind removable outer ring",
+      "before_cm3": 11.188861178800392,
+      "after_cm3": 9.992857889140803,
+      "dimension_mm": [
+        104.984375,
+        105.88628387451172,
+        142.90234375
+      ],
+      "assembly_origin_mm": [
+        84.34269714355469,
+        -43.28441619873047,
+        -74.45561218261719
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 2,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 9992.857889140803,
+        "thickness_samples": 24004,
+        "thickness_expected_samples": 24112,
+        "sample_min_mm": 0.00220399215281941
+      },
+      "overlap": {
+        "F01": "25 triangle pairs",
+        "F02-a": "1161 triangle pairs"
+      },
+      "reasons": [
+        "intersections_nonadjacent",
+        "below_trial_thickness",
+        "thickness_rays_missing_exit",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/E02.stl"
+    },
+    {
+      "id": "E03",
+      "source": "EyeL_OuterRing",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 9.19814958922058,
+      "after_cm3": 9.198033526826338,
+      "dimension_mm": [
+        102.19095611572266,
+        103.06317901611328,
+        138.53170776367188
+      ],
+      "assembly_origin_mm": [
+        -189.9264373779297,
+        -43.86320877075195,
+        -71.77679443359375
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 9198.033526826337,
+        "thickness_samples": 14880,
+        "thickness_expected_samples": 14880,
+        "sample_min_mm": 3.1762715835571287
+      },
+      "overlap": {},
+      "reasons": [],
+      "status": "READY_TRIAL",
+      "scope": "standalone replacement ring trial within verified static C pocket; no retention approval",
+      "file": "STL_READY/E03.stl"
+    },
+    {
+      "id": "E04",
+      "source": "EyeL_AnnularSupport",
+      "revision": "clearance pocket behind removable outer ring",
+      "before_cm3": 11.189024597051588,
+      "after_cm3": 9.992914664506795,
+      "dimension_mm": [
+        104.984375,
+        105.88628387451172,
+        142.90234375
+      ],
+      "assembly_origin_mm": [
+        -189.3270721435547,
+        -43.28441619873047,
+        -74.45561218261719
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 2,
+        "intersections_nonadjacent": 27,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 9992.914664506796,
+        "thickness_samples": 23875,
+        "thickness_expected_samples": 24144,
+        "sample_min_mm": 0.0020119499554784852
+      },
+      "overlap": {
+        "F01": "26 triangle pairs",
+        "F03-a": "1194 triangle pairs"
+      },
+      "reasons": [
+        "degenerate_faces",
+        "intersections_nonadjacent",
+        "below_trial_thickness",
+        "thickness_rays_missing_exit",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/E04.stl"
+    },
+    {
+      "id": "F01",
+      "source": "CentralArmor",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 130.54951477274156,
+      "after_cm3": 130.54961622111003,
+      "dimension_mm": [
+        283.2579345703125,
+        199.41078186035156,
+        273.0725402832031
+      ],
+      "assembly_origin_mm": [
+        -141.62896728515625,
+        -147.4806671142578,
+        -124.32051849365234
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 130549.61622111003,
+        "thickness_samples": 144,
+        "thickness_expected_samples": 144,
+        "sample_min_mm": 1.0587361116409302
+      },
+      "overlap": {
+        "F02-a": "21 triangle pairs",
+        "F03-a": "22 triangle pairs",
+        "E02": "25 triangle pairs",
+        "E04": "26 triangle pairs",
+        "D01-LF": "20 triangle pairs",
+        "D01-RF": "20 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/F01.stl"
+    },
+    {
+      "id": "F02-a",
+      "source": "RightWedgeArmor",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 97.04303523000083,
+      "after_cm3": 97.0431521987915,
+      "dimension_mm": [
+        211.74639892578125,
+        217.84742736816406,
+        258.7917785644531
+      ],
+      "assembly_origin_mm": [
+        -1.6561806201934814,
+        -147.4806671142578,
+        -123.6537857055664
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 97043.1521987915,
+        "thickness_samples": 144,
+        "thickness_expected_samples": 144,
+        "sample_min_mm": 0.30240186643600464
+      },
+      "overlap": {
+        "F01": "21 triangle pairs",
+        "F02-b": "1 triangle pairs",
+        "F03-a": "10 triangle pairs",
+        "E02": "1161 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/F02-a.stl"
+    },
+    {
+      "id": "F02-b",
+      "source": "RightWedgeArmor",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 76.5758754526774,
+      "after_cm3": 76.5758754526774,
+      "dimension_mm": [
+        80.24375915527344,
+        217.84744262695312,
+        220.65480041503906
+      ],
+      "assembly_origin_mm": [
+        141.07156372070312,
+        70.36676025390625,
+        -97.30426025390625
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 76575.8754526774,
+        "thickness_samples": 112,
+        "thickness_expected_samples": 112,
+        "sample_min_mm": 0.16545670819282532
+      },
+      "overlap": {
+        "F02-a": "1 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/F02-b.stl"
+    },
+    {
+      "id": "F03-a",
+      "source": "LeftWedgeArmor",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 96.89127470040322,
+      "after_cm3": 96.89119912375354,
+      "dimension_mm": [
+        211.74639892578125,
+        217.84744262695312,
+        258.7917785644531
+      ],
+      "assembly_origin_mm": [
+        -210.09022521972656,
+        -147.4806671142578,
+        -123.6537857055664
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 1,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 96891.19912375354,
+        "thickness_samples": 172,
+        "thickness_expected_samples": 176,
+        "sample_min_mm": 0.1341801096200943
+      },
+      "overlap": {
+        "F01": "22 triangle pairs",
+        "F02-a": "10 triangle pairs",
+        "F03-b": "5 triangle pairs",
+        "E04": "1194 triangle pairs"
+      },
+      "reasons": [
+        "intersections_nonadjacent",
+        "below_trial_thickness",
+        "thickness_rays_missing_exit",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/F03-a.stl"
+    },
+    {
+      "id": "F03-b",
+      "source": "LeftWedgeArmor",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 77.73669131215412,
+      "after_cm3": 77.73665677556457,
+      "dimension_mm": [
+        80.31826782226562,
+        217.84744262695312,
+        220.61611938476562
+      ],
+      "assembly_origin_mm": [
+        -221.31532287597656,
+        70.36676025390625,
+        -97.26557159423828
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 77736.65677556457,
+        "thickness_samples": 140,
+        "thickness_expected_samples": 144,
+        "sample_min_mm": 0.3306184072494507
+      },
+      "overlap": {
+        "F03-a": "5 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "thickness_rays_missing_exit",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/F03-b.stl"
+    },
+    {
+      "id": "J01",
+      "source": "HeadRetentionRing02",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 42.050696549097694,
+      "after_cm3": 42.05070135943095,
+      "dimension_mm": [
+        220.95591735839844,
+        263.64056396484375,
+        22.884929656982422
+      ],
+      "assembly_origin_mm": [
+        -110.47795867919922,
+        -30.1095027923584,
+        26.699085235595703
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 42050.701359430954,
+        "thickness_samples": 2048,
+        "thickness_expected_samples": 2048,
+        "sample_min_mm": 1.2172917385101318
+      },
+      "overlap": {},
+      "reasons": [],
+      "status": "READY_TRIAL",
+      "scope": "standalone sizing prototype, no installed fasteners",
+      "file": "STL_READY/J01.stl"
+    },
+    {
+      "id": "J81",
+      "source": "Hidden seam bridge 1",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 2.8960596971909203,
+      "after_cm3": 2.8960598152006662,
+      "dimension_mm": [
+        44.0,
+        4.0,
+        18.0
+      ],
+      "assembly_origin_mm": [
+        -22.0,
+        -57.013092041015625,
+        -3.7025632858276367
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2896.0598152006664,
+        "thickness_samples": 1104,
+        "thickness_expected_samples": 1104,
+        "sample_min_mm": 3.9999994297027586
+      },
+      "overlap": {
+        "D01-LF": "4 triangle pairs",
+        "D01-RF": "4 triangle pairs"
+      },
+      "reasons": [
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/J81.stl"
+    },
+    {
+      "id": "J82",
+      "source": "Hidden seam bridge 2",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 2.8960600998004273,
+      "after_cm3": 2.896060017473996,
+      "dimension_mm": [
+        44.0,
+        4.0,
+        18.000001907348633
+      ],
+      "assembly_origin_mm": [
+        -22.0,
+        -48.55986022949219,
+        28.082056045532227
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2896.0600174739957,
+        "thickness_samples": 1104,
+        "thickness_expected_samples": 1104,
+        "sample_min_mm": 3.9999994297027586
+      },
+      "overlap": {
+        "D01-LF": "30 triangle pairs",
+        "D01-RF": "30 triangle pairs"
+      },
+      "reasons": [
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/J82.stl"
+    },
+    {
+      "id": "M01-a",
+      "source": "MouthFrame02",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 2.3364543558756514,
+      "after_cm3": 2.3364560852050786,
+      "dimension_mm": [
+        200.87881469726562,
+        204.53619384765625,
+        128.5906982421875
+      ],
+      "assembly_origin_mm": [
+        -200.87881469726562,
+        -147.4806671142578,
+        -230.1206817626953
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2336.4560852050786,
+        "thickness_samples": 80,
+        "thickness_expected_samples": 80,
+        "sample_min_mm": 0.4282094795703888
+      },
+      "overlap": {
+        "M01-b": "containment witness",
+        "M02-a": "6 triangle pairs",
+        "WEAVE": "27 overlapping surface-triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/M01-a.stl"
+    },
+    {
+      "id": "M01-b",
+      "source": "MouthFrame02",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 2.3363778279622394,
+      "after_cm3": 2.3363844487269723,
+      "dimension_mm": [
+        200.87881469726562,
+        204.53619384765625,
+        128.5906982421875
+      ],
+      "assembly_origin_mm": [
+        0.0,
+        -147.4806671142578,
+        -230.1206817626953
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2336.384448726972,
+        "thickness_samples": 80,
+        "thickness_expected_samples": 80,
+        "sample_min_mm": 0.4282082874774933
+      },
+      "overlap": {
+        "M01-a": "containment witness",
+        "M02-b": "4 triangle pairs",
+        "WEAVE": "29 overlapping surface-triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/M01-b.stl"
+    },
+    {
+      "id": "M02-a",
+      "source": "ChinArmor04",
+      "revision": "localized lower relief, thick lateral lands, and 0.40 mm total seam gap",
+      "before_cm3": 68.77208731740535,
+      "after_cm3": 51.815439212824685,
+      "dimension_mm": [
+        200.67881774902344,
+        275.01580810546875,
+        174.11126708984375
+      ],
+      "assembly_origin_mm": [
+        -200.87881469726562,
+        -91.64579010009766,
+        -260.9064636230469
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 51815.43921282468,
+        "thickness_samples": 784,
+        "thickness_expected_samples": 784,
+        "sample_min_mm": 0.015050069101154804
+      },
+      "overlap": {
+        "M01-a": "6 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/M02-a.stl"
+    },
+    {
+      "id": "M02-b",
+      "source": "ChinArmor04",
+      "revision": "localized lower relief, thick lateral lands, and 0.40 mm total seam gap",
+      "before_cm3": 68.86616298390081,
+      "after_cm3": 51.846321119812316,
+      "dimension_mm": [
+        200.67881774902344,
+        275.01580810546875,
+        174.11126708984375
+      ],
+      "assembly_origin_mm": [
+        0.20000000298023224,
+        -91.64579010009766,
+        -260.9064636230469
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 51846.32111981232,
+        "thickness_samples": 784,
+        "thickness_expected_samples": 784,
+        "sample_min_mm": 0.015046878390014172
+      },
+      "overlap": {
+        "M01-b": "4 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/M02-b.stl"
+    },
+    {
+      "id": "S01",
+      "source": "PanelR01",
+      "revision": "root trimmed at the hidden seat plane with 0.34 mm nominal gap",
+      "before_cm3": 13.395180603027343,
+      "after_cm3": 12.677333880583447,
+      "dimension_mm": [
+        55.88417053222656,
+        65.74254608154297,
+        86.32107543945312
+      ],
+      "assembly_origin_mm": [
+        144.97784423828125,
+        56.018211364746094,
+        89.602294921875
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 12677.333880583446,
+        "thickness_samples": 48,
+        "thickness_expected_samples": 48,
+        "sample_min_mm": 2.3953081626892088
+      },
+      "overlap": {},
+      "reasons": [],
+      "status": "READY_TRIAL",
+      "scope": "standalone replacement spike trial; seat approach sampled, no installed attachment",
+      "file": "STL_READY/S01.stl"
+    },
+    {
+      "id": "S02",
+      "source": "PanelL01",
+      "revision": "root trimmed at the hidden seat plane with 0.34 mm nominal gap",
+      "before_cm3": 13.395181605021158,
+      "after_cm3": 12.677330039978028,
+      "dimension_mm": [
+        55.88417053222656,
+        65.74254608154297,
+        86.32107543945312
+      ],
+      "assembly_origin_mm": [
+        -200.8620147705078,
+        56.018211364746094,
+        89.602294921875
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 12677.330039978027,
+        "thickness_samples": 48,
+        "thickness_expected_samples": 48,
+        "sample_min_mm": 2.3953174610137937
+      },
+      "overlap": {},
+      "reasons": [],
+      "status": "READY_TRIAL",
+      "scope": "standalone replacement spike trial; seat approach sampled, no installed attachment",
+      "file": "STL_READY/S02.stl"
+    },
+    {
+      "id": "S03",
+      "source": "PanelR02",
+      "revision": "root trimmed at the hidden seat plane with 0.34 mm nominal gap",
+      "before_cm3": 13.395159769694011,
+      "after_cm3": 12.677338692386945,
+      "dimension_mm": [
+        55.88417053222656,
+        65.74253845214844,
+        86.32107543945312
+      ],
+      "assembly_origin_mm": [
+        151.64613342285156,
+        128.33180236816406,
+        47.56184768676758
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 12677.338692386946,
+        "thickness_samples": 48,
+        "thickness_expected_samples": 48,
+        "sample_min_mm": 2.395334865570068
+      },
+      "overlap": {},
+      "reasons": [],
+      "status": "READY_TRIAL",
+      "scope": "standalone replacement spike trial; seat approach sampled, no installed attachment",
+      "file": "STL_READY/S03.stl"
+    },
+    {
+      "id": "S04",
+      "source": "PanelL02",
+      "revision": "root trimmed at the hidden seat plane with 0.34 mm nominal gap",
+      "before_cm3": 13.395159083048503,
+      "after_cm3": 12.677336364746093,
+      "dimension_mm": [
+        55.88417053222656,
+        65.74253845214844,
+        86.32107543945312
+      ],
+      "assembly_origin_mm": [
+        -207.53030395507812,
+        128.33180236816406,
+        47.56184768676758
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 12677.336364746094,
+        "thickness_samples": 48,
+        "thickness_expected_samples": 48,
+        "sample_min_mm": 2.395339157104492
+      },
+      "overlap": {},
+      "reasons": [],
+      "status": "READY_TRIAL",
+      "scope": "standalone replacement spike trial; seat approach sampled, no installed attachment",
+      "file": "STL_READY/S04.stl"
+    },
+    {
+      "id": "S05",
+      "source": "PanelR03",
+      "revision": "root trimmed at the hidden seat plane with 0.34 mm nominal gap",
+      "before_cm3": 13.395159678141276,
+      "after_cm3": 12.677317164301872,
+      "dimension_mm": [
+        55.88414001464844,
+        65.74250793457031,
+        86.32107543945312
+      ],
+      "assembly_origin_mm": [
+        158.3144073486328,
+        200.6454315185547,
+        5.521398544311523
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 12677.317164301872,
+        "thickness_samples": 48,
+        "thickness_expected_samples": 48,
+        "sample_min_mm": 2.395325328826904
+      },
+      "overlap": {},
+      "reasons": [],
+      "status": "READY_TRIAL",
+      "scope": "standalone replacement spike trial; seat approach sampled, no installed attachment",
+      "file": "STL_READY/S05.stl"
+    },
+    {
+      "id": "S06",
+      "source": "PanelL03",
+      "revision": "root trimmed at the hidden seat plane with 0.34 mm nominal gap",
+      "before_cm3": 13.395163091023761,
+      "after_cm3": 12.6773139444987,
+      "dimension_mm": [
+        55.88414001464844,
+        65.74250793457031,
+        86.32107543945312
+      ],
+      "assembly_origin_mm": [
+        -214.19854736328125,
+        200.6454315185547,
+        5.521398544311523
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 12677.3139444987,
+        "thickness_samples": 48,
+        "thickness_expected_samples": 48,
+        "sample_min_mm": 2.3953329582214353
+      },
+      "overlap": {},
+      "reasons": [],
+      "status": "READY_TRIAL",
+      "scope": "standalone replacement spike trial; seat approach sampled, no installed attachment",
+      "file": "STL_READY/S06.stl"
+    },
+    {
+      "id": "T01",
+      "source": "Tail02_Segment01",
+      "revision": "open-through bore; retained outer side triangles; thicker ends and side lands",
+      "before_cm3": 732.9972412331899,
+      "after_cm3": 93.46311296173837,
+      "dimension_mm": [
+        105.86712646484375,
+        152.8471221923828,
+        108.28873443603516
+      ],
+      "assembly_origin_mm": [
+        -52.933563232421875,
+        172.9806365966797,
+        25.439794540405273
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 93463.11296173837,
+        "thickness_samples": 1792,
+        "thickness_expected_samples": 1792,
+        "sample_min_mm": 0.3875108618736267
+      },
+      "overlap": {
+        "D01-LB": "101 triangle pairs",
+        "D01-RB": "99 triangle pairs",
+        "T02": "4 triangle pairs",
+        "T15-b": "80 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/T01.stl"
+    },
+    {
+      "id": "T02",
+      "source": "Tail02_Fin01",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 4.748499456405639,
+      "after_cm3": 4.748499456405639,
+      "dimension_mm": [
+        8.136863708496094,
+        31.183074951171875,
+        33.15973663330078
+      ],
+      "assembly_origin_mm": [
+        -4.068431854248047,
+        259.55828857421875,
+        117.2226791381836
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 4748.49945640564,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.726829196929931
+      },
+      "overlap": {
+        "T01": "4 triangle pairs"
+      },
+      "reasons": [
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/T02.stl"
+    },
+    {
+      "id": "T03",
+      "source": "Tail02_Segment02",
+      "revision": "open-through bore; retained outer side triangles; thicker ends and side lands",
+      "before_cm3": 477.3699069452077,
+      "after_cm3": 69.13762936077,
+      "dimension_mm": [
+        90.87611389160156,
+        101.70779418945312,
+        115.26850128173828
+      ],
+      "assembly_origin_mm": [
+        -45.43805694580078,
+        282.02252197265625,
+        -39.93934631347656
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 69137.62936077,
+        "thickness_samples": 1792,
+        "thickness_expected_samples": 1792,
+        "sample_min_mm": 0.5354876775741577
+      },
+      "overlap": {
+        "T04": "12 triangle pairs",
+        "T15-b": "124 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/T03.stl"
+    },
+    {
+      "id": "T04",
+      "source": "Tail02_Fin02",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 3.7792356467098,
+      "after_cm3": 3.7792356467098,
+      "dimension_mm": [
+        8.136863708496094,
+        33.697479248046875,
+        23.8983154296875
+      ],
+      "assembly_origin_mm": [
+        -4.068431854248047,
+        364.2926940917969,
+        14.831687927246094
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 3779.2356467097998,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.603724624633789
+      },
+      "overlap": {
+        "T03": "12 triangle pairs"
+      },
+      "reasons": [
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/T04.stl"
+    },
+    {
+      "id": "T05",
+      "source": "Tail02_Segment03",
+      "revision": "open-through bore; retained outer side triangles; thicker ends and side lands",
+      "before_cm3": 317.6557954403699,
+      "after_cm3": 54.54500536831016,
+      "dimension_mm": [
+        76.4650650024414,
+        72.02090454101562,
+        95.37049865722656
+      ],
+      "assembly_origin_mm": [
+        -38.2325325012207,
+        319.0975036621094,
+        -129.61599731445312
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 54545.00536831016,
+        "thickness_samples": 1792,
+        "thickness_expected_samples": 1792,
+        "sample_min_mm": 0.6463303823471069
+      },
+      "overlap": {
+        "T06": "21 triangle pairs",
+        "T15-b": "124 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/T05.stl"
+    },
+    {
+      "id": "T06",
+      "source": "Tail02_Fin03",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 2.899804792046547,
+      "after_cm3": 2.899804792046547,
+      "dimension_mm": [
+        8.136863708496094,
+        25.926788330078125,
+        23.58342742919922
+      ],
+      "assembly_origin_mm": [
+        -4.068431854248047,
+        387.5477600097656,
+        -95.43922424316406
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2899.804792046547,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.500621940612793
+      },
+      "overlap": {
+        "T05": "21 triangle pairs"
+      },
+      "reasons": [
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/T06.stl"
+    },
+    {
+      "id": "T07",
+      "source": "Tail02_Segment04",
+      "revision": "open-through bore; retained outer side triangles; thicker ends and side lands",
+      "before_cm3": 194.94852428640635,
+      "after_cm3": 41.00509825746687,
+      "dimension_mm": [
+        62.24728012084961,
+        60.9017333984375,
+        87.83122253417969
+      ],
+      "assembly_origin_mm": [
+        -31.123640060424805,
+        325.0527648925781,
+        -222.84274291992188
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 41005.09825746687,
+        "thickness_samples": 1792,
+        "thickness_expected_samples": 1792,
+        "sample_min_mm": 0.7694624919891357
+      },
+      "overlap": {
+        "T08": "19 triangle pairs",
+        "T15-a": "124 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/T07.stl"
+    },
+    {
+      "id": "T08",
+      "source": "Tail02_Fin04",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 2.0969279815355937,
+      "after_cm3": 2.0969279815355937,
+      "dimension_mm": [
+        8.136863708496094,
+        20.660797119140625,
+        21.2423095703125
+      ],
+      "assembly_origin_mm": [
+        -4.068431854248047,
+        376.748779296875,
+        -193.1804656982422
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2096.9279815355935,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.015120651245117
+      },
+      "overlap": {
+        "T07": "19 triangle pairs"
+      },
+      "reasons": [
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/T08.stl"
+    },
+    {
+      "id": "T09",
+      "source": "Tail02_Segment05",
+      "revision": "open-through bore; retained outer side triangles; thicker ends and side lands",
+      "before_cm3": 104.27572292739636,
+      "after_cm3": 28.147484722512186,
+      "dimension_mm": [
+        48.20198440551758,
+        55.09173583984375,
+        82.36741638183594
+      ],
+      "assembly_origin_mm": [
+        -24.10099220275879,
+        311.2518005371094,
+        -304.8876647949219
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 28147.484722512185,
+        "thickness_samples": 1792,
+        "thickness_expected_samples": 1792,
+        "sample_min_mm": 0.9305638332366943
+      },
+      "overlap": {
+        "T10": "21 triangle pairs",
+        "T15-a": "252 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/T09.stl"
+    },
+    {
+      "id": "T10",
+      "source": "Tail02_Fin05",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 1.3810828668872517,
+      "after_cm3": 1.3810828668872517,
+      "dimension_mm": [
+        8.136863708496094,
+        15.88140869140625,
+        17.86065673828125
+      ],
+      "assembly_origin_mm": [
+        -4.068431854248047,
+        352.16253662109375,
+        -278.8510437011719
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1381.0828668872516,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 2.8897136707305906
+      },
+      "overlap": {
+        "T09": "21 triangle pairs"
+      },
+      "reasons": [
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/T10.stl"
+    },
+    {
+      "id": "T11",
+      "source": "Tail02_Segment06",
+      "revision": "open-through bore; retained outer side triangles; thicker ends and side lands",
+      "before_cm3": 44.557954810962045,
+      "after_cm3": 16.510180443208363,
+      "dimension_mm": [
+        34.54330825805664,
+        46.962127685546875,
+        70.25234985351562
+      ],
+      "assembly_origin_mm": [
+        -17.27165412902832,
+        290.82122802734375,
+        -373.3707275390625
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 16510.180443208363,
+        "thickness_samples": 1792,
+        "thickness_expected_samples": 1792,
+        "sample_min_mm": 0.9376385469436646
+      },
+      "overlap": {
+        "T12": "22 triangle pairs",
+        "T15-a": "400 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/T11.stl"
+    },
+    {
+      "id": "T12",
+      "source": "Tail02_Fin06",
+      "revision": "C geometry carried forward and rechecked",
+      "before_cm3": 0.7754121510585149,
+      "after_cm3": 0.7754121510585149,
+      "dimension_mm": [
+        8.136863708496094,
+        11.20867919921875,
+        14.3121337890625
+      ],
+      "assembly_origin_mm": [
+        -4.068431854248047,
+        320.95361328125,
+        -351.8163146972656
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 775.412151058515,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 1.8418046493530273
+      },
+      "overlap": {
+        "T11": "22 triangle pairs"
+      },
+      "reasons": [
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/T12.stl"
+    },
+    {
+      "id": "T13",
+      "source": "Tail02_Segment07",
+      "revision": "open-through bore; retained outer side triangles; thicker ends and side lands",
+      "before_cm3": 11.952142696569565,
+      "after_cm3": 6.556712461380242,
+      "dimension_mm": [
+        21.981624603271484,
+        34.071075439453125,
+        47.550506591796875
+      ],
+      "assembly_origin_mm": [
+        -10.990812301635742,
+        271.3052062988281,
+        -420.1343688964844
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 6556.712461380242,
+        "thickness_samples": 1792,
+        "thickness_expected_samples": 1792,
+        "sample_min_mm": 1.507859136581421
+      },
+      "overlap": {
+        "T15-a": "345 triangle pairs"
+      },
+      "reasons": [
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/T13.stl"
+    },
+    {
+      "id": "T14",
+      "source": "Tail02_Segment08",
+      "revision": "open-through bore; retained outer side triangles; thicker ends and side lands",
+      "before_cm3": 1.8193356658718949,
+      "after_cm3": 1.418550725906818,
+      "dimension_mm": [
+        11.888333320617676,
+        20.402496337890625,
+        26.9251708984375
+      ],
+      "assembly_origin_mm": [
+        -5.944166660308838,
+        256.43450927734375,
+        -448.4999694824219
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1418.550725906818,
+        "thickness_samples": 1792,
+        "thickness_expected_samples": 1792,
+        "sample_min_mm": 0.60413303565979
+      },
+      "overlap": {
+        "T15-a": "124 triangle pairs"
+      },
+      "reasons": [
+        "below_trial_thickness",
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/T14.stl"
+    },
+    {
+      "id": "T15-a",
+      "source": "Tail02_FlexibleCore",
+      "revision": "open-through bore; retained outer side triangles; thicker ends and side lands",
+      "before_cm3": 153.2488160899101,
+      "after_cm3": 51.073390871417935,
+      "dimension_mm": [
+        41.00503921508789,
+        109.43545532226562,
+        258.8120422363281
+      ],
+      "assembly_origin_mm": [
+        -20.502519607543945,
+        263.6179504394531,
+        -435.7960510253906
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 51073.390871417934,
+        "thickness_samples": 13056,
+        "thickness_expected_samples": 13056,
+        "sample_min_mm": 1.9975835342407227
+      },
+      "overlap": {
+        "T07": "124 triangle pairs",
+        "T09": "252 triangle pairs",
+        "T11": "400 triangle pairs",
+        "T13": "345 triangle pairs",
+        "T14": "124 triangle pairs",
+        "T15-b": "11 triangle pairs"
+      },
+      "reasons": [
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/T15-a.stl"
+    },
+    {
+      "id": "T15-b",
+      "source": "Tail02_FlexibleCore",
+      "revision": "open-through bore; retained outer side triangles; thicker ends and side lands",
+      "before_cm3": 591.9562264223491,
+      "after_cm3": 120.22800896582635,
+      "dimension_mm": [
+        68.6710205078125,
+        113.61834716796875,
+        277.3961181640625
+      ],
+      "assembly_origin_mm": [
+        -34.33551025390625,
+        268.1662902832031,
+        -182.00894165039062
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 120228.00896582635,
+        "thickness_samples": 13056,
+        "thickness_expected_samples": 13056,
+        "sample_min_mm": 2.5186084766387937
+      },
+      "overlap": {
+        "T01": "80 triangle pairs",
+        "T03": "124 triangle pairs",
+        "T05": "124 triangle pairs",
+        "T15-a": "11 triangle pairs"
+      },
+      "reasons": [
+        "assembly_overlap_or_contact_requires_review",
+        "mechanical_retention_or_fit_unresolved"
+      ],
+      "status": "REVIEW",
+      "scope": "assembly and fastening unresolved",
+      "file": "STL_NEEDS_REVIEW/T15-b.stl"
+    },
+    {
+      "id": "J90-pin",
+      "source": "STEP 2.13 coupon",
+      "revision": "unchanged coupon",
+      "before_cm3": 0.28193657692645985,
+      "after_cm3": 0.28193657692645985,
+      "dimension_mm": [
+        6.0,
+        6.0,
+        10.0
+      ],
+      "assembly_origin_mm": [
+        0,
+        0,
+        0
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 281.93657692645985,
+        "thickness_samples": 752,
+        "thickness_expected_samples": 752,
+        "sample_min_mm": 5.987152244567871
+      },
+      "overlap": {},
+      "reasons": [],
+      "status": "READY_TRIAL",
+      "scope": "isolated fit coupon",
+      "file": "STL_READY/J90-pin.stl"
+    },
+    {
+      "id": "J91-socket",
+      "source": "STEP 2.13 coupon",
+      "revision": "unchanged coupon",
+      "before_cm3": 1.3309912535697221,
+      "after_cm3": 1.3309912535697221,
+      "dimension_mm": [
+        16.0,
+        16.0,
+        8.0
+      ],
+      "assembly_origin_mm": [
+        0,
+        0,
+        0
+      ],
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1330.9912535697222,
+        "thickness_samples": 1536,
+        "thickness_expected_samples": 1536,
+        "sample_min_mm": 4.689934398651123
+      },
+      "overlap": {},
+      "reasons": [],
+      "status": "READY_TRIAL",
+      "scope": "isolated fit coupon",
+      "file": "STL_READY/J91-socket.stl"
+    }
+  ],
+  "eye_pockets": {
+    "E01": {
+      "support": "E02",
+      "nominal_cutter_growth_mm": 0.4
+    },
+    "E03": {
+      "support": "E04",
+      "nominal_cutter_growth_mm": 0.4
+    }
+  },
+  "spike_approach": {
+    "S01": {
+      "sample_count": 16,
+      "span_mm": 15,
+      "surface_hits_by_offset_mm": {}
+    },
+    "S02": {
+      "sample_count": 16,
+      "span_mm": 15,
+      "surface_hits_by_offset_mm": {}
+    },
+    "S03": {
+      "sample_count": 16,
+      "span_mm": 15,
+      "surface_hits_by_offset_mm": {}
+    },
+    "S04": {
+      "sample_count": 16,
+      "span_mm": 15,
+      "surface_hits_by_offset_mm": {}
+    },
+    "S05": {
+      "sample_count": 16,
+      "span_mm": 15,
+      "surface_hits_by_offset_mm": {}
+    },
+    "S06": {
+      "sample_count": 16,
+      "span_mm": 15,
+      "surface_hits_by_offset_mm": {}
+    }
+  },
+  "cuts": {
+    "chin": 0.4,
+    "dome": 0.4
+  },
+  "assembly_before_cm3": 5812.047047368204,
+  "assembly_after_cm3": 2944.1447475292694
+}

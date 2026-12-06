@@ -1,0 +1,91 @@
+{
+  "scope": "Fixed frame 1. Actual revised C solids, A2 motion, left/right IEM bodies and closer cable.",
+  "excluded": "Unmodeled fasteners, joint assembly path, cable flexibility, tolerances, clothes and material behavior.",
+  "results": {
+    "A2_control": {
+      "checked_poses": 202,
+      "certified_clear_spans": 201,
+      "unresolved_spans": [],
+      "ordered_contact_samples": [],
+      "minimum_sampled_body_clearance_lower_BU": 0.001774010696363959,
+      "minimum_sampled_cable_point_gap_BU": 0.03926621945926335
+    },
+    "revised_C_590": {
+      "checked_poses": 241,
+      "certified_clear_spans": 240,
+      "unresolved_spans": [],
+      "ordered_contact_samples": [],
+      "minimum_sampled_body_clearance_lower_BU": 0.0008253251959349228,
+      "minimum_sampled_cable_point_gap_BU": 0.03926621945926335
+    },
+    "revised_C_600": {
+      "checked_poses": 211,
+      "certified_clear_spans": 206,
+      "unresolved_spans": [
+        [
+          0.6166666666666667,
+          0.625,
+          "contact sample"
+        ],
+        [
+          0.625,
+          0.6333333333333333,
+          "contact sample"
+        ],
+        [
+          0.6333333333333333,
+          0.6416666666666667,
+          "contact sample"
+        ],
+        [
+          0.6416666666666667,
+          0.65,
+          "contact sample"
+        ]
+      ],
+      "ordered_contact_samples": [
+        {
+          "t": 0.625,
+          "hits": {
+            "nose": {
+              "M02-b ChinArmor04.002": [
+                0.24267885088920593,
+                0.05804288387298584,
+                -2.350844383239746
+              ]
+            }
+          },
+          "cable_margin_BU": 0.6994089503807702
+        },
+        {
+          "t": 0.6333333333333333,
+          "hits": {
+            "nose": {
+              "M02-b ChinArmor04.002": [
+                0.24637284874916077,
+                0.06139913201332092,
+                -2.349170684814453
+              ]
+            }
+          },
+          "cable_margin_BU": 0.6629091520828881
+        },
+        {
+          "t": 0.6416666666666667,
+          "hits": {
+            "nose": {
+              "M02-b ChinArmor04.002": [
+                0.24998104572296143,
+                0.06467749178409576,
+                -2.347536087036133
+              ]
+            }
+          },
+          "cable_margin_BU": 0.6266722698731103
+        }
+      ],
+      "minimum_sampled_body_clearance_lower_BU": 0.0,
+      "minimum_sampled_cable_point_gap_BU": 0.0256080237252393
+    }
+  }
+}
