@@ -1,0 +1,2057 @@
+{
+  "source_sha256": "69587aac754eb711758cb55583a049c2f8c3e8cb8fc00d2ed9b9855b0f0e898f",
+  "mm_per_BU": 105.94873693205068,
+  "dome_wall": {
+    "sample_min_mm": 2.05369339274581,
+    "sample_spacing_bound_mm": 0.65,
+    "lower_bound_mm": 1.4036933927458102,
+    "scope": "opposite inner/outer surfaces only; not thin wedges or contact edges on seams"
+  },
+  "dome_topology": {
+    "unsplit": {
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "intersections_nonadjacent": 0,
+      "duplicate_triangles": 0,
+      "components": 1,
+      "signed_mm3": 1702973.109026201,
+      "thickness_samples": 24576,
+      "thickness_expected_samples": 24576,
+      "sample_min_mm": 1.3119130392074585
+    },
+    "D01-LF": {
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "intersections_nonadjacent": 0,
+      "duplicate_triangles": 0,
+      "components": 1,
+      "signed_mm3": 455331.3289046467,
+      "thickness_samples": 7752,
+      "thickness_expected_samples": 7752,
+      "sample_min_mm": 0.003106182229705155
+    },
+    "D01-LB": {
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "intersections_nonadjacent": 0,
+      "duplicate_triangles": 0,
+      "components": 1,
+      "signed_mm3": 393164.78877335205,
+      "thickness_samples": 7744,
+      "thickness_expected_samples": 7744,
+      "sample_min_mm": 0.0038530992092564702
+    },
+    "D01-RF": {
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "intersections_nonadjacent": 0,
+      "duplicate_triangles": 0,
+      "components": 1,
+      "signed_mm3": 454652.20373442717,
+      "thickness_samples": 7752,
+      "thickness_expected_samples": 7752,
+      "sample_min_mm": 0.0038442021682858468
+    },
+    "D01-RB": {
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "intersections_nonadjacent": 0,
+      "duplicate_triangles": 0,
+      "components": 1,
+      "signed_mm3": 393810.51482211694,
+      "thickness_samples": 7744,
+      "thickness_expected_samples": 7744,
+      "sample_min_mm": 0.004198007656261325
+    },
+    "D15-L": {
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "intersections_nonadjacent": 0,
+      "duplicate_triangles": 0,
+      "components": 1,
+      "signed_mm3": 850681.4913932902,
+      "thickness_samples": 13904,
+      "thickness_expected_samples": 13904,
+      "sample_min_mm": 0.007344756413251162
+    },
+    "D15-R": {
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "intersections_nonadjacent": 0,
+      "duplicate_triangles": 0,
+      "components": 1,
+      "signed_mm3": 850646.0097707361,
+      "thickness_samples": 13904,
+      "thickness_expected_samples": 13904,
+      "sample_min_mm": 0.007343499593436718
+    }
+  },
+  "dome_configuration": {
+    "unsplit_mm": [
+      302.91059297176747,
+      299.99739701703567,
+      214.52219262143677
+    ],
+    "halves": {
+      "D15-L": [
+        151.2552965066732,
+        299.981224207716,
+        214.5199192081783
+      ],
+      "D15-R": [
+        151.2552965066732,
+        299.981224207716,
+        214.5199192081783
+      ]
+    },
+    "quarters": {
+      "D01-LF": [
+        151.2533893655508,
+        155.44713862127003,
+        214.51930033456898
+      ],
+      "D01-LB": [
+        151.236629257806,
+        144.13408483864532,
+        213.25588249132784
+      ],
+      "D01-RF": [
+        151.2533893655508,
+        155.44713862127003,
+        214.51930033456898
+      ],
+      "D01-RB": [
+        151.236629257806,
+        144.13408483864532,
+        213.25588249132784
+      ]
+    },
+    "gap_mm": 0.4
+  },
+  "face_split_candidates": {
+    "F02-a": {
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "intersections_nonadjacent": 0,
+      "duplicate_triangles": 0,
+      "components": 1,
+      "signed_mm3": 101913.4976348877,
+      "thickness_samples": 144,
+      "thickness_expected_samples": 144,
+      "sample_min_mm": 0.6189447898864746
+    },
+    "F02-b": {
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "intersections_nonadjacent": 0,
+      "duplicate_triangles": 0,
+      "components": 1,
+      "signed_mm3": 76176.84130350752,
+      "thickness_samples": 112,
+      "thickness_expected_samples": 112,
+      "sample_min_mm": 0.11585966092348099
+    },
+    "F03-a": {
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "intersections_nonadjacent": 0,
+      "duplicate_triangles": 0,
+      "components": 1,
+      "signed_mm3": 100078.71764783065,
+      "thickness_samples": 176,
+      "thickness_expected_samples": 176,
+      "sample_min_mm": 0.13795066964626312
+    },
+    "F03-b": {
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_edges": 0,
+      "degenerate_faces": 0,
+      "intersections_nonadjacent": 0,
+      "duplicate_triangles": 0,
+      "components": 1,
+      "signed_mm3": 76168.77161661783,
+      "thickness_samples": 144,
+      "thickness_expected_samples": 144,
+      "sample_min_mm": 0.01639348328858614
+    }
+  },
+  "face_back_relief_trials": [
+    {
+      "dome_component": "D01-LF",
+      "outer_max_mm": 4.7677481352243896e-05,
+      "topology": true
+    },
+    {
+      "dome_component": "D01-RF",
+      "outer_max_mm": 4.7677481352243896e-05,
+      "topology": true
+    }
+  ],
+  "hardware_concepts": {
+    "J15-X": {
+      "plate_mm": [
+        42,
+        18,
+        3
+      ],
+      "hardware_envelope_mm": [
+        8,
+        8,
+        6
+      ],
+      "nominal_positioning_span_mm": 24,
+      "hardware_axis": "local Z",
+      "mount": "removable bridge reference; no screw holes cut"
+    },
+    "J15-Y": {
+      "plate_mm": [
+        18,
+        42,
+        3
+      ],
+      "hardware_envelope_mm": [
+        8,
+        8,
+        6
+      ],
+      "nominal_positioning_span_mm": 24,
+      "hardware_axis": "local Z",
+      "mount": "removable bridge reference; no screw holes cut"
+    }
+  },
+  "integration_trials": {
+    "F15-all": {
+      "parts": [
+        "F01",
+        "F02-a",
+        "F02-b",
+        "F03-a",
+        "F03-b"
+      ],
+      "quality": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 2,
+        "intersections_nonadjacent": 4,
+        "duplicate_triangles": 0,
+        "components": 3,
+        "signed_mm3": 488189.6530595367,
+        "thickness_samples": 1776,
+        "thickness_expected_samples": 1784,
+        "sample_min_mm": 0.0027309155771508813
+      },
+      "dim_mm": [
+        442.6306312577343,
+        435.6948515683315,
+        273.03236026219156
+      ],
+      "volume_cm3": 488.1896530595367,
+      "status": "REVIEW"
+    },
+    "F15-eyes": {
+      "parts": [
+        "F01",
+        "F02-a",
+        "F03-a",
+        "E02",
+        "E04"
+      ],
+      "quality": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 64,
+        "intersections_nonadjacent": 1681,
+        "duplicate_triangles": 0,
+        "components": 22,
+        "signed_mm3": 355829.36356028647,
+        "thickness_samples": 62050,
+        "thickness_expected_samples": 62712,
+        "sample_min_mm": 0.00201398352378601
+      },
+      "dim_mm": [
+        420.00946205128537,
+        217.64742856778383,
+        273.03236026219156
+      ],
+      "volume_cm3": 355.8293635602865,
+      "status": "REVIEW"
+    },
+    "M15-integral": {
+      "parts": [
+        "M01-a",
+        "M01-b",
+        "M15-a",
+        "M15-b"
+      ],
+      "quality": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 66139.79489135742,
+        "thickness_samples": 248,
+        "thickness_expected_samples": 248,
+        "sample_min_mm": 0.0030318304412066937
+      },
+      "dim_mm": [
+        401.75764156683766,
+        330.85069035815616,
+        174.11126786029854
+      ],
+      "volume_cm3": 66.13979489135743,
+      "status": "REVIEW"
+    },
+    "J15-lf-integral": {
+      "parts": [
+        "D01-LF",
+        "J15-X"
+      ],
+      "quality": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 2,
+        "signed_mm3": 457599.00197360356,
+        "thickness_samples": 7800,
+        "thickness_expected_samples": 7800,
+        "sample_min_mm": 0.003106182229705155
+      },
+      "dim_mm": [
+        172.45338913531523,
+        198.5507319360263,
+        214.51930033456898
+      ],
+      "volume_cm3": 457.59900197360355,
+      "status": "REVIEW"
+    },
+    "T15-pair": {
+      "parts": [
+        "T01",
+        "T03"
+      ],
+      "quality": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 2,
+        "signed_mm3": 162600.72138217627,
+        "thickness_samples": 3584,
+        "thickness_expected_samples": 3584,
+        "sample_min_mm": 0.38751050424575806
+      },
+      "dim_mm": [
+        105.86712771110646,
+        210.7496780301667,
+        173.66787965196264
+      ],
+      "volume_cm3": 162.60072138217626,
+      "status": "REVIEW"
+    }
+  },
+  "chin_trials": {
+    "A-central-relief": {
+      "test_geo": "M15-test",
+      "settings": {
+        "nominal_min_mm": 1.2,
+        "nominal_max_mm": 3.564420253580267,
+        "relief_half_width_BU": 0.46
+      },
+      "quality": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 126462.01484044624,
+        "thickness_samples": 1344,
+        "thickness_expected_samples": 1344,
+        "sample_min_mm": 0.7131369371414185
+      }
+    },
+    "B-distributed": {
+      "test_geo": "M15-test",
+      "settings": {
+        "nominal_min_mm": 1.6,
+        "nominal_max_mm": 3.3061635922069197,
+        "relief_half_width_BU": 0.68
+      },
+      "quality": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 128715.38935906545,
+        "thickness_samples": 1344,
+        "thickness_expected_samples": 1344,
+        "sample_min_mm": 0.815287079334259
+      }
+    },
+    "C-separate-ribs": {
+      "skin_mm": 1.8,
+      "separate_ribs": [
+        "M15-rib-L",
+        "M15-rib-R"
+      ]
+    },
+    "D-detachable": {
+      "skin_mm": 2.4,
+      "installed": [
+        "M15-a",
+        "M15-b"
+      ],
+      "entry_state": "omitted; installation and lock still unverified"
+    }
+  },
+  "schemes": {
+    "A": {
+      "count": 42,
+      "largest_id": "F01",
+      "largest_xyz_mm": [
+        283.2579457577113,
+        199.41077364428153,
+        273.0725491565728
+      ],
+      "volume_cm3": 2944.1447475292694,
+      "reference_mass_kg": [
+        2.9441447475292692,
+        3.532973697035123
+      ],
+      "bridge_count": 2
+    },
+    "B": {
+      "count": 40,
+      "largest_id": "D15-L",
+      "largest_xyz_mm": [
+        151.2552965066732,
+        299.981224207716,
+        214.5199192081783
+      ],
+      "volume_cm3": 2976.909513847724,
+      "reference_mass_kg": [
+        2.976909513847724,
+        3.572291416617269
+      ],
+      "bridge_count": 2
+    },
+    "C": {
+      "count": 26,
+      "largest_id": "F01",
+      "largest_xyz_mm": [
+        283.2579457577113,
+        199.46799103547283,
+        273.03236026219156
+      ],
+      "volume_cm3": 2474.774849169545,
+      "reference_mass_kg": [
+        2.4747748491695454,
+        2.969729819003454
+      ],
+      "bridge_count": 2
+    }
+  },
+  "parts": [
+    {
+      "id": "D01-LB",
+      "source": "FittedDome02",
+      "dimension_mm": [
+        151.23663330078125,
+        144.13409423828125,
+        213.25588989257812
+      ],
+      "assy_origin_mm": [
+        -151.43663024902344,
+        101.9107894897461,
+        -68.1338882446289
+      ],
+      "volume_cm3": 393.16490283994193,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 393164.9028399419,
+        "thickness_samples": 7744,
+        "thickness_expected_samples": 7744,
+        "sample_min_mm": 0.0038480108119547368
+      },
+      "issues": [],
+      "scope": "bare dome quadrant: closed shell, opposite-skin bound, 0.40 mm dry seam, 25 sampled approach poses; mounted interfaces excluded",
+      "STL": "STL_READY/SINGLE_PART_TRIAL/D01-LB.stl",
+      "status": "SINGLE_PART_TRIAL"
+    },
+    {
+      "id": "D01-LF",
+      "source": "FittedDome02",
+      "dimension_mm": [
+        151.25338745117188,
+        155.4471435546875,
+        214.519287109375
+      ],
+      "assy_origin_mm": [
+        -151.45338439941406,
+        -53.93635177612305,
+        -69.3969497680664
+      ],
+      "volume_cm3": 455.3316377084131,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 455331.6377084131,
+        "thickness_samples": 7752,
+        "thickness_expected_samples": 7752,
+        "sample_min_mm": 0.0030985691333189607
+      },
+      "issues": [],
+      "scope": "bare dome quadrant: closed shell, opposite-skin bound, 0.40 mm dry seam, 25 sampled approach poses; mounted interfaces excluded",
+      "STL": "STL_READY/SINGLE_PART_TRIAL/D01-LF.stl",
+      "status": "SINGLE_PART_TRIAL"
+    },
+    {
+      "id": "D01-RB",
+      "source": "FittedDome02",
+      "dimension_mm": [
+        151.23663330078125,
+        144.13409423828125,
+        213.25588989257812
+      ],
+      "assy_origin_mm": [
+        0.19999997317790985,
+        101.9107894897461,
+        -68.1338882446289
+      ],
+      "volume_cm3": 393.810428897378,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 393810.42889737803,
+        "thickness_samples": 7744,
+        "thickness_expected_samples": 7744,
+        "sample_min_mm": 0.004217502566054463
+      },
+      "issues": [],
+      "scope": "bare dome quadrant: closed shell, opposite-skin bound, 0.40 mm dry seam, 25 sampled approach poses; mounted interfaces excluded",
+      "STL": "STL_READY/SINGLE_PART_TRIAL/D01-RB.stl",
+      "status": "SINGLE_PART_TRIAL"
+    },
+    {
+      "id": "D01-RF",
+      "source": "FittedDome02",
+      "dimension_mm": [
+        151.25338745117188,
+        155.4471435546875,
+        214.519287109375
+      ],
+      "assy_origin_mm": [
+        0.19999997317790985,
+        -53.93635177612305,
+        -69.3969497680664
+      ],
+      "volume_cm3": 454.652117425207,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 454652.117425207,
+        "thickness_samples": 7752,
+        "thickness_expected_samples": 7752,
+        "sample_min_mm": 0.0038441970460116864
+      },
+      "issues": [],
+      "scope": "bare dome quadrant: closed shell, opposite-skin bound, 0.40 mm dry seam, 25 sampled approach poses; mounted interfaces excluded",
+      "STL": "STL_READY/SINGLE_PART_TRIAL/D01-RF.stl",
+      "status": "SINGLE_PART_TRIAL"
+    },
+    {
+      "id": "E01",
+      "source": "EyeR_OuterRing",
+      "dimension_mm": [
+        102.19095611572266,
+        103.06317901611328,
+        138.53170776367188
+      ],
+      "assy_origin_mm": [
+        87.73548126220703,
+        -43.86320877075195,
+        -71.77679443359375
+      ],
+      "volume_cm3": 9.198358718211319,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 9198.358718211319,
+        "thickness_samples": 14880,
+        "thickness_expected_samples": 14880,
+        "sample_min_mm": 3.176272298812866
+      },
+      "issues": [],
+      "scope": "standalone mm trial; see STEP 2.14 acceptance and mounting limits",
+      "STL": "STL_READY/SINGLE_PART_TRIAL/E01.stl",
+      "status": "SINGLE_PART_TRIAL"
+    },
+    {
+      "id": "E02",
+      "source": "EyeR_AnnularSupport",
+      "dimension_mm": [
+        104.984375,
+        105.88628387451172,
+        142.90234375
+      ],
+      "assy_origin_mm": [
+        84.34269714355469,
+        -43.28441619873047,
+        -74.45561218261719
+      ],
+      "volume_cm3": 9.992857889140803,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 2,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 9992.857889140803,
+        "thickness_samples": 24004,
+        "thickness_expected_samples": 24112,
+        "sample_min_mm": 0.00220399215281941
+      },
+      "issues": [
+        "intersections_nonadjacent",
+        "below_trial_thickness",
+        "thickness_rays_missing_exit",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/E02.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "E03",
+      "source": "EyeL_OuterRing",
+      "dimension_mm": [
+        102.19095611572266,
+        103.06317901611328,
+        138.53170776367188
+      ],
+      "assy_origin_mm": [
+        -189.9264373779297,
+        -43.86320877075195,
+        -71.77679443359375
+      ],
+      "volume_cm3": 9.198033526826338,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 9198.033526826337,
+        "thickness_samples": 14880,
+        "thickness_expected_samples": 14880,
+        "sample_min_mm": 3.1762715835571287
+      },
+      "issues": [],
+      "scope": "standalone mm trial; see STEP 2.14 acceptance and mounting limits",
+      "STL": "STL_READY/SINGLE_PART_TRIAL/E03.stl",
+      "status": "SINGLE_PART_TRIAL"
+    },
+    {
+      "id": "E04",
+      "source": "EyeL_AnnularSupport",
+      "dimension_mm": [
+        104.984375,
+        105.88628387451172,
+        142.90234375
+      ],
+      "assy_origin_mm": [
+        -189.3270721435547,
+        -43.28441619873047,
+        -74.45561218261719
+      ],
+      "volume_cm3": 9.992914664506795,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 2,
+        "intersections_nonadjacent": 27,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 9992.914664506796,
+        "thickness_samples": 23875,
+        "thickness_expected_samples": 24144,
+        "sample_min_mm": 0.0020119499554784852
+      },
+      "issues": [
+        "degenerate_faces",
+        "intersections_nonadjacent",
+        "below_trial_thickness",
+        "thickness_rays_missing_exit",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/E04.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "F01",
+      "source": "CentralArmor",
+      "dimension_mm": [
+        283.2579345703125,
+        199.46798706054688,
+        273.0323486328125
+      ],
+      "assy_origin_mm": [
+        -141.62896728515625,
+        -147.4806671142578,
+        -124.28032684326172
+      ],
+      "volume_cm3": 134.9208807583253,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 2,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 134920.8807583253,
+        "thickness_samples": 744,
+        "thickness_expected_samples": 744,
+        "sample_min_mm": 0.011008331224322319
+      },
+      "issues": [
+        "intersections_nonadjacent",
+        "below_trial_thickness",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/F01.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "F02-a",
+      "source": "RightWedgeArmor",
+      "dimension_mm": [
+        211.83343505859375,
+        217.64743041992188,
+        258.82611083984375
+      ],
+      "assy_origin_mm": [
+        -1.8286994695663452,
+        -147.4806671142578,
+        -123.68811798095703
+      ],
+      "volume_cm3": 101.91366590881347,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 101913.66590881348,
+        "thickness_samples": 144,
+        "thickness_expected_samples": 144,
+        "sample_min_mm": 0.6189371008872986
+      },
+      "issues": [
+        "below_trial_thickness",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/F02-a.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "F02-b",
+      "source": "RightWedgeArmor",
+      "dimension_mm": [
+        80.15077209472656,
+        217.6474609375,
+        220.51483154296875
+      ],
+      "assy_origin_mm": [
+        141.16455078125,
+        70.5667495727539,
+        -97.2805404663086
+      ],
+      "volume_cm3": 76.17685748742991,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 76176.85748742991,
+        "thickness_samples": 112,
+        "thickness_expected_samples": 112,
+        "sample_min_mm": 0.11592301321029663
+      },
+      "issues": [
+        "below_trial_thickness",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/F02-b.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "F03-a",
+      "source": "LeftWedgeArmor",
+      "dimension_mm": [
+        211.83343505859375,
+        217.64743041992188,
+        258.82611083984375
+      ],
+      "assy_origin_mm": [
+        -210.00473022460938,
+        -147.4806671142578,
+        -123.68811798095703
+      ],
+      "volume_cm3": 100.07846643829346,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 100078.46643829346,
+        "thickness_samples": 176,
+        "thickness_expected_samples": 176,
+        "sample_min_mm": 0.13795905900001526
+      },
+      "issues": [
+        "below_trial_thickness",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/F03-a.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "F03-b",
+      "source": "LeftWedgeArmor",
+      "dimension_mm": [
+        80.1507568359375,
+        217.6474609375,
+        220.46429443359375
+      ],
+      "assy_origin_mm": [
+        -221.31532287597656,
+        70.5667495727539,
+        -97.23001098632812
+      ],
+      "volume_cm3": 76.16881967827354,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 76168.81967827353,
+        "thickness_samples": 144,
+        "thickness_expected_samples": 144,
+        "sample_min_mm": 0.016390079304575922
+      },
+      "issues": [
+        "below_trial_thickness",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/F03-b.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "J01",
+      "source": "HeadRetentionRing02",
+      "dimension_mm": [
+        220.95591735839844,
+        263.64056396484375,
+        22.884929656982422
+      ],
+      "assy_origin_mm": [
+        -110.47795867919922,
+        -30.1095027923584,
+        26.699085235595703
+      ],
+      "volume_cm3": 42.05070135943095,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 42050.701359430954,
+        "thickness_samples": 2048,
+        "thickness_expected_samples": 2048,
+        "sample_min_mm": 1.2172917385101318
+      },
+      "issues": [],
+      "scope": "standalone mm trial; see STEP 2.14 acceptance and mounting limits",
+      "STL": "STL_READY/SINGLE_PART_TRIAL/J01.stl",
+      "status": "SINGLE_PART_TRIAL"
+    },
+    {
+      "id": "J15-X",
+      "source": "Crown bridge reference",
+      "dimension_mm": [
+        42.0,
+        18.0,
+        3.0
+      ],
+      "assy_origin_mm": [
+        -21.0,
+        126.6143798828125,
+        123.57906341552734
+      ],
+      "volume_cm3": 2.268,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2268.0,
+        "thickness_samples": 48,
+        "thickness_expected_samples": 48,
+        "sample_min_mm": 2.9999994297027586
+      },
+      "issues": [
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/J15-X.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "J15-Y",
+      "source": "Crown bridge reference",
+      "dimension_mm": [
+        17.999998092651367,
+        42.0,
+        3.0
+      ],
+      "assy_origin_mm": [
+        25.963083267211914,
+        80.71078491210938,
+        122.088623046875
+      ],
+      "volume_cm3": 2.267999755859375,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2267.999755859375,
+        "thickness_samples": 48,
+        "thickness_expected_samples": 48,
+        "sample_min_mm": 2.9999996681213377
+      },
+      "issues": [
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/J15-Y.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "M01-a",
+      "source": "MouthFrame02",
+      "dimension_mm": [
+        200.87881469726562,
+        204.53619384765625,
+        128.5906982421875
+      ],
+      "assy_origin_mm": [
+        -200.87881469726562,
+        -147.4806671142578,
+        -230.1206817626953
+      ],
+      "volume_cm3": 2.3364560852050786,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2336.4560852050786,
+        "thickness_samples": 80,
+        "thickness_expected_samples": 80,
+        "sample_min_mm": 0.4282094795703888
+      },
+      "issues": [
+        "below_trial_thickness",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/M01-a.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "M01-b",
+      "source": "MouthFrame02",
+      "dimension_mm": [
+        200.87881469726562,
+        204.53619384765625,
+        128.5906982421875
+      ],
+      "assy_origin_mm": [
+        0.0,
+        -147.4806671142578,
+        -230.1206817626953
+      ],
+      "volume_cm3": 2.3363844487269723,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2336.384448726972,
+        "thickness_samples": 80,
+        "thickness_expected_samples": 80,
+        "sample_min_mm": 0.4282082874774933
+      },
+      "issues": [
+        "below_trial_thickness",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/M01-b.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "M15-a",
+      "source": "ChinArmor04",
+      "dimension_mm": [
+        200.67881774902344,
+        275.01580810546875,
+        174.11126708984375
+      ],
+      "assy_origin_mm": [
+        -200.87881469726562,
+        -91.64579010009766,
+        -260.9064636230469
+      ],
+      "volume_cm3": 61.38383152681591,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 61383.83152681591,
+        "thickness_samples": 120,
+        "thickness_expected_samples": 120,
+        "sample_min_mm": 0.002964233069680631
+      },
+      "issues": [
+        "below_trial_thickness",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/M15-a.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "M15-b",
+      "source": "ChinArmor04",
+      "dimension_mm": [
+        200.67881774902344,
+        275.01580810546875,
+        174.11126708984375
+      ],
+      "assy_origin_mm": [
+        0.199997216463089,
+        -91.64579010009766,
+        -260.9064636230469
+      ],
+      "volume_cm3": 61.46704234361794,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 61467.04234361794,
+        "thickness_samples": 120,
+        "thickness_expected_samples": 120,
+        "sample_min_mm": 0.015151257298886776
+      },
+      "issues": [
+        "below_trial_thickness",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/M15-b.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "S01",
+      "source": "PanelR01",
+      "dimension_mm": [
+        55.88417053222656,
+        65.74254608154297,
+        86.32107543945312
+      ],
+      "assy_origin_mm": [
+        144.97784423828125,
+        56.018211364746094,
+        89.602294921875
+      ],
+      "volume_cm3": 12.677333880583447,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 12677.333880583446,
+        "thickness_samples": 48,
+        "thickness_expected_samples": 48,
+        "sample_min_mm": 2.3953081626892088
+      },
+      "issues": [],
+      "scope": "standalone mm trial; see STEP 2.14 acceptance and mounting limits",
+      "STL": "STL_READY/SINGLE_PART_TRIAL/S01.stl",
+      "status": "SINGLE_PART_TRIAL"
+    },
+    {
+      "id": "S02",
+      "source": "PanelL01",
+      "dimension_mm": [
+        55.88417053222656,
+        65.74254608154297,
+        86.32107543945312
+      ],
+      "assy_origin_mm": [
+        -200.8620147705078,
+        56.018211364746094,
+        89.602294921875
+      ],
+      "volume_cm3": 12.677330039978028,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 12677.330039978027,
+        "thickness_samples": 48,
+        "thickness_expected_samples": 48,
+        "sample_min_mm": 2.3953174610137937
+      },
+      "issues": [],
+      "scope": "standalone mm trial; see STEP 2.14 acceptance and mounting limits",
+      "STL": "STL_READY/SINGLE_PART_TRIAL/S02.stl",
+      "status": "SINGLE_PART_TRIAL"
+    },
+    {
+      "id": "S03",
+      "source": "PanelR02",
+      "dimension_mm": [
+        55.88417053222656,
+        65.74253845214844,
+        86.32107543945312
+      ],
+      "assy_origin_mm": [
+        151.64613342285156,
+        128.33180236816406,
+        47.56184768676758
+      ],
+      "volume_cm3": 12.677338692386945,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 12677.338692386946,
+        "thickness_samples": 48,
+        "thickness_expected_samples": 48,
+        "sample_min_mm": 2.395334865570068
+      },
+      "issues": [],
+      "scope": "standalone mm trial; see STEP 2.14 acceptance and mounting limits",
+      "STL": "STL_READY/SINGLE_PART_TRIAL/S03.stl",
+      "status": "SINGLE_PART_TRIAL"
+    },
+    {
+      "id": "S04",
+      "source": "PanelL02",
+      "dimension_mm": [
+        55.88417053222656,
+        65.74253845214844,
+        86.32107543945312
+      ],
+      "assy_origin_mm": [
+        -207.53030395507812,
+        128.33180236816406,
+        47.56184768676758
+      ],
+      "volume_cm3": 12.677336364746093,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 12677.336364746094,
+        "thickness_samples": 48,
+        "thickness_expected_samples": 48,
+        "sample_min_mm": 2.395339157104492
+      },
+      "issues": [],
+      "scope": "standalone mm trial; see STEP 2.14 acceptance and mounting limits",
+      "STL": "STL_READY/SINGLE_PART_TRIAL/S04.stl",
+      "status": "SINGLE_PART_TRIAL"
+    },
+    {
+      "id": "S05",
+      "source": "PanelR03",
+      "dimension_mm": [
+        55.88414001464844,
+        65.74250793457031,
+        86.32107543945312
+      ],
+      "assy_origin_mm": [
+        158.3144073486328,
+        200.6454315185547,
+        5.521398544311523
+      ],
+      "volume_cm3": 12.677317164301872,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 12677.317164301872,
+        "thickness_samples": 48,
+        "thickness_expected_samples": 48,
+        "sample_min_mm": 2.395325328826904
+      },
+      "issues": [],
+      "scope": "standalone mm trial; see STEP 2.14 acceptance and mounting limits",
+      "STL": "STL_READY/SINGLE_PART_TRIAL/S05.stl",
+      "status": "SINGLE_PART_TRIAL"
+    },
+    {
+      "id": "S06",
+      "source": "PanelL03",
+      "dimension_mm": [
+        55.88414001464844,
+        65.74250793457031,
+        86.32107543945312
+      ],
+      "assy_origin_mm": [
+        -214.19854736328125,
+        200.6454315185547,
+        5.521398544311523
+      ],
+      "volume_cm3": 12.6773139444987,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 12677.3139444987,
+        "thickness_samples": 48,
+        "thickness_expected_samples": 48,
+        "sample_min_mm": 2.3953329582214353
+      },
+      "issues": [],
+      "scope": "standalone mm trial; see STEP 2.14 acceptance and mounting limits",
+      "STL": "STL_READY/SINGLE_PART_TRIAL/S06.stl",
+      "status": "SINGLE_PART_TRIAL"
+    },
+    {
+      "id": "T01",
+      "source": "Tail02_Segment01",
+      "dimension_mm": [
+        105.86712646484375,
+        152.8471221923828,
+        108.28873443603516
+      ],
+      "assy_origin_mm": [
+        -52.933563232421875,
+        172.9806365966797,
+        25.439794540405273
+      ],
+      "volume_cm3": 93.46311296173837,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 93463.11296173837,
+        "thickness_samples": 1792,
+        "thickness_expected_samples": 1792,
+        "sample_min_mm": 0.3875108618736267
+      },
+      "issues": [
+        "below_trial_thickness",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/T01.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "T02",
+      "source": "Tail02_Fin01",
+      "dimension_mm": [
+        8.136863708496094,
+        31.183074951171875,
+        33.15973663330078
+      ],
+      "assy_origin_mm": [
+        -4.068431854248047,
+        259.55828857421875,
+        117.2226791381836
+      ],
+      "volume_cm3": 4.748499456405639,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 4748.49945640564,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.726829196929931
+      },
+      "issues": [
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/T02.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "T03",
+      "source": "Tail02_Segment02",
+      "dimension_mm": [
+        90.87611389160156,
+        101.70779418945312,
+        115.26850128173828
+      ],
+      "assy_origin_mm": [
+        -45.43805694580078,
+        282.02252197265625,
+        -39.93934631347656
+      ],
+      "volume_cm3": 69.13762936077,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 69137.62936077,
+        "thickness_samples": 1792,
+        "thickness_expected_samples": 1792,
+        "sample_min_mm": 0.5354876775741577
+      },
+      "issues": [
+        "below_trial_thickness",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/T03.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "T04",
+      "source": "Tail02_Fin02",
+      "dimension_mm": [
+        8.136863708496094,
+        33.697479248046875,
+        23.8983154296875
+      ],
+      "assy_origin_mm": [
+        -4.068431854248047,
+        364.2926940917969,
+        14.831687927246094
+      ],
+      "volume_cm3": 3.7792356467098,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 3779.2356467097998,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.603724624633789
+      },
+      "issues": [
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/T04.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "T05",
+      "source": "Tail02_Segment03",
+      "dimension_mm": [
+        76.4650650024414,
+        72.02090454101562,
+        95.37049865722656
+      ],
+      "assy_origin_mm": [
+        -38.2325325012207,
+        319.0975036621094,
+        -129.61599731445312
+      ],
+      "volume_cm3": 54.54500536831016,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 54545.00536831016,
+        "thickness_samples": 1792,
+        "thickness_expected_samples": 1792,
+        "sample_min_mm": 0.6463303823471069
+      },
+      "issues": [
+        "below_trial_thickness",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/T05.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "T06",
+      "source": "Tail02_Fin03",
+      "dimension_mm": [
+        8.136863708496094,
+        25.926788330078125,
+        23.58342742919922
+      ],
+      "assy_origin_mm": [
+        -4.068431854248047,
+        387.5477600097656,
+        -95.43922424316406
+      ],
+      "volume_cm3": 2.899804792046547,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2899.804792046547,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.500621940612793
+      },
+      "issues": [
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/T06.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "T07",
+      "source": "Tail02_Segment04",
+      "dimension_mm": [
+        62.24728012084961,
+        60.9017333984375,
+        87.83122253417969
+      ],
+      "assy_origin_mm": [
+        -31.123640060424805,
+        325.0527648925781,
+        -222.84274291992188
+      ],
+      "volume_cm3": 41.00509825746687,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 41005.09825746687,
+        "thickness_samples": 1792,
+        "thickness_expected_samples": 1792,
+        "sample_min_mm": 0.7694624919891357
+      },
+      "issues": [
+        "below_trial_thickness",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/T07.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "T08",
+      "source": "Tail02_Fin04",
+      "dimension_mm": [
+        8.136863708496094,
+        20.660797119140625,
+        21.2423095703125
+      ],
+      "assy_origin_mm": [
+        -4.068431854248047,
+        376.748779296875,
+        -193.1804656982422
+      ],
+      "volume_cm3": 2.0969279815355937,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 2096.9279815355935,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 4.015120651245117
+      },
+      "issues": [
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/T08.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "T09",
+      "source": "Tail02_Segment05",
+      "dimension_mm": [
+        48.20198440551758,
+        55.09173583984375,
+        82.36741638183594
+      ],
+      "assy_origin_mm": [
+        -24.10099220275879,
+        311.2518005371094,
+        -304.8876647949219
+      ],
+      "volume_cm3": 28.147484722512186,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 28147.484722512185,
+        "thickness_samples": 1792,
+        "thickness_expected_samples": 1792,
+        "sample_min_mm": 0.9305638332366943
+      },
+      "issues": [
+        "below_trial_thickness",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/T09.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "T10",
+      "source": "Tail02_Fin05",
+      "dimension_mm": [
+        8.136863708496094,
+        15.88140869140625,
+        17.86065673828125
+      ],
+      "assy_origin_mm": [
+        -4.068431854248047,
+        352.16253662109375,
+        -278.8510437011719
+      ],
+      "volume_cm3": 1.3810828668872517,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1381.0828668872516,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 2.8897136707305906
+      },
+      "issues": [
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/T10.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "T11",
+      "source": "Tail02_Segment06",
+      "dimension_mm": [
+        34.54330825805664,
+        46.962127685546875,
+        70.25234985351562
+      ],
+      "assy_origin_mm": [
+        -17.27165412902832,
+        290.82122802734375,
+        -373.3707275390625
+      ],
+      "volume_cm3": 16.510180443208363,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 16510.180443208363,
+        "thickness_samples": 1792,
+        "thickness_expected_samples": 1792,
+        "sample_min_mm": 0.9376385469436646
+      },
+      "issues": [
+        "below_trial_thickness",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/T11.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "T12",
+      "source": "Tail02_Fin06",
+      "dimension_mm": [
+        8.136863708496094,
+        11.20867919921875,
+        14.3121337890625
+      ],
+      "assy_origin_mm": [
+        -4.068431854248047,
+        320.95361328125,
+        -351.8163146972656
+      ],
+      "volume_cm3": 0.7754121510585149,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 775.412151058515,
+        "thickness_samples": 128,
+        "thickness_expected_samples": 128,
+        "sample_min_mm": 1.8418046493530273
+      },
+      "issues": [
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/T12.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "T13",
+      "source": "Tail02_Segment07",
+      "dimension_mm": [
+        21.981624603271484,
+        34.071075439453125,
+        47.550506591796875
+      ],
+      "assy_origin_mm": [
+        -10.990812301635742,
+        271.3052062988281,
+        -420.1343688964844
+      ],
+      "volume_cm3": 6.556712461380242,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 6556.712461380242,
+        "thickness_samples": 1792,
+        "thickness_expected_samples": 1792,
+        "sample_min_mm": 1.507859136581421
+      },
+      "issues": [
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/T13.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "T14",
+      "source": "Tail02_Segment08",
+      "dimension_mm": [
+        11.888333320617676,
+        20.402496337890625,
+        26.9251708984375
+      ],
+      "assy_origin_mm": [
+        -5.944166660308838,
+        256.43450927734375,
+        -448.4999694824219
+      ],
+      "volume_cm3": 1.418550725906818,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1418.550725906818,
+        "thickness_samples": 1792,
+        "thickness_expected_samples": 1792,
+        "sample_min_mm": 0.60413303565979
+      },
+      "issues": [
+        "below_trial_thickness",
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/T14.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "T15-a",
+      "source": "Tail02_FlexibleCore",
+      "dimension_mm": [
+        41.00503921508789,
+        109.43545532226562,
+        258.8120422363281
+      ],
+      "assy_origin_mm": [
+        -20.502519607543945,
+        263.6179504394531,
+        -435.7960510253906
+      ],
+      "volume_cm3": 51.073390871417935,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 51073.390871417934,
+        "thickness_samples": 13056,
+        "thickness_expected_samples": 13056,
+        "sample_min_mm": 1.9975835342407227
+      },
+      "issues": [
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/T15-a.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "T15-b",
+      "source": "Tail02_FlexibleCore",
+      "dimension_mm": [
+        68.6710205078125,
+        113.61834716796875,
+        277.3961181640625
+      ],
+      "assy_origin_mm": [
+        -34.33551025390625,
+        268.1662902832031,
+        -182.00894165039062
+      ],
+      "volume_cm3": 120.22800896582635,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 120228.00896582635,
+        "thickness_samples": 13056,
+        "thickness_expected_samples": 13056,
+        "sample_min_mm": 2.5186084766387937
+      },
+      "issues": [
+        "retention, mounted fit or deferred tail lot unresolved"
+      ],
+      "scope": "mounted fit and retention unresolved",
+      "STL": "STL_NEEDS_REVIEW/T15-b.stl",
+      "status": "REVIEW"
+    },
+    {
+      "id": "J90-pin",
+      "source": "STEP 2.14 coupon",
+      "dimension_mm": [
+        6.0,
+        6.0,
+        10.0
+      ],
+      "assy_origin_mm": [
+        0,
+        0,
+        0
+      ],
+      "volume_cm3": 0.28193657692645985,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 281.93657692645985,
+        "thickness_samples": 752,
+        "thickness_expected_samples": 752,
+        "sample_min_mm": 5.987152244567871
+      },
+      "issues": [],
+      "scope": "isolated coupon",
+      "status": "SINGLE_PART_TRIAL",
+      "STL": "STL_READY/SINGLE_PART_TRIAL/J90-pin.stl"
+    },
+    {
+      "id": "J91-socket",
+      "source": "STEP 2.14 coupon",
+      "dimension_mm": [
+        16.0,
+        16.0,
+        8.0
+      ],
+      "assy_origin_mm": [
+        0,
+        0,
+        0
+      ],
+      "volume_cm3": 1.3309912535697221,
+      "checks": {
+        "open_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "intersections_nonadjacent": 0,
+        "duplicate_triangles": 0,
+        "components": 1,
+        "signed_mm3": 1330.9912535697222,
+        "thickness_samples": 1536,
+        "thickness_expected_samples": 1536,
+        "sample_min_mm": 4.689934398651123
+      },
+      "issues": [],
+      "scope": "isolated coupon",
+      "status": "SINGLE_PART_TRIAL",
+      "STL": "STL_READY/SINGLE_PART_TRIAL/J91-socket.stl"
+    }
+  ],
+  "shell_bench_approach": {
+    "D01-LF": {
+      "samples": 25,
+      "span_mm": 35,
+      "surface_overlap_at": {}
+    },
+    "D01-LB": {
+      "samples": 25,
+      "span_mm": 35,
+      "surface_overlap_at": {}
+    },
+    "D01-RF": {
+      "samples": 25,
+      "span_mm": 35,
+      "surface_overlap_at": {}
+    },
+    "D01-RB": {
+      "samples": 25,
+      "span_mm": 35,
+      "surface_overlap_at": {}
+    }
+  },
+  "assembly_overlaps": {
+    "E02": {
+      "F01": "25 triangle pairs",
+      "F02-a": "1171 triangle pairs"
+    },
+    "F01": {
+      "E02": "25 triangle pairs",
+      "E04": "25 triangle pairs",
+      "F02-a": "34 triangle pairs",
+      "F03-a": "36 triangle pairs"
+    },
+    "F02-a": {
+      "E02": "1171 triangle pairs",
+      "F01": "34 triangle pairs",
+      "F03-a": "10 triangle pairs"
+    },
+    "E04": {
+      "F01": "25 triangle pairs",
+      "F03-a": "1206 triangle pairs"
+    },
+    "F03-a": {
+      "E04": "1206 triangle pairs",
+      "F01": "36 triangle pairs",
+      "F02-a": "10 triangle pairs"
+    },
+    "M01-a": {
+      "M01-b": "containment witness",
+      "WEAVE": "27 overlapping triangle pairs"
+    },
+    "M01-b": {
+      "M01-a": "containment witness",
+      "WEAVE": "29 overlapping triangle pairs"
+    },
+    "J15-X": {
+      "J15-X-L": "8 triangle pairs",
+      "J15-X-R": "8 triangle pairs"
+    },
+    "J15-X-L": {
+      "J15-X": "8 triangle pairs"
+    },
+    "J15-X-R": {
+      "J15-X": "8 triangle pairs"
+    },
+    "J15-Y": {
+      "J15-Y-L": "8 triangle pairs",
+      "J15-Y-R": "8 triangle pairs"
+    },
+    "J15-Y-L": {
+      "J15-Y": "8 triangle pairs"
+    },
+    "J15-Y-R": {
+      "J15-Y": "8 triangle pairs"
+    }
+  }
+}

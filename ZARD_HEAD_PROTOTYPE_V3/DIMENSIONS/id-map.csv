@@ -1,0 +1,18 @@
+new_id,original_id_or_interface,disposition
+D01-LF,D01-LF,revised quarter selected for C
+D01-LB,D01-LB,revised quarter selected for C
+D01-RF,D01-RF,revised quarter selected for C
+D01-RB,D01-RB,revised quarter selected for C
+D15-L,D01-LF + D01-LB,B two-piece comparison
+D15-R,D01-RF + D01-RB,B two-piece comparison
+F15-all,F01 + F02-a + F02-b + F03-a + F03-b,rejected integration
+F15-eyes,F01 + F02-a + F03-a + E02 + E04,rejected integration
+M15-integral,M01-a + M01-b + M15-a + M15-b,rejected integration
+J15-lf-integral,D01-LF + J15-X,rejected integration
+T15-pair,T01 + T03,rejected integration
+M15-a,M02-a,revised detachable concept
+M15-b,M02-b,revised detachable concept
+J15-X,J81/J82 sagittal seam function,internal reference bridge
+J15-Y,J81/J82 transverse seam function,internal reference bridge
+J15-X-L/J15-X-R,J15-X screw-head envelope,interference-only reference
+J15-Y-L/J15-Y-R,J15-Y screw-head envelope,interference-only reference

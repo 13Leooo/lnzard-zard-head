@@ -1,0 +1,1301 @@
+{
+  "stl_units_read_back": "mm",
+  "sha256": {
+    "STL_READY/SINGLE_PART_TRIAL/D01-LB.stl": "c82b2fd3c80adbe16a82de0de849f46cab593c30f7397a321a8c4ce460ae839e",
+    "STL_READY/SINGLE_PART_TRIAL/D01-LF.stl": "f5f7ec1d7e82a6d692de9884a2626b51c621ba9a491953829e5a8ec5cad578cb",
+    "STL_READY/SINGLE_PART_TRIAL/D01-RB.stl": "043805126ee4faebbce6c5311c1c262c023c6fa0246eb55f7f79f81fdb698860",
+    "STL_READY/SINGLE_PART_TRIAL/D01-RF.stl": "67387a70d832dd5fa8a1eed7d94d81ae6f4f31a4e390326148cdbaa6682468c5",
+    "STL_READY/SINGLE_PART_TRIAL/E01.stl": "a175ffa33dfcde4095c85f0470cfca56e49a918171d5043863c83605be8332b0",
+    "STL_NEEDS_REVIEW/E02.stl": "32490deac62d31db9736c6526f6d2826e433713b3c5430fa19601a7baa5aebf9",
+    "STL_READY/SINGLE_PART_TRIAL/E03.stl": "b1e12099f6a4bbd82371ac4a22a401478c0c1d0597b74cfd7975dcc3eebc243e",
+    "STL_NEEDS_REVIEW/E04.stl": "b0a8afdad44bb69f66d3260e7576a2e1478b66cea6bcb1999ee9b99cd4ad5a6c",
+    "STL_NEEDS_REVIEW/F01.stl": "cd7d7e04329ad103d678db0c58d0821f2c52a8fc646e2ee881de4901bacb0c82",
+    "STL_NEEDS_REVIEW/F02-a.stl": "84a34e48685d1d7537de05a132cc47e903a2a4a0f1ab6b20bf3c75a7b78a850c",
+    "STL_NEEDS_REVIEW/F02-b.stl": "ed0dc7701ec88955d4ec6e2f1911f7030de02f7c30817f2839c96ec83640a8f5",
+    "STL_NEEDS_REVIEW/F03-a.stl": "1f3b424ff84de298ac5b05dc1c7f1984ca41812240909a0b21d76f6e0bcc735f",
+    "STL_NEEDS_REVIEW/F03-b.stl": "24037a0e1026bf60632b61d03aea5bb3f07ee0db9d7398d2c61b70021834b1ff",
+    "STL_READY/SINGLE_PART_TRIAL/J01.stl": "b916289cea73fd1be57105045c959a910b86d60dcc9c437dc718fe011c7b90b1",
+    "STL_NEEDS_REVIEW/J15-X.stl": "337028236ebcf633e26e93ec986eb04c92b896c791658287ca123d6bd8b41d3b",
+    "STL_NEEDS_REVIEW/J15-Y.stl": "c08339789b82586173a33c00baea90d0fc359607c4c159062e1fa083e2e78841",
+    "STL_NEEDS_REVIEW/M01-a.stl": "adbc6b58784f87fa0ec51c7141d704bc64a90d3617bec33be5fe47cf9f125f76",
+    "STL_NEEDS_REVIEW/M01-b.stl": "88b59c743dc6b4418e7af0f9e69ea6629d9364fff288091297d92e429c58762e",
+    "STL_NEEDS_REVIEW/M15-a.stl": "661a8fc1118663039a426b6a999116621fabff10f4cc00018c356ebbd4fabda4",
+    "STL_NEEDS_REVIEW/M15-b.stl": "7180be6631a442dabaa246ddd26593a051a619c47424970ae92ad3d959d91022",
+    "STL_READY/SINGLE_PART_TRIAL/S01.stl": "75f28f71f5ba30af537d24d567be15007c6e81d1b87e6c8fe5565ec862e5a4d5",
+    "STL_READY/SINGLE_PART_TRIAL/S02.stl": "0eba4cdfc5727edcb8063f7d68a8b689e85331f2878274b52a69c6210bdf06f1",
+    "STL_READY/SINGLE_PART_TRIAL/S03.stl": "ad2b333ea50d8a4ee881216eb87104a6e9b0dcd286a4555106c88cb12a6bb9d6",
+    "STL_READY/SINGLE_PART_TRIAL/S04.stl": "962ca18a1a9cb16b2f9efc86cd5b31d8422a99a6e6771e3704e153c285fe5d40",
+    "STL_READY/SINGLE_PART_TRIAL/S05.stl": "07b00d8aa01e35e119ab1f2d95750fbb2d120f2f4d21c925d0367c6ff22b19a7",
+    "STL_READY/SINGLE_PART_TRIAL/S06.stl": "a79c248390bce0f04c9dc7e0675ab7c5116b40d305eb091132ea210202edc53e",
+    "STL_NEEDS_REVIEW/T01.stl": "193d4972b2a55664e7a89efb3e5aea3578669d6ebf341f29516f3ae092097f34",
+    "STL_NEEDS_REVIEW/T02.stl": "25bbe007e8305697ebb282d55d0214820a92f7b257db317f5b1d1c6e15ee5a28",
+    "STL_NEEDS_REVIEW/T03.stl": "60c127f2ac95ce179c22713c47bebdfde6659ec9c670bf826e7553fb56eb71b6",
+    "STL_NEEDS_REVIEW/T04.stl": "1a7ab9e78537873c7773e06bc5972f873b7569e12bd3679e5a9ff033890cddaf",
+    "STL_NEEDS_REVIEW/T05.stl": "bf7732dac24b40ed4432e646d8aa22719035b940b0287a8e591a664405c0b569",
+    "STL_NEEDS_REVIEW/T06.stl": "d5f7c40d9324d6015791e1ead806ba9d191570b3e56a7c64d0607713af628c14",
+    "STL_NEEDS_REVIEW/T07.stl": "b9544ffe13ae1fa2bf274a9281fc820b68513659e5d5f3810c7025c641bea28b",
+    "STL_NEEDS_REVIEW/T08.stl": "5eee1bf0d82f057ec6910e09290d4b81e39405cdd166344c14d1c663de3a0ddb",
+    "STL_NEEDS_REVIEW/T09.stl": "2adb84e7fea1d1e12b868286cedf3c00aec553f752a9e1ee110161c08477982b",
+    "STL_NEEDS_REVIEW/T10.stl": "94c9ca74a9dec2dbabbb3d44e1e2985f5a0db385e63427e8b192e020b8822570",
+    "STL_NEEDS_REVIEW/T11.stl": "6d4750a947059b5c50f530c960c659a502e5f5f1e79d6381ff1b14a7311c59c8",
+    "STL_NEEDS_REVIEW/T12.stl": "bd3c90a79fc7aebd69f6fc98f842f99db980291d9dcb9458ef8f98b1869cc336",
+    "STL_NEEDS_REVIEW/T13.stl": "96da8d1a02933913e03aaec9e12ba0e6e76257056adce615b13e852016ec1bb3",
+    "STL_NEEDS_REVIEW/T14.stl": "46da1402f2aa1e0a92e935855a06aa9b69c17d12253baef2c498e2ac1a28cba5",
+    "STL_NEEDS_REVIEW/T15-a.stl": "1f8cbc0b274f1597178944f559104070e3744fb9d35f11716b9c9a99339503c2",
+    "STL_NEEDS_REVIEW/T15-b.stl": "afc37e07ecbdeee8417fc7e13bbc68fa9b40bd64ed0288d3a8bd1be11301e5f8",
+    "STL_READY/SINGLE_PART_TRIAL/J90-pin.stl": "b3f2311e1f3900f9a02dfc78c89d5928d829b2b91f50b9b3ffef2ca1676ccdce",
+    "STL_READY/SINGLE_PART_TRIAL/J91-socket.stl": "3b929a43027a9b8c00c56851c43dfa6b34aadf599e8059d60ff673b08affe65e"
+  },
+  "shared_material_assignments_match": true,
+  "sampled_outline": {
+    "grid_side": 161,
+    "span_BU": 8,
+    "views": {
+      "0/0": {
+        "B full": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 2,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                121
+              ],
+              [
+                22,
+                138
+              ]
+            ],
+            [
+              [
+                39,
+                121
+              ],
+              [
+                22,
+                138
+              ]
+            ]
+          ]
+        },
+        "C head only": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 2,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                121
+              ],
+              [
+                58,
+                138
+              ]
+            ],
+            [
+              [
+                39,
+                121
+              ],
+              [
+                58,
+                138
+              ]
+            ]
+          ]
+        },
+        "dome-only revision": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                121
+              ],
+              [
+                58,
+                138
+              ]
+            ],
+            [
+              [
+                39,
+                121
+              ],
+              [
+                58,
+                138
+              ]
+            ]
+          ]
+        }
+      },
+      "20/0": {
+        "B full": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                34,
+                121
+              ],
+              [
+                22,
+                138
+              ]
+            ],
+            [
+              [
+                34,
+                121
+              ],
+              [
+                22,
+                138
+              ]
+            ]
+          ]
+        },
+        "C head only": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                34,
+                121
+              ],
+              [
+                57,
+                138
+              ]
+            ],
+            [
+              [
+                34,
+                121
+              ],
+              [
+                57,
+                138
+              ]
+            ]
+          ]
+        },
+        "dome-only revision": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                34,
+                121
+              ],
+              [
+                57,
+                138
+              ]
+            ],
+            [
+              [
+                34,
+                121
+              ],
+              [
+                57,
+                138
+              ]
+            ]
+          ]
+        }
+      },
+      "-20/0": {
+        "B full": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 1,
+          "added_pixels": 2,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                126
+              ],
+              [
+                22,
+                138
+              ]
+            ],
+            [
+              [
+                39,
+                126
+              ],
+              [
+                22,
+                138
+              ]
+            ]
+          ]
+        },
+        "C head only": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 1,
+          "added_pixels": 2,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                126
+              ],
+              [
+                57,
+                138
+              ]
+            ],
+            [
+              [
+                39,
+                126
+              ],
+              [
+                57,
+                138
+              ]
+            ]
+          ]
+        },
+        "dome-only revision": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                126
+              ],
+              [
+                57,
+                138
+              ]
+            ],
+            [
+              [
+                39,
+                126
+              ],
+              [
+                57,
+                138
+              ]
+            ]
+          ]
+        }
+      },
+      "45/0": {
+        "B full": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                34,
+                116
+              ],
+              [
+                22,
+                138
+              ]
+            ],
+            [
+              [
+                34,
+                116
+              ],
+              [
+                22,
+                138
+              ]
+            ]
+          ]
+        },
+        "C head only": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                34,
+                116
+              ],
+              [
+                57,
+                138
+              ]
+            ],
+            [
+              [
+                34,
+                116
+              ],
+              [
+                57,
+                138
+              ]
+            ]
+          ]
+        },
+        "dome-only revision": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                34,
+                116
+              ],
+              [
+                57,
+                138
+              ]
+            ],
+            [
+              [
+                34,
+                116
+              ],
+              [
+                57,
+                138
+              ]
+            ]
+          ]
+        }
+      },
+      "-45/0": {
+        "B full": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                44,
+                126
+              ],
+              [
+                22,
+                138
+              ]
+            ],
+            [
+              [
+                44,
+                126
+              ],
+              [
+                22,
+                138
+              ]
+            ]
+          ]
+        },
+        "C head only": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                44,
+                126
+              ],
+              [
+                57,
+                138
+              ]
+            ],
+            [
+              [
+                44,
+                126
+              ],
+              [
+                57,
+                138
+              ]
+            ]
+          ]
+        },
+        "dome-only revision": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                44,
+                126
+              ],
+              [
+                57,
+                138
+              ]
+            ],
+            [
+              [
+                44,
+                126
+              ],
+              [
+                57,
+                138
+              ]
+            ]
+          ]
+        }
+      },
+      "90/0": {
+        "B full": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                27,
+                131
+              ],
+              [
+                22,
+                138
+              ]
+            ],
+            [
+              [
+                27,
+                131
+              ],
+              [
+                22,
+                138
+              ]
+            ]
+          ]
+        },
+        "C head only": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                51,
+                131
+              ],
+              [
+                57,
+                138
+              ]
+            ],
+            [
+              [
+                51,
+                131
+              ],
+              [
+                57,
+                138
+              ]
+            ]
+          ]
+        },
+        "dome-only revision": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                51,
+                131
+              ],
+              [
+                57,
+                138
+              ]
+            ],
+            [
+              [
+                51,
+                131
+              ],
+              [
+                57,
+                138
+              ]
+            ]
+          ]
+        }
+      },
+      "-90/0": {
+        "B full": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                29,
+                133
+              ],
+              [
+                22,
+                138
+              ]
+            ],
+            [
+              [
+                29,
+                133
+              ],
+              [
+                22,
+                138
+              ]
+            ]
+          ]
+        },
+        "C head only": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                29,
+                109
+              ],
+              [
+                57,
+                138
+              ]
+            ],
+            [
+              [
+                29,
+                109
+              ],
+              [
+                57,
+                138
+              ]
+            ]
+          ]
+        },
+        "dome-only revision": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                29,
+                109
+              ],
+              [
+                57,
+                138
+              ]
+            ],
+            [
+              [
+                29,
+                109
+              ],
+              [
+                57,
+                138
+              ]
+            ]
+          ]
+        }
+      },
+      "135/0": {
+        "B full": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                34,
+                116
+              ],
+              [
+                22,
+                138
+              ]
+            ],
+            [
+              [
+                34,
+                116
+              ],
+              [
+                22,
+                138
+              ]
+            ]
+          ]
+        },
+        "C head only": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                34,
+                116
+              ],
+              [
+                57,
+                138
+              ]
+            ],
+            [
+              [
+                34,
+                116
+              ],
+              [
+                57,
+                138
+              ]
+            ]
+          ]
+        },
+        "dome-only revision": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                34,
+                116
+              ],
+              [
+                57,
+                138
+              ]
+            ],
+            [
+              [
+                34,
+                116
+              ],
+              [
+                57,
+                138
+              ]
+            ]
+          ]
+        }
+      },
+      "-135/0": {
+        "B full": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                44,
+                126
+              ],
+              [
+                22,
+                138
+              ]
+            ],
+            [
+              [
+                44,
+                126
+              ],
+              [
+                22,
+                138
+              ]
+            ]
+          ]
+        },
+        "C head only": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                44,
+                126
+              ],
+              [
+                57,
+                138
+              ]
+            ],
+            [
+              [
+                44,
+                126
+              ],
+              [
+                57,
+                138
+              ]
+            ]
+          ]
+        },
+        "dome-only revision": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                44,
+                126
+              ],
+              [
+                57,
+                138
+              ]
+            ],
+            [
+              [
+                44,
+                126
+              ],
+              [
+                57,
+                138
+              ]
+            ]
+          ]
+        }
+      },
+      "180/0": {
+        "B full": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 2,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                121
+              ],
+              [
+                22,
+                138
+              ]
+            ],
+            [
+              [
+                39,
+                121
+              ],
+              [
+                22,
+                138
+              ]
+            ]
+          ]
+        },
+        "C head only": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 2,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                121
+              ],
+              [
+                58,
+                138
+              ]
+            ],
+            [
+              [
+                39,
+                121
+              ],
+              [
+                58,
+                138
+              ]
+            ]
+          ]
+        },
+        "dome-only revision": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                121
+              ],
+              [
+                58,
+                138
+              ]
+            ],
+            [
+              [
+                39,
+                121
+              ],
+              [
+                58,
+                138
+              ]
+            ]
+          ]
+        }
+      },
+      "0/35": {
+        "B full": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                121
+              ],
+              [
+                42,
+                142
+              ]
+            ],
+            [
+              [
+                39,
+                121
+              ],
+              [
+                42,
+                142
+              ]
+            ]
+          ]
+        },
+        "C head only": {
+          "outline_background_pixel_changes": 3,
+          "lost_pixels": 0,
+          "added_pixels": 2,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                121
+              ],
+              [
+                42,
+                130
+              ]
+            ],
+            [
+              [
+                39,
+                121
+              ],
+              [
+                42,
+                130
+              ]
+            ]
+          ]
+        },
+        "dome-only revision": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                121
+              ],
+              [
+                42,
+                130
+              ]
+            ],
+            [
+              [
+                39,
+                121
+              ],
+              [
+                42,
+                130
+              ]
+            ]
+          ]
+        }
+      },
+      "0/-35": {
+        "B full": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                121
+              ],
+              [
+                18,
+                134
+              ]
+            ],
+            [
+              [
+                39,
+                121
+              ],
+              [
+                18,
+                134
+              ]
+            ]
+          ]
+        },
+        "C head only": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                121
+              ],
+              [
+                75,
+                134
+              ]
+            ],
+            [
+              [
+                39,
+                121
+              ],
+              [
+                75,
+                134
+              ]
+            ]
+          ]
+        },
+        "dome-only revision": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                121
+              ],
+              [
+                75,
+                134
+              ]
+            ],
+            [
+              [
+                39,
+                121
+              ],
+              [
+                75,
+                134
+              ]
+            ]
+          ]
+        }
+      },
+      "0/-55": {
+        "B full": {
+          "outline_background_pixel_changes": 3,
+          "lost_pixels": 0,
+          "added_pixels": 3,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                121
+              ],
+              [
+                26,
+                131
+              ]
+            ],
+            [
+              [
+                39,
+                121
+              ],
+              [
+                26,
+                131
+              ]
+            ]
+          ]
+        },
+        "C head only": {
+          "outline_background_pixel_changes": 3,
+          "lost_pixels": 0,
+          "added_pixels": 3,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                121
+              ],
+              [
+                70,
+                131
+              ]
+            ],
+            [
+              [
+                39,
+                121
+              ],
+              [
+                70,
+                131
+              ]
+            ]
+          ]
+        },
+        "dome-only revision": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                39,
+                121
+              ],
+              [
+                70,
+                131
+              ]
+            ],
+            [
+              [
+                39,
+                121
+              ],
+              [
+                70,
+                131
+              ]
+            ]
+          ]
+        }
+      },
+      "-25/-45": {
+        "B full": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                40,
+                127
+              ],
+              [
+                23,
+                133
+              ]
+            ],
+            [
+              [
+                40,
+                127
+              ],
+              [
+                23,
+                133
+              ]
+            ]
+          ]
+        },
+        "C head only": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                40,
+                127
+              ],
+              [
+                70,
+                133
+              ]
+            ],
+            [
+              [
+                40,
+                127
+              ],
+              [
+                70,
+                133
+              ]
+            ]
+          ]
+        },
+        "dome-only revision": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                40,
+                127
+              ],
+              [
+                70,
+                133
+              ]
+            ],
+            [
+              [
+                40,
+                127
+              ],
+              [
+                70,
+                133
+              ]
+            ]
+          ]
+        }
+      },
+      "25/-45": {
+        "B full": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                33,
+                120
+              ],
+              [
+                23,
+                133
+              ]
+            ],
+            [
+              [
+                33,
+                120
+              ],
+              [
+                23,
+                133
+              ]
+            ]
+          ]
+        },
+        "C head only": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                33,
+                120
+              ],
+              [
+                70,
+                133
+              ]
+            ],
+            [
+              [
+                33,
+                120
+              ],
+              [
+                70,
+                133
+              ]
+            ]
+          ]
+        },
+        "dome-only revision": {
+          "outline_background_pixel_changes": 0,
+          "lost_pixels": 0,
+          "added_pixels": 0,
+          "bounds_reference_and_candidate": [
+            [
+              [
+                33,
+                120
+              ],
+              [
+                70,
+                133
+              ]
+            ],
+            [
+              [
+                33,
+                120
+              ],
+              [
+                70,
+                133
+              ]
+            ]
+          ]
+        }
+      }
+    }
+  }
+}
